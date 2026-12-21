@@ -1,0 +1,63 @@
+.lienzo { position: fixed; inset: 0; z-index: 1; width: 100%; height: 100lvh; pointer-events: none; }
+.cabecera { position: fixed; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 1rem var(--margen); color: var(--tinta); transition: color 300ms ease; pointer-events: none; }
+.cabecera::before { content: ""; position: absolute; z-index: -1; inset: 0 0 -1.4rem; background: linear-gradient(var(--agua) 62%, transparent); }
+.cabecera a { pointer-events: auto; }
+.cabecera > a { padding: 0.5rem 0; }
+.cabecera > a span { width: clamp(6.5rem, 11vw, 9.5rem); }
+.cabecera nav { display: flex; gap: clamp(1rem, 2.2vw, 2rem); }
+.cabecera nav a { padding: 0.7rem 0; font-weight: 600; text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .cabecera nav a:hover { text-decoration: underline 2px; text-underline-offset: 0.35em; } }
+
+.inicio { position: relative; min-height: 100svh; overflow: clip; color: var(--tinta); transition: color 300ms ease; }
+.inicio h1 { position: absolute; left: calc(var(--margen) - 0.04em); bottom: 0.32em; font-size: 11.75vw; font-weight: 900; line-height: 0.8; letter-spacing: -0.045em; }
+.lema { position: absolute; z-index: 2; top: 50%; left: var(--margen); width: min(27rem, 36vw); translate: 0 -72%; }
+.lema p { margin-bottom: 1.6rem; font-size: clamp(1.5rem, 2.5vw, 2.4rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
+.boton { display: inline-block; padding: 1rem 1.6rem; border-radius: 99rem; background: #d81f70; color: #fff; font-weight: 700; line-height: 1.2; text-decoration: none; transition: transform 140ms var(--suelta); }
+.boton:active { transform: scale(0.97); }
+
+.seccion { position: relative; z-index: 2; display: grid; align-items: center; min-height: 118svh; padding: max(9rem, 26svh) var(--margen); color: #fff; }
+.columna { width: min(38rem, 47vw); }
+.derecha .columna { justify-self: end; }
+.seccion h2 { margin-bottom: 2.4rem; font-size: clamp(2.3rem, 4.9vw, 5rem); text-wrap: balance; }
+.columna > p { max-width: 35rem; margin-bottom: 1.2rem; font-size: 1.12rem; }
+.columna > p:first-of-type { font-size: 1.4rem; font-weight: 500; line-height: 1.35; }
+
+.tecnicas { display: grid; gap: 1.5rem; }
+.tecnicas dt { font-size: clamp(1.4rem, 2.35vw, 2.3rem); font-stretch: 125%; font-weight: 750; }
+.tecnicas dd { max-width: 30rem; margin-top: 0.35rem; }
+
+.obras { display: block; }
+.obras h2 { width: min(44rem, 54vw); margin-left: auto; }
+.obras ul { display: grid; gap: clamp(4rem, 9vw, 8rem); }
+.obras li { width: min(40rem, 45vw); margin-left: auto; }
+.obras li:nth-child(even) { width: min(30rem, 33vw); margin-right: 12vw; }
+.obras button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.obras img { width: 100%; height: auto; }
+.obras li p { margin-top: 0.8rem; }
+.obras li strong { margin-right: 0.4em; font-size: 1.15rem; }
+
+.precios { display: grid; gap: 0.4rem; margin: 0 -1.2rem; }
+.precios a { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1.5rem; padding: 1rem 1.2rem; border-radius: 1.4rem; text-decoration: none; transition: background-color 160ms ease; }
+.precios strong { font-size: 1.35rem; line-height: 1.2; }
+.precios b { font-size: 1.25rem; font-weight: 700; text-align: right; }
+.precios span { grid-column: 1 / -1; max-width: 29rem; }
+@media (hover: hover) and (pointer: fine) { .precios a:hover { background: rgb(255 255 255 / 0.14); } }
+
+.contacto { align-content: center; justify-items: start; min-height: 100svh; }
+.contacto h2 { margin-bottom: 1.8rem; font-size: clamp(3rem, 8vw, 8rem); max-width: 6em; }
+.contacto p { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; margin-top: 1.8rem; max-width: 34rem; }
+.contacto p a { padding: 0.4rem 0; font-size: 1.1rem; font-weight: 600; text-underline-offset: 0.3em; }
+
+@media (max-width: 52rem) {
+  .cabecera nav a:nth-child(1), .cabecera nav a:nth-child(2), .cabecera nav a:nth-child(5) { display: none; }
+  .lema { top: auto; bottom: 25vw; width: auto; right: var(--margen); translate: none; }
+  .lema p { max-width: 14rem; margin-bottom: 1rem; }
+  .inicio h1 { bottom: 0.7em; }
+  .seccion { padding: 6.5rem var(--margen); }
+  .columna, .derecha .columna, .obras h2, .obras li { width: auto; justify-self: stretch; }
+  .obras li:nth-child(even) { width: 76%; margin-right: 0; }
+  .seccion h2 { font-size: 9vw; }
+  .tecnicas dt { font-size: min(1.4rem, 5.6vw); }
+  .contacto h2 { font-size: 14vw; }
+  .contacto { align-content: end; }
+}

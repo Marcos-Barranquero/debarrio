@@ -1,0 +1,93 @@
+import pablo from '../assets/portada/pablo.webp'
+import { Imagen } from '../comun/Imagen.tsx'
+import { useVisor } from '../comun/useVisor.tsx'
+import { whatsapp } from '../datos/contacto.ts'
+import { BIOGRAFIA, ENCARGOS, MARCA, PRECIO_OBRA, TECNICAS_TEXTO } from '../datos/contenido.ts'
+import { obra, TECNICAS } from '../datos/obras.ts'
+import { Pase } from './Pase.tsx'
+import s from './Inicio.module.css'
+
+const DESTACADAS = ['pez-de-nacar', 'medusa-rosa', 'pez-esmaltado'].map(obra)
+
+export function Inicio() {
+  const { abrir, visor } = useVisor(DESTACADAS)
+  return (
+    <>
+      <Pase />
+
+      <section className="bloque">
+        <div className="titular">
+          <h2>Obras destacadas</h2>
+          <p>Piezas únicas, hechas a mano en Madrid. {PRECIO_OBRA}, con envíos a toda España.</p>
+        </div>
+        <ul className={s.tarjetas}>
+          {DESTACADAS.map((o) => (
+            <li key={o.slug} className={s.tarjeta}>
+              <Imagen obra={o} sizes="(max-width: 48rem) 92vw, 23rem" alt="" />
+              <div>
+                <h3>{o.titulo}</h3>
+                <p>{TECNICAS[o.tecnica]}</p>
+                <button type="button" aria-label={`Ver ${o.titulo}`} onClick={() => abrir(o)}>Ver la obra</button>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="bloque gris">
+        <div className="titular">
+          <h2>Qué hago</h2>
+          <p>{MARCA.proyecto}. Medios, soportes y elementos distintos para reconectar con lo analógico.</p>
+        </div>
+        <ul className={s.tecnicas}>
+          {TECNICAS_TEXTO.map((t) => (
+            <li key={t.id}>
+              <a href={`./obras.html?tecnica=${t.id}`}>
+                <Imagen obra={obra(t.portada)} sizes="(max-width: 48rem) 45vw, 16rem" alt="" />
+                <h3>{t.nombre}</h3>
+              </a>
+              <p>{t.texto}</p>
+            </li>
+          ))}
+        </ul>
+        <p className={s.centro}><a className="boton" href="./obras.html">Ver todas mis obras</a></p>
+      </section>
+
+      <section className={s.partida}>
+        <img src={pablo} width={1254} height={1254} loading="lazy" alt="Pablo de espaldas, con el pelo rosa, frente a un muro pintado con la firma DEBARRIO" />
+        <div>
+          <h2>Quién soy</h2>
+          <p>{BIOGRAFIA[0]}</p>
+          <p>{BIOGRAFIA[2]}</p>
+          <a className="boton" href="./quien-soy.html">Conocer a Pablo</a>
+        </div>
+      </section>
+
+      <section id="encargos" className="bloque">
+        <div className="titular">
+          <h2>Encargos</h2>
+          <p>Cuéntame tu idea y la hacemos juntos.</p>
+        </div>
+        <ul className={`${s.tarjetas} ${s.encargos}`}>
+          {ENCARGOS.map((e) => (
+            <li key={e.id} className={s.tarjeta}>
+              <Imagen obra={obra(e.obras[0])} sizes="(max-width: 48rem) 92vw, 17rem" alt="" />
+              <div>
+                <h3>{e.nombre}</h3>
+                <p>{e.texto}</p>
+                <p className={s.precio}>{e.precio}</p>
+                <a href={whatsapp(e.mensaje)}>{e.boton}</a>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className={s.franja}>
+        <h2>¿Buscas una pieza o tienes una idea?</h2>
+        <a className="boton" href="./contacto.html">Contactar</a>
+      </section>
+      {visor}
+    </>
+  )
+}

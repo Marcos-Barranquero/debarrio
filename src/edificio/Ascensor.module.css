@@ -1,0 +1,27 @@
+.ascensor {
+  position: fixed; z-index: 20; right: max(1rem, (100vw - 72rem) / 4 - 3.4rem); top: 50%; translate: 0 -50%; width: 6.8rem; padding: 0.7rem;
+  background: linear-gradient(100deg, #cfd5d8, #eef1f2 45%, #c3cacd); color: #1b1d2a; border-radius: 0.5rem;
+  box-shadow: 0 0.6rem 1.6rem -0.6rem rgb(10 12 40 / 0.6), inset 0 0 0 1px rgb(255 255 255 / 0.7);
+}
+.visor { display: grid; place-items: center; height: 3rem; margin-bottom: 0.7rem; padding: 0.2rem; background: #15172a; color: #ffc93c; border-radius: 0.25rem; font-size: 0.82rem; font-weight: 700; line-height: 1.1; text-align: center; }
+.teclas { display: grid; justify-items: center; gap: min(0.35rem, 0.6svh); }
+.teclas a {
+  display: grid; place-items: center; width: min(2.75rem, 6.6svh); aspect-ratio: 1; border-radius: 50%; background: #f8f9f9; font-weight: 700; text-decoration: none;
+  box-shadow: 0 1px 2px rgb(20 20 40 / 0.5), inset 0 -2px 3px rgb(20 20 40 / 0.16); transition: transform 120ms ease, background-color 160ms ease;
+}
+.teclas a:active { transform: scale(0.93); }
+.teclas a[aria-current] { background: #ffc93c; box-shadow: 0 0 0 2px #e8321f, 0 0 0.9rem rgb(255 201 60 / 0.9); }
+@media (hover: hover) and (pointer: fine) { .teclas a:not([aria-current]):hover { background: #ffe9ad; } }
+.flechas { display: none; }
+@media (max-width: 64rem) {
+  .ascensor {
+    inset: auto 0 0; translate: none; width: auto; display: flex; align-items: center; gap: 0.6rem; border-radius: 0;
+    padding: 0.45rem 0.9rem max(0.45rem, env(safe-area-inset-bottom));
+  }
+  .teclas { display: none; }
+  .visor { flex: 1; order: 1; height: 2.75rem; margin: 0; font-size: 0.95rem; }
+  .flechas { display: contents; }
+  .flechas > * { min-width: 4.4rem; }
+  .flechas a { display: grid; place-items: center; min-height: 2.75rem; border-radius: 0.25rem; background: #f8f9f9; font-weight: 700; text-decoration: none; }
+  .flechas > :last-child { order: 2; }
+}

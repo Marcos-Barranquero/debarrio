@@ -1,0 +1,35 @@
+.planta { padding: 0 0 clamp(3.5rem, 7vw, 6rem); }
+/* Toldo verde de barrio, con el nombre de la técnica pintado. */
+.toldo {
+  position: relative; margin: 0 -0.8rem; padding: 1.5rem clamp(1.2rem, 4vw, 3.4rem) 1.9rem; color: #fff6dd;
+  background: repeating-linear-gradient(90deg, #0d6a48 0 3.5rem, #0a5a3c 3.5rem 7rem);
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - 0.85rem) no-repeat, radial-gradient(0.875rem 0.875rem at 50% 0, #000 98%, transparent) bottom left / 1.75rem 0.875rem repeat-x;
+}
+.toldo::before { content: ''; position: absolute; inset: 0 0 auto; height: 0.5rem; background: rgb(0 0 0 / 0.22); }
+.toldo h2 { font-size: clamp(1.9rem, 6.2vw, 5rem); line-height: 0.95; }
+.fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 2rem; padding: 1.2rem clamp(1.2rem, 4vw, 3.4rem) 1.3rem; }
+.fila p { max-width: 34rem; font-size: 1.12rem; font-weight: 550; }
+.cinta, .todas { min-height: 2.75rem; padding: 0; border: 0; background: none; font-weight: 700; text-decoration: underline 2px; text-underline-offset: 0.35em; cursor: pointer; }
+.todas { margin: 1.6rem clamp(1.2rem, 4vw, 3.4rem) 0; }
+.ventanas { display: flex; gap: clamp(1rem, 2.4vw, 2rem); padding: 0 clamp(1.2rem, 4vw, 3.4rem); }
+.ventanas[data-pares='1'] { max-width: 50rem; }
+.par { display: flex; flex-basis: 0; min-width: 0; gap: clamp(1rem, 2.4vw, 2rem); }
+.ventana { flex-basis: 0; min-width: 0; align-self: flex-start; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.hueco {
+  position: relative; display: block; overflow: hidden; background: #ffdf94; border: 0.55rem solid #fff6e2;
+  box-sizing: content-box; margin: 0; box-shadow: 0 0 0 1px rgb(60 14 6 / 0.35), inset 0 0 1rem rgb(0 0 0 / 0.4);
+}
+.hueco { width: calc(100% - 1.1rem); }
+.ventana::after { content: ''; display: block; height: 0.7rem; margin: 0 -0.35rem; background: #f0dfc0; box-shadow: 0 0.45rem 0.5rem -0.1rem rgb(50 10 5 / 0.55); }
+.hueco img { width: 100%; height: 100%; object-fit: cover; }
+.persiana {
+  position: absolute; inset: 0; transform: translateY(-38%); border-bottom: 0.45rem solid #b9ad92;
+  background: repeating-linear-gradient(#efe6cf 0 0.62rem, #cfc3a5 0.62rem 0.72rem, #a89b7c 0.72rem 0.78rem);
+  transition: transform 900ms cubic-bezier(0.5, 0, 0.2, 1); transition-delay: calc(var(--orden) * 110ms);
+}
+.ventanas[data-subidas='true'] .persiana { transform: translateY(-101%); }
+@media (max-width: 52rem) {
+  .ventanas { flex-direction: column; }
+  .toldo { margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .persiana { transition: none; } }

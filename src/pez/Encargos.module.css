@@ -1,0 +1,24 @@
+.seccion { display: grid; grid-template-columns: clamp(6rem, 13vw, 12rem) 1fr; padding: clamp(4rem, 9vw, 8rem) var(--margen); background-size: 980px; }
+.vertical {
+  position: sticky; top: 2rem; align-self: start; justify-self: start; writing-mode: vertical-rl; rotate: 180deg;
+  font-size: clamp(4rem, 10vw, 9.5rem); font-weight: 800; line-height: 0.8; letter-spacing: -0.045em;
+}
+.lista { display: grid; gap: clamp(4rem, 9vw, 8.5rem); }
+.encargo { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.encargo:nth-child(even) { grid-template-columns: 1fr 1.35fr; }
+.encargo:nth-child(even) .fotos { order: 2; }
+.fotos { display: flex; align-items: flex-end; gap: 1rem; }
+.fotos picture { flex: 1 1 0; }
+.fotos picture:nth-child(2) { margin-bottom: 2.5rem; }
+.fotos img { width: 100%; height: auto; box-shadow: 0 1rem 1.6rem -0.6rem rgb(30 35 40 / 0.4); }
+.fotos[data-fotos='1'] { justify-content: center; }
+.fotos[data-fotos='1'] picture { flex: 0 1 27rem; }
+.texto h3 { font-size: clamp(2rem, 3.6vw, 3.4rem); }
+.texto p { max-width: 25rem; margin-top: 1rem; font-size: 1.1rem; }
+.texto .precio { margin: 0.8rem 0 1.3rem; font-size: 1.6rem; font-weight: 700; }
+@media (max-width: 52rem) {
+  .seccion { grid-template-columns: 1fr; gap: 2rem; }
+  .vertical { position: static; writing-mode: initial; rotate: none; font-size: 19vw; }
+  .encargo, .encargo:nth-child(even) { grid-template-columns: 1fr; }
+  .encargo:nth-child(even) .fotos { order: 0; }
+}

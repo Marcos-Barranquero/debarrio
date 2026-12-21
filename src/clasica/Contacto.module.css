@@ -1,0 +1,13 @@
+.vias { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; text-align: center; }
+.vias li { padding: 2rem 1.2rem 1.4rem; border-radius: 4px; box-shadow: 0 1px 5px rgb(0 0 0 / 0.18); }
+.vias svg { color: var(--acento-texto); }
+.vias h2 { margin: 0.5rem 0 0.3rem; font-size: 1.4rem; }
+.vias a { display: inline-block; padding: 0.6rem 0; color: var(--acento-texto); font-weight: 700; overflow-wrap: anywhere; text-underline-offset: 0.25em; }
+.formulario { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem; max-width: 46rem; margin: auto; }
+.formulario label { display: grid; gap: 0.35rem; font-weight: 600; color: var(--tinta); }
+.formulario input, .formulario select, .formulario textarea { width: 100%; min-height: 3rem; padding: 0.7rem 0.9rem; border: 1px solid #85888f; border-radius: 3px; background: #fff; color: var(--tinta); font: inherit; font-weight: 400; }
+.formulario textarea { resize: vertical; }
+.ancho { grid-column: 1 / -1; }
+div.ancho { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+@media (max-width: 60rem) { .vias { gap: 1rem; } .vias li { padding-inline: 0.6rem; } .vias a { font-size: 0.95rem; } }
+@media (max-width: 48rem) { .vias, .formulario { grid-template-columns: 1fr; } }

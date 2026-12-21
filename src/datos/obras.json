@@ -1,0 +1,641 @@
+[
+  {
+    "slug": "pez-de-la-concha",
+    "titulo": "Pez de la concha",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-corazon",
+    "titulo": "Pez corazón",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-caracola",
+    "titulo": "Pez caracola",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-nacar",
+    "titulo": "Pez de nácar",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-rio",
+    "titulo": "Pez de río",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-barro",
+    "titulo": "Pez de barro",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "medusa-violeta",
+    "titulo": "Medusa violeta",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-fuego",
+    "titulo": "Pez de fuego",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "horizonte-verde",
+    "titulo": "Horizonte verde",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "sierra-roja",
+    "titulo": "Sierra roja",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "medusa-rosa",
+    "titulo": "Medusa rosa",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "medusa-de-corteza",
+    "titulo": "Medusa de corteza",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "mar-en-calma",
+    "titulo": "Mar en calma",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pargo",
+    "titulo": "Pargo",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "cebollas-y-ajo",
+    "titulo": "Cebollas y ajo",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-luna-lima",
+    "titulo": "Pez luna lima",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-luna-malva",
+    "titulo": "Pez luna malva",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-luna-azul",
+    "titulo": "Pez luna azul",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-lija",
+    "titulo": "Pez lija",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-orilla",
+    "titulo": "Pez de orilla",
+    "tecnica": "acuarela",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "hoja-de-monstera",
+    "titulo": "Hoja de monstera",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "palma",
+    "titulo": "Palma",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "remolino",
+    "titulo": "Remolino",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "bocadillo",
+    "titulo": "Bocadillo",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "campo-de-mostaza",
+    "titulo": "Campo de mostaza",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "gris-y-ocre",
+    "titulo": "Gris y ocre",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "orilla-turquesa",
+    "titulo": "Orilla turquesa",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "bosque-en-espiral",
+    "titulo": "Bosque en espiral",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "retrato-rojo",
+    "titulo": "Retrato rojo",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "lluvia-malva",
+    "titulo": "Lluvia malva",
+    "tecnica": "acrilico",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "sierra-granate",
+    "titulo": "Sierra granate",
+    "tecnica": "oleo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "botella-verde",
+    "titulo": "Bodegón de la botella verde",
+    "tecnica": "oleo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "manzanas-y-vaso",
+    "titulo": "Manzanas y vaso",
+    "tecnica": "oleo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "cafetera-de-cobre",
+    "titulo": "Cafetera de cobre",
+    "tecnica": "oleo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "estudio-de-van-gogh",
+    "titulo": "Estudio de Van Gogh",
+    "tecnica": "oleo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "caracol",
+    "titulo": "Caracol",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "farolas",
+    "titulo": "Farolas",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "rama",
+    "titulo": "Rama",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "formas-en-fuga",
+    "titulo": "Formas en fuga",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "olivo",
+    "titulo": "Olivo",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "figura-tumbada",
+    "titulo": "Figura tumbada",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "mancha-roja",
+    "titulo": "Mancha roja",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "estrella",
+    "titulo": "Estrella",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "risa",
+    "titulo": "Risa",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "bosque-con-luna",
+    "titulo": "Bosque con luna",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "semillas",
+    "titulo": "Semillas",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "huellas",
+    "titulo": "Huellas",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "troncos",
+    "titulo": "Troncos",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-espiral",
+    "titulo": "Pez espiral",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-a-rayas",
+    "titulo": "Pez a rayas",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "rostro",
+    "titulo": "Rostro",
+    "tecnica": "grabado",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-linea-azul",
+    "titulo": "Pez de línea azul",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-linea-rosa",
+    "titulo": "Pez de línea rosa",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "perfiles",
+    "titulo": "Perfiles",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "arboleda",
+    "titulo": "Arboleda",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "mano",
+    "titulo": "Mano",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "vasija",
+    "titulo": "Vasija",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "ondas-de-color",
+    "titulo": "Ondas de color",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "vidriera",
+    "titulo": "Vidriera",
+    "tecnica": "dibujo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "libelula",
+    "titulo": "Libélula",
+    "tecnica": "bajorrelieve",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-esmaltado",
+    "titulo": "Pez esmaltado",
+    "tecnica": "bajorrelieve",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "coral",
+    "titulo": "Coral",
+    "tecnica": "bajorrelieve",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "medusa-en-relieve",
+    "titulo": "Medusa en relieve",
+    "tecnica": "bajorrelieve",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-blanco",
+    "titulo": "Pez blanco",
+    "tecnica": "bajorrelieve",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-alambre",
+    "titulo": "Pez de alambre",
+    "tecnica": "escultura",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pez-de-piedra",
+    "titulo": "Pez de piedra",
+    "tecnica": "escultura",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "estanque",
+    "titulo": "Estanque",
+    "tecnica": "escultura",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "pareja-de-perros",
+    "titulo": "Pareja de perros",
+    "tecnica": "encargo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "perro-a-lapiz",
+    "titulo": "Perro a lápiz",
+    "tecnica": "encargo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "abrazo",
+    "titulo": "Abrazo",
+    "tecnica": "encargo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  },
+  {
+    "slug": "retratos-en-rojo",
+    "titulo": "Retratos en rojo",
+    "tecnica": "encargo",
+    "medidas": null,
+    "precio": null,
+    "disponible": true,
+    "provisional": true
+  }
+]

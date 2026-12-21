@@ -1,0 +1,11 @@
+@import '../comun/base.css';
+:root {
+  --agua: #8fd8d2; --tinta: #0c2b3d; --margen: clamp(1.25rem, 4vw, 4rem); --suelta: cubic-bezier(0.23, 1, 0.32, 1);
+  --visor-fondo: #10264f;
+  font-family: 'Albert Sans Variable', sans-serif; font-size: 106.25%; line-height: 1.5; color: var(--tinta); background: var(--agua); scroll-behavior: smooth;
+}
+:root[data-hondo='true'] { --tinta: #fff; }
+h1, h2, dt { font-family: 'Anybody Variable', sans-serif; font-stretch: 150%; font-weight: 800; line-height: 0.95; letter-spacing: -0.02em; }
+::selection { background: #ef2f86; color: #fff; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }

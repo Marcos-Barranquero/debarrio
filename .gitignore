@@ -1,0 +1,10 @@
+node_modules
+dist
+*.log
+# Obras sin marca de agua: nunca deben llegar a GitHub
+originales/
+referencias/
+# Herramientas de diseño locales
+.claude/
+.taste-skill/
+.impeccable/
