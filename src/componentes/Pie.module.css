@@ -1,6 +1,6 @@
 .pie {
-  background: var(--tinta);
-  color: #d5d6d9;
+  background: var(--pie);
+  color: var(--pie-texto);
   font-size: 0.95rem;
 }
 .columnas {
@@ -22,7 +22,7 @@
 .pie h2 {
   margin-bottom: 0.7rem;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--acento);
+  border-bottom: 2px solid var(--pie-acento);
   color: #fff;
   font-size: 1.25rem;
 }
@@ -39,7 +39,7 @@
 }
 .final {
   padding: 1.1rem 5rem 1.1rem var(--margen);
-  background: #1a1b1f;
+  background: var(--pie-final);
   text-align: center;
   font-size: 0.87rem;
 }

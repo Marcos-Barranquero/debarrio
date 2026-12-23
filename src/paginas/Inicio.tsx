@@ -69,10 +69,11 @@ export function Inicio() {
         />
         <div>
           <h2>Quién soy</h2>
-          <p>{BIOGRAFIA[0]}</p>
-          <p>{BIOGRAFIA[2]}</p>
-          <a className="boton" href="./quien-soy.html">
-            Conocer a Pablo
+          {BIOGRAFIA.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+          <a className="boton" href="./contacto.html">
+            Escribirme
           </a>
         </div>
       </section>

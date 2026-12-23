@@ -29,8 +29,8 @@
 .ficha a {
   flex: none;
   padding: 0.95rem 1.2rem 0.85rem;
-  background: var(--visor-tinta, #fff);
-  color: var(--visor-fondo, #17201f);
+  background: var(--boton);
+  color: var(--boton-texto);
   font-weight: 650;
   text-decoration: none;
 }

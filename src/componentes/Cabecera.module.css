@@ -11,8 +11,8 @@
   top: 0.5rem;
 }
 .superior {
-  background: var(--tinta);
-  color: #fff;
+  background: var(--superior);
+  color: var(--superior-texto);
   font-size: 0.85rem;
 }
 .superior > div {
@@ -43,7 +43,7 @@
   position: sticky;
   top: 0;
   z-index: 30;
-  background: #fff;
+  background: var(--cabecera);
   box-shadow: 0 1px 0 rgb(0 0 0 / 0.09);
   transition: box-shadow 250ms ease;
 }
@@ -60,7 +60,7 @@
   padding: 0 var(--margen);
 }
 .firma {
-  color: var(--tinta);
+  color: var(--cabecera-texto);
   padding: 0.6rem 0;
 }
 .firma span {
@@ -80,7 +80,7 @@
   font-family: var(--titulos);
   font-weight: 600;
   font-size: 1.08rem;
-  color: var(--tinta);
+  color: var(--cabecera-texto);
   text-decoration: none;
 }
 .menu > ul > li > a {
@@ -90,7 +90,7 @@
   transition: border-color 200ms ease;
 }
 .menu > ul > li > a[aria-current] {
-  border-color: var(--acento);
+  border-color: var(--cabecera-acento);
 }
 .menu li ul {
   position: absolute;
@@ -98,8 +98,8 @@
   left: 0;
   width: 15.5rem;
   padding: 0.5rem 0;
-  background: #fff;
-  border-top: 3px solid var(--acento);
+  background: var(--cabecera);
+  border-top: 3px solid var(--cabecera-acento);
   box-shadow: 0 8px 22px rgb(0 0 0 / 0.17);
   visibility: hidden;
   opacity: 0;
@@ -127,10 +127,10 @@
     transition-delay: 0s;
   }
   .menu > ul > li:hover > a {
-    border-color: var(--acento);
+    border-color: var(--cabecera-acento);
   }
   .menu li ul a:hover {
-    background: var(--gris);
+    background: var(--cabecera-encima);
   }
 }
 .abrir {
@@ -146,7 +146,7 @@
   margin: 0;
   padding: 0;
   border: 0;
-  background: var(--tinta);
+  background: var(--pie);
   color: #fff;
   transform: translateX(100%);
   transition:
@@ -222,8 +222,8 @@
   text-decoration: none;
 }
 .panel nav a[aria-current] {
-  box-shadow: inset 4px 0 var(--acento);
-  color: var(--acento);
+  box-shadow: inset 4px 0 var(--pie-acento);
+  color: var(--pie-acento);
 }
 .panel nav li ul {
   background: rgb(0 0 0 / 0.22);
@@ -255,7 +255,7 @@
   width: 3.6rem;
   height: 3.6rem;
   border-radius: 50%;
-  background: #128c4b;
+  background: var(--flotante);
   color: #fff;
   box-shadow: 0 3px 12px rgb(0 0 0 / 0.32);
 }
@@ -266,7 +266,7 @@
   .abrir {
     display: grid;
     margin-right: -0.6rem;
-    color: var(--tinta);
+    color: var(--cabecera-texto);
   }
   .barra {
     min-height: 4.2rem;

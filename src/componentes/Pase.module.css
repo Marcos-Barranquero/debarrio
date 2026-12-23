@@ -28,7 +28,7 @@
   position: absolute;
   z-index: 1;
   inset: 0;
-  background: rgb(24 25 30 / 0.52);
+  background: var(--velo);
 }
 .texto {
   position: relative;
@@ -50,6 +50,10 @@
   max-width: 34rem;
   font-size: clamp(1.08rem, 1.7vw, 1.35rem);
   line-height: 1.5;
+}
+.texto a {
+  background: var(--boton);
+  color: var(--boton-texto);
 }
 .flecha {
   position: absolute;
@@ -98,8 +102,8 @@
   border-radius: 50%;
 }
 .puntos button[aria-current="true"]::before {
-  background: var(--acento);
-  border-color: var(--acento);
+  background: var(--pie-acento);
+  border-color: var(--pie-acento);
 }
 @media (max-width: 48rem) {
   .flecha {

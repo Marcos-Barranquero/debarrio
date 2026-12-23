@@ -1,17 +1,53 @@
 @import "./base.css";
 :root {
-  --tinta: #26282c;
-  --gris: #f4f4f2;
-  --acento: #f0b323;
-  --acento-texto: #7d5200;
+  /* Colores del pez: grises, rosa y turquesa. */
+  --rosa: #f2a7b9;
+  --rosa-palido: #f3cfd6;
+  --rosa-fuerte: #c91f6a;
+  --turquesa: #0b7673;
+  --turquesa-vivo: #14a59c;
+  --tinta: #17201f;
+
+  /* Dónde va cada uno: manda el rosa y el turquesa acompaña. */
+  --texto: #3f4a48;
+  --papel: #eef1ef;
+  --gris: #d9dedc;
+  --acento: var(--turquesa-vivo);
+  --acento-texto: #ad1558;
+  --superior: var(--turquesa);
+  --superior-texto: #fff;
+  --cabecera: var(--papel);
+  --cabecera-texto: var(--tinta);
+  --cabecera-acento: var(--rosa-fuerte);
+  --cabecera-encima: var(--rosa-palido);
+  --boton: var(--rosa-fuerte);
+  --boton-texto: #fff;
+  --boton-encima: #a81356;
+  --partida: var(--rosa);
+  --partida-texto: var(--tinta);
+  --partida-boton: var(--tinta);
+  --partida-boton-texto: #fff;
+  --franja: var(--turquesa);
+  --franja-texto: #fff;
+  --franja-boton: var(--rosa-palido);
+  --franja-boton-texto: var(--tinta);
+  --franja-boton-encima: #fff;
+  --pie: var(--tinta);
+  --pie-texto: #d3dad8;
+  --pie-acento: var(--rosa);
+  --pie-final: #0e1514;
+  --flotante: var(--turquesa);
+  --velo: rgb(18 32 32 / 0.5);
+  --velo-banda: rgb(18 32 32 / 0.62);
+  --velo-obra: rgb(8 79 77 / 0.88);
   --ancho: 71rem;
   --margen: clamp(1.1rem, 4vw, 2.5rem);
   --titulos: "Josefin Sans Variable", "Century Gothic", sans-serif;
-  --visor-fondo: #26282c;
+  --visor-fondo: var(--tinta);
   font-family: "Open Sans Variable", Arial, sans-serif;
   line-height: 1.7;
-  color: #4a4d54;
-  background: #fff;
+  color: var(--texto);
+  background: var(--papel);
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
@@ -25,18 +61,22 @@ h3 {
   text-wrap: balance;
 }
 ::selection {
-  background: var(--acento);
+  background: var(--rosa);
   color: var(--tinta);
 }
 :focus-visible {
-  outline: 3px solid #2166c9;
+  outline: 3px solid var(--tinta);
+  box-shadow: 0 0 0 3px #fff;
   outline-offset: 3px;
 }
 .bloque {
   padding: clamp(3.2rem, 7vw, 5.5rem) max(var(--margen), (100% - var(--ancho)) / 2);
 }
 .gris {
-  background: var(--gris);
+  color: var(--tinta);
+  background:
+    linear-gradient(rgb(238 241 239 / 0.6) 0 0),
+    url("./assets/terrazo.webp") center / 980px;
 }
 .titular {
   max-width: 42rem;
@@ -59,8 +99,8 @@ h3 {
   padding: 0.95rem 1.7rem 0.8rem;
   border: 0;
   border-radius: 3px;
-  background: var(--acento);
-  color: var(--tinta);
+  background: var(--boton);
+  color: var(--boton-texto);
   font-family: var(--titulos);
   font-size: 1.05rem;
   font-weight: 700;
@@ -75,10 +115,10 @@ h3 {
 }
 @media (hover: hover) and (pointer: fine) {
   .boton:hover {
-    background: #ffcb4d;
+    background: var(--boton-encima);
   }
   .secundario:hover {
-    background: #44474e;
+    background: #3f4a48;
   }
 }
 @media (prefers-reduced-motion: reduce) {

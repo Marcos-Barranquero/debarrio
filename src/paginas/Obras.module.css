@@ -11,7 +11,7 @@
 .filtros button {
   min-height: 2.75rem;
   padding: 0.2rem 1.1rem 0;
-  border: 1px solid #c9cacd;
+  border: 1px solid #8c9693;
   border-radius: 3px;
   background: #fff;
   color: var(--tinta);
@@ -21,8 +21,9 @@
   transition: background-color 160ms ease;
 }
 .filtros button[aria-pressed="true"] {
-  border-color: var(--acento);
-  background: var(--acento);
+  border-color: var(--boton);
+  background: var(--boton);
+  color: var(--boton-texto);
 }
 .obras {
   display: grid;
@@ -67,7 +68,7 @@
     display: grid;
     align-content: center;
     padding: 1rem;
-    background: rgb(24 25 30 / 0.8);
+    background: var(--velo-obra);
     color: #fff;
     opacity: 0;
     transition: opacity 220ms ease;

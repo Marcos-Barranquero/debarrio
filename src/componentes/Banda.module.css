@@ -19,7 +19,7 @@
   position: absolute;
   z-index: 1;
   inset: 0;
-  background: rgb(24 25 30 / 0.66);
+  background: var(--velo-banda);
 }
 .banda > div {
   position: relative;
