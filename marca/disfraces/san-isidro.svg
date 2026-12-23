@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 190">
+  <defs>
+    <clipPath id="copa"><path d="M44 142C36 78 92 30 168 32c74 2 122 44 116 110-70-16-168-18-240 0z"/></clipPath>
+  </defs>
+  <path d="M44 142C36 78 92 30 168 32c74 2 122 44 116 110-70-16-168-18-240 0z" fill="#e9e6df"/>
+  <g clip-path="url(#copa)" stroke="#2c3238" fill="none">
+    <g stroke-width="11" opacity=".72"><path d="M70 20v140M106 20v140M142 20v140M178 20v140M214 20v140M250 20v140M286 20v140"/></g>
+    <g stroke-width="11" opacity=".6"><path d="M20 58c90-16 190-16 280 0M20 90c90-16 190-16 280 0M20 122c90-16 190-16 280 0"/></g>
+  </g>
+  <path d="M34 146c74-26 176-26 256-4 14 8 10 26-4 26-80-18-168-14-236 10-22 2-32-22-16-32z" fill="#23282d"/>
+  <path d="M250 132c-22 4-34-14-26-28-8-14 6-32 22-26 10-14 32-8 32 8 16 4 18 26 4 32-2 14-20 22-32 14z" fill="#d3202f"/>
+  <path d="M238 104c8-10 20-10 28 0M240 116c8 6 18 6 26-2M250 90c4 4 6 10 4 18" stroke="#8c0d26" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M246 130c-4 14-2 24 6 34M252 146c10-6 20-6 26 0" stroke="#3f8f3a" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>

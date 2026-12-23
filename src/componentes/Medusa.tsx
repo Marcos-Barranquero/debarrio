@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
+import { disfrazDe } from './disfraces.ts'
 import s from './Medusa.module.css'
-import { dibujar, LIENZO } from './medusa.ts'
+import { AIRE, dibujar, LIENZO, type Puesto } from './medusa.ts'
 import { useMedia } from './useMedia.ts'
 
 /** Con margen de sobra acompaña al bajar la página; si no, espera quieta al final. */
@@ -29,10 +30,12 @@ export function Medusa({ suelta }: { suelta: boolean }) {
     const calma = matchMedia('(prefers-reduced-motion: reduce)').matches
     const densidad = Math.min(2, devicePixelRatio)
     canvas.width = LIENZO.ancho * densidad
-    canvas.height = LIENZO.alto * densidad
+    canvas.height = (LIENZO.alto + AIRE) * densidad
     ctx.scale(densidad, densidad)
 
     const foto = new Image()
+    const disfraz = disfrazDe(new Date(), location.search)
+    let puesto: Puesto | undefined
     const raton = { x: -1, y: -1 }
     let x = suelta ? -LIENZO.ancho : 0
     let y = suelta ? innerHeight * 0.3 : 0
@@ -74,11 +77,8 @@ export function Medusa({ suelta }: { suelta: boolean }) {
         mira += limitar(lejos / 500, 0.7) * limitar((raton.y - r.y) / 300, 1) * -1
       }
       giro += (mira - giro) * (1 - Math.exp(-dt * 3))
-      dibujar(ctx, foto, {
-        tiempo: (ahora / 1000) * (asustada ? 1.8 : 1),
-        giro,
-        arrastre: limitar(-vx * 6, 26),
-      })
+      const tiempo = (ahora / 1000) * (asustada ? 1.8 : 1)
+      dibujar(ctx, foto, { tiempo, giro, arrastre: limitar(-vx * 6, 26) }, puesto)
     }
 
     const mover = (e: PointerEvent) => {
@@ -99,8 +99,17 @@ export function Medusa({ suelta }: { suelta: boolean }) {
         cuadro = requestAnimationFrame(pintar)
       }
     })
+    const quieta = () => dibujar(ctx, foto, { tiempo: 0, giro: 0, arrastre: 0 }, puesto)
     foto.onload = () => {
-      if (calma) return dibujar(ctx, foto, { tiempo: 0, giro: 0, arrastre: 0 })
+      if (disfraz) {
+        const dibujo = new Image()
+        dibujo.onload = () => {
+          puesto = { ...disfraz, dibujo }
+          if (calma) quieta()
+        }
+        dibujo.src = `${import.meta.env.BASE_URL}disfraces/${disfraz.id}.webp`
+      }
+      if (calma) return quieta()
       addEventListener('pointermove', mover, { passive: true })
       canvas.addEventListener('click', asustar)
       vigia.observe(div)
@@ -139,7 +148,7 @@ export function Medusa({ suelta }: { suelta: boolean }) {
         </i>
       )}
       <div ref={caja} style={suelta ? { transform: `translateX(-${LIENZO.ancho}px)` } : undefined}>
-        <canvas ref={lienzo} style={{ width: LIENZO.ancho, height: LIENZO.alto }} />
+        <canvas ref={lienzo} style={{ width: LIENZO.ancho, height: LIENZO.alto + AIRE, marginTop: -AIRE }} />
       </div>
     </div>
   )

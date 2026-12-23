@@ -24,6 +24,7 @@
     "test:e2e": "playwright test",
     "comprobar": "pnpm lint && pnpm test && pnpm obras:comprobar && pnpm build && pnpm test:e2e",
     "obras": "node scripts/obras.ts",
+    "disfraces": "node scripts/disfraces.ts",
     "obras:comprobar": "node scripts/comprobar.ts"
   },
   "dependencies": {

@@ -46,6 +46,10 @@ La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 1. Pon el nombre de la foto en `src/datos/contenido.ts`. Las fotos que no son obras van en `originales/taller/`.
 2. Ejecuta `pnpm obras`. Si el recorte corta algo importante, ajústalo en `ENCUADRES`, en `src/datos/recortes.ts`.
 
+## Vestir a la medusa
+
+En fechas señaladas la medusa del inicio se pone algo. Las fechas están en `src/componentes/disfraces.ts` y los dibujos, en `marca/disfraces/`. Al cambiar un dibujo, ejecuta `pnpm disfraces`. Para verla cualquier día, añade a la dirección `?disfraz=navidad`, `reyes`, `pascua`, `san-isidro` o `halloween`.
+
 ## Cambiar de dominio
 
 Pon la dirección nueva en `src/datos/sitio.ts`. Los enlaces que se comparten, el mapa del sitio y las redirecciones de la dirección antigua salen de ahí.
