@@ -53,7 +53,94 @@ export const TECNICAS_TEXTO: { id: Tecnica; nombre: string; texto: string; porta
     texto: 'Madera, piedra, alambre y objetos que empiezan otra vida.',
     portada: 'estanque',
   },
+  {
+    id: 'mascotas',
+    nombre: 'Retratos de mascotas',
+    texto: 'Tu perro, tu gato o quien te espere en casa, a partir de tus fotos.',
+    portada: 'pareja-de-perros',
+  },
 ]
+
+/** Pase de la portada. `centro` es lo que queda a la vista en el móvil, donde la foto se estrecha. */
+export const VISTAS: {
+  foto: string
+  centro?: string
+  titulo: string
+  texto: string
+  boton: string
+  href: string
+}[] = [
+  { foto: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: './obras.html' },
+  {
+    foto: 'bocadillo',
+    titulo: 'Creaciones por encargo',
+    texto: 'Retratos de mascotas, grabados para bodas, bajorrelieves y fotograbados.',
+    boton: 'Ver los encargos',
+    href: './index.html#encargos',
+  },
+  {
+    foto: 'pablo-con-los-peces',
+    centro: '80%',
+    titulo: 'Pablo de Barrio',
+    texto: 'Artista plástico. Pintura, grabado, escultura y upcycling en Madrid.',
+    boton: 'Quién soy',
+    href: './quien-soy.html',
+  },
+]
+
+/** Obras que salen en el inicio. */
+export const DESTACADAS = ['pez-de-nacar', 'medusa-rosa', 'pez-esmaltado']
+
+/** Fondo del título de cada página. */
+export const FONDOS = { 'quien-soy': 'horizonte-verde', obras: 'pez-de-linea-azul', contacto: 'pez-de-rio' }
+
+export const TALLER = [
+  { foto: 'pablo-con-los-peces', alt: 'Pablo, con el pelo rosa, inclinado sobre la mesa mientras monta cinco peces' },
+  { foto: 'azulejos', alt: 'Dos manos dibujan con pasta blanca sobre un azulejo, en una mesa con té' },
+]
+
+/** Obras a medias, paso a paso. */
+export const PROCESOS = {
+  peces: {
+    titulo: 'Cómo nace un pez',
+    texto: 'Trabajo varios a la vez, y ninguno sale como el de al lado.',
+    forma: 'tarjeta' as const,
+    pasos: [
+      {
+        foto: 'peces-pintados',
+        texto: 'Empiezo por la acuarela. Pinto solo el cuerpo y lo dejo secar.',
+        alt: 'Siete cuerpos de pez en acuarela, sin cabeza ni cola, secándose sobre un tablero',
+      },
+      {
+        foto: 'elegir-piedras',
+        texto: 'Después rebusco entre piedras, conchas y vidrios.',
+        alt: 'Una mano elige conchas de una bolsa, junto a las acuarelas',
+      },
+      {
+        foto: 'peces-montados',
+        texto: 'Pruebo piezas hasta que cada pez encuentra su cabeza y su cola.',
+        alt: 'Los mismos peces, ya con piedras y conchas en la cabeza y la cola',
+      },
+    ],
+  },
+  mascotas: {
+    titulo: 'De la tinta al color',
+    texto: 'El mismo retrato, a medias y terminado.',
+    forma: 'vertical' as const,
+    pasos: [
+      {
+        foto: 'perros-a-tinta',
+        texto: 'Primero, el pelo, trazo a trazo.',
+        alt: 'Dos perros dibujados a tinta, sin color',
+      },
+      {
+        foto: 'pareja-de-perros',
+        texto: 'Luego, el color.',
+        alt: 'El mismo retrato terminado, con los arneses azul y rojo',
+      },
+    ],
+  },
+}
 
 export interface Encargo {
   id: string

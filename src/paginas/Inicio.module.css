@@ -33,9 +33,6 @@
   margin-bottom: 0.4rem;
   font-size: 1.35rem;
 }
-.encargos img {
-  object-position: 50% 12%;
-}
 .encargos .tarjeta p:not(.precio) {
   font-size: 0.95rem;
   line-height: 1.6;

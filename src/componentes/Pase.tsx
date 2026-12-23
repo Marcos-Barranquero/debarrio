@@ -1,27 +1,9 @@
 import { useEffect, useState } from 'react'
-import { MARCA } from '../datos/contenido.ts'
-import { obra } from '../datos/obras.ts'
-import { Imagen } from './Imagen.tsx'
+import { VISTAS } from '../datos/contenido.ts'
 import { CaretLeftIcon, CaretRightIcon, PauseIcon, PlayIcon } from './iconos.ts'
 import s from './Pase.module.css'
+import { Recorte } from './Recorte.tsx'
 
-const VISTAS = [
-  { obra: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: './obras.html' },
-  {
-    obra: 'bocadillo',
-    titulo: 'Creaciones por encargo',
-    texto: 'Retratos de mascotas, grabados para bodas, bajorrelieves y fotograbados.',
-    boton: 'Ver los encargos',
-    href: './index.html#encargos',
-  },
-  {
-    obra: 'formas-en-fuga',
-    titulo: 'Pablo de Barrio',
-    texto: 'Artista plástico. Pintura, grabado, escultura y upcycling en Madrid.',
-    boton: 'Quién soy',
-    href: './quien-soy.html',
-  },
-]
 const PAUSA = 6500
 
 /** Pase de imágenes a todo el ancho. Se detiene al señalarlo, al enfocarlo o con su botón. */
@@ -50,8 +32,8 @@ export function Pase() {
       {VISTAS.map((v, i) => {
         const Titulo = i === 0 ? 'h1' : 'h2'
         return (
-          <div key={v.obra} className={s.vista} data-activa={i === actual} inert={i !== actual}>
-            <Imagen obra={obra(v.obra)} sizes="100vw" prioridad={i === 0} alt="" />
+          <div key={v.foto} className={s.vista} data-activa={i === actual} inert={i !== actual}>
+            <Recorte foto={v.foto} forma="fondo" sizes="100vw" prioridad={i === 0} centro={v.centro} />
             <div className={s.texto}>
               <Titulo>{v.titulo}</Titulo>
               <p>{v.texto}</p>
@@ -71,7 +53,7 @@ export function Pase() {
       <div className={s.puntos}>
         {VISTAS.map((v, i) => (
           <button
-            key={v.obra}
+            key={v.foto}
             type="button"
             aria-label={`Ver ${v.titulo}`}
             aria-current={i === actual}

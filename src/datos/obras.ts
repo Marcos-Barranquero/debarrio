@@ -9,6 +9,7 @@ export const TECNICAS = {
   dibujo: 'Dibujo',
   bajorrelieve: 'Bajorrelieve',
   escultura: 'Escultura y upcycling',
+  mascotas: 'Retrato de mascota',
   encargo: 'Encargo',
 } as const
 

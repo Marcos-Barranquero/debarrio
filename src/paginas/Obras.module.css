@@ -10,7 +10,7 @@
 }
 .filtros button {
   min-height: 2.75rem;
-  padding: 0.2rem 1.1rem 0;
+  padding: 0.2rem 0.95rem 0;
   border: 1px solid #8c9693;
   border-radius: 3px;
   background: #fff;
@@ -47,6 +47,8 @@
   height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  /* En las verticales lo importante suele estar arriba: caras, copas, medusas. */
+  object-position: 50% 15%;
 }
 .obras span {
   display: block;
@@ -90,4 +92,8 @@
   .filtros button {
     padding-inline: 0.8rem;
   }
+}
+.mas {
+  margin-top: 2.8rem;
+  text-align: center;
 }

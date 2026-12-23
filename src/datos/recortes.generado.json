@@ -1,0 +1,366 @@
+{
+  "abrazo-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#b89858",
+    "anchos": [480, 880],
+    "huella": "dbf80939d938bd2c",
+    "archivos": {
+      "abrazo-tarjeta-480.avif": "4d576a3c1623aaef",
+      "abrazo-tarjeta-480.webp": "98da9fd9b7615dc7",
+      "abrazo-tarjeta-880.avif": "ee885d99029ee921",
+      "abrazo-tarjeta-880.webp": "429af8c6a848cafd"
+    }
+  },
+  "azulejos-vertical": {
+    "ancho": 880,
+    "alto": 1100,
+    "color": "#585858",
+    "anchos": [480, 880],
+    "huella": "8f978f6ed4f241dd",
+    "archivos": {
+      "azulejos-vertical-480.avif": "b42b2d580e634985",
+      "azulejos-vertical-480.webp": "1f59dc6a9cda13fa",
+      "azulejos-vertical-880.avif": "7e33f1f8b0995fab",
+      "azulejos-vertical-880.webp": "2d458d4f3cdef5d5"
+    }
+  },
+  "bocadillo-fondo": {
+    "ancho": 1440,
+    "alto": 810,
+    "color": "#5898a8",
+    "anchos": [960, 1440],
+    "huella": "4b28f0bc35687dd6",
+    "archivos": {
+      "bocadillo-fondo-960.avif": "f78d40ec80caf7b2",
+      "bocadillo-fondo-960.webp": "36ddf2de911a6c28",
+      "bocadillo-fondo-1440.avif": "2bf46760ef7adc27",
+      "bocadillo-fondo-1440.webp": "c4f7db29ae14818e"
+    }
+  },
+  "coral-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#e8c8b8",
+    "anchos": [480, 880],
+    "huella": "348d8e8775a6ad0d",
+    "archivos": {
+      "coral-tarjeta-480.avif": "898565a2aace2e0a",
+      "coral-tarjeta-480.webp": "ad66a8b03655ac41",
+      "coral-tarjeta-880.avif": "ecdf9563f525ebd8",
+      "coral-tarjeta-880.webp": "94435f8adf2670e7"
+    }
+  },
+  "elegir-piedras-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#685848",
+    "anchos": [480, 880],
+    "huella": "e9f0a1b66745874b",
+    "archivos": {
+      "elegir-piedras-tarjeta-480.avif": "41117fb54a8ff0e7",
+      "elegir-piedras-tarjeta-480.webp": "859f73e5a405f4e3",
+      "elegir-piedras-tarjeta-880.avif": "442e98f5a7b66569",
+      "elegir-piedras-tarjeta-880.webp": "39e2eed9fbad1a83"
+    }
+  },
+  "estanque-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#e8e8d8",
+    "anchos": [320, 640],
+    "huella": "7cfd60b7ce5a8aea",
+    "archivos": {
+      "estanque-circulo-320.avif": "7995938d3942231e",
+      "estanque-circulo-320.webp": "ab3c05bc0f24009c",
+      "estanque-circulo-640.avif": "f6833a76135c1c22",
+      "estanque-circulo-640.webp": "c9754ec7bb2863fc"
+    }
+  },
+  "hoja-de-monstera-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#c8c8c8",
+    "anchos": [320, 640],
+    "huella": "2f693599af6428ca",
+    "archivos": {
+      "hoja-de-monstera-circulo-320.avif": "451ded7e7edfc0cb",
+      "hoja-de-monstera-circulo-320.webp": "d959c844d467ee3e",
+      "hoja-de-monstera-circulo-640.avif": "ebbb0975b24e682c",
+      "hoja-de-monstera-circulo-640.webp": "12cc868649f3703e"
+    }
+  },
+  "horizonte-verde-fondo": {
+    "ancho": 1440,
+    "alto": 810,
+    "color": "#c8d8d8",
+    "anchos": [960, 1440],
+    "huella": "732f86bf667719a5",
+    "archivos": {
+      "horizonte-verde-fondo-960.avif": "85edcdd2d2b476f2",
+      "horizonte-verde-fondo-960.webp": "66b7ec86beb8a862",
+      "horizonte-verde-fondo-1440.avif": "aaea0fe993a32761",
+      "horizonte-verde-fondo-1440.webp": "b5262b52ca0328e4"
+    }
+  },
+  "medusa-rosa-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#c8c8c8",
+    "anchos": [480, 880],
+    "huella": "fab2227def0c961a",
+    "archivos": {
+      "medusa-rosa-tarjeta-480.avif": "53eab5a73ab704e9",
+      "medusa-rosa-tarjeta-480.webp": "52140b03ed7dbabe",
+      "medusa-rosa-tarjeta-880.avif": "5b74a0f25afa6c11",
+      "medusa-rosa-tarjeta-880.webp": "20e1d63c6b349d33"
+    }
+  },
+  "pablo-con-los-peces-fondo": {
+    "ancho": 1539,
+    "alto": 866,
+    "color": "#c8b8a8",
+    "anchos": [960, 1539],
+    "huella": "62d962d058abf96d",
+    "archivos": {
+      "pablo-con-los-peces-fondo-960.avif": "a733bc63a2f3a3cc",
+      "pablo-con-los-peces-fondo-960.webp": "4d560a6c9fb97408",
+      "pablo-con-los-peces-fondo-1539.avif": "3a8f46a9000e5494",
+      "pablo-con-los-peces-fondo-1539.webp": "e1f9f71db864e8a5"
+    }
+  },
+  "pablo-con-los-peces-vertical": {
+    "ancho": 880,
+    "alto": 1100,
+    "color": "#382818",
+    "anchos": [480, 880],
+    "huella": "a16459585a4a7c65",
+    "archivos": {
+      "pablo-con-los-peces-vertical-480.avif": "af711be14b0f3c5b",
+      "pablo-con-los-peces-vertical-480.webp": "5417afb87686a737",
+      "pablo-con-los-peces-vertical-880.avif": "8a16728818bd6e28",
+      "pablo-con-los-peces-vertical-880.webp": "25ed757beb3bec84"
+    }
+  },
+  "pareja-de-perros-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#d8d8d8",
+    "anchos": [320, 640],
+    "huella": "e092c0ac51b64d70",
+    "archivos": {
+      "pareja-de-perros-circulo-320.avif": "7a6685795255d9c9",
+      "pareja-de-perros-circulo-320.webp": "1f5d650a53773d82",
+      "pareja-de-perros-circulo-640.avif": "5a31edeb6ca5893c",
+      "pareja-de-perros-circulo-640.webp": "c33ad37f859e7772"
+    }
+  },
+  "pareja-de-perros-vertical": {
+    "ancho": 880,
+    "alto": 1100,
+    "color": "#d8d8d8",
+    "anchos": [480, 880],
+    "huella": "2bc82e98dabe43f9",
+    "archivos": {
+      "pareja-de-perros-vertical-480.avif": "549c12a9d38de60d",
+      "pareja-de-perros-vertical-480.webp": "7d0456bd9754e4e9",
+      "pareja-de-perros-vertical-880.avif": "93dc1a2f2cd610e1",
+      "pareja-de-perros-vertical-880.webp": "64b1fce7b98d5521"
+    }
+  },
+  "peces-montados-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#c8c8b8",
+    "anchos": [480, 880],
+    "huella": "4c36d7134823605b",
+    "archivos": {
+      "peces-montados-tarjeta-480.avif": "5fcb18e6d755e192",
+      "peces-montados-tarjeta-480.webp": "cceca76f2896e4c5",
+      "peces-montados-tarjeta-880.avif": "de51720c38988abb",
+      "peces-montados-tarjeta-880.webp": "58d21f545f0e16ec"
+    }
+  },
+  "peces-pintados-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#d8d8c8",
+    "anchos": [480, 880],
+    "huella": "9abe295492bb5d76",
+    "archivos": {
+      "peces-pintados-tarjeta-480.avif": "a11711598495a2a8",
+      "peces-pintados-tarjeta-480.webp": "162731a7f78c09be",
+      "peces-pintados-tarjeta-880.avif": "be943be9c51bf303",
+      "peces-pintados-tarjeta-880.webp": "c3af491212feef4f"
+    }
+  },
+  "perro-a-lapiz-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#c8c8a8",
+    "anchos": [480, 880],
+    "huella": "98e8b341ac10759f",
+    "archivos": {
+      "perro-a-lapiz-tarjeta-480.avif": "1c8ab3cada247594",
+      "perro-a-lapiz-tarjeta-480.webp": "d1e6e7d9d9e7c289",
+      "perro-a-lapiz-tarjeta-880.avif": "ea77927b70088a68",
+      "perro-a-lapiz-tarjeta-880.webp": "15317c965ac0bebb"
+    }
+  },
+  "perros-a-tinta-vertical": {
+    "ancho": 880,
+    "alto": 1100,
+    "color": "#c8b8b8",
+    "anchos": [480, 880],
+    "huella": "a72a731c0b21b7de",
+    "archivos": {
+      "perros-a-tinta-vertical-480.avif": "fb6bcffe43b3b457",
+      "perros-a-tinta-vertical-480.webp": "f4f8b5c8195057ff",
+      "perros-a-tinta-vertical-880.avif": "86431bdc5bc5a7dc",
+      "perros-a-tinta-vertical-880.webp": "c878f4d23711db1e"
+    }
+  },
+  "pez-caracola-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#d8d8c8",
+    "anchos": [320, 640],
+    "huella": "165e727a8e04b599",
+    "archivos": {
+      "pez-caracola-circulo-320.avif": "87348bac696fba56",
+      "pez-caracola-circulo-320.webp": "bae3bd04343edfb4",
+      "pez-caracola-circulo-640.avif": "c4c37cc2c9d80c53",
+      "pez-caracola-circulo-640.webp": "830b199558d4cc6f"
+    }
+  },
+  "pez-de-linea-azul-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#d8d8d8",
+    "anchos": [320, 640],
+    "huella": "038e183ff9f9ad2f",
+    "archivos": {
+      "pez-de-linea-azul-circulo-320.avif": "c2a83bb057bd93ad",
+      "pez-de-linea-azul-circulo-320.webp": "b8bc9fdb5e854b8c",
+      "pez-de-linea-azul-circulo-640.avif": "41c4a11eb8416967",
+      "pez-de-linea-azul-circulo-640.webp": "0537cc0270f0978c"
+    }
+  },
+  "pez-de-linea-azul-fondo": {
+    "ancho": 1440,
+    "alto": 810,
+    "color": "#d8d8d8",
+    "anchos": [960, 1440],
+    "huella": "05cc89f1cf3bfb36",
+    "archivos": {
+      "pez-de-linea-azul-fondo-960.avif": "a291e2262a689d68",
+      "pez-de-linea-azul-fondo-960.webp": "e2de4f2d39be0864",
+      "pez-de-linea-azul-fondo-1440.avif": "e993c97f4b354161",
+      "pez-de-linea-azul-fondo-1440.webp": "21e67c08381f29f8"
+    }
+  },
+  "pez-de-nacar-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#d8d8c8",
+    "anchos": [480, 880],
+    "huella": "4f51b88ad2dade78",
+    "archivos": {
+      "pez-de-nacar-tarjeta-480.avif": "4d81ce0c4d980369",
+      "pez-de-nacar-tarjeta-480.webp": "026dea2d7d80e2f5",
+      "pez-de-nacar-tarjeta-880.avif": "3dfb714407cd1e47",
+      "pez-de-nacar-tarjeta-880.webp": "26bd66a635234dfe"
+    }
+  },
+  "pez-de-rio-fondo": {
+    "ancho": 1440,
+    "alto": 810,
+    "color": "#d8d8c8",
+    "anchos": [960, 1440],
+    "huella": "07d7052dca316039",
+    "archivos": {
+      "pez-de-rio-fondo-960.avif": "23e53e393082f7ac",
+      "pez-de-rio-fondo-960.webp": "91de7ec2cc025dc9",
+      "pez-de-rio-fondo-1440.avif": "de0af57ba5c78589",
+      "pez-de-rio-fondo-1440.webp": "8c82a4a78e443ad9"
+    }
+  },
+  "pez-esmaltado-circulo": {
+    "ancho": 501,
+    "alto": 501,
+    "color": "#081838",
+    "anchos": [320, 501],
+    "huella": "62b345afb4bee0f0",
+    "archivos": {
+      "pez-esmaltado-circulo-320.avif": "6c0a566ad00ed48b",
+      "pez-esmaltado-circulo-320.webp": "dd8cb35a20887fd3",
+      "pez-esmaltado-circulo-501.avif": "e76b36bb6f092d99",
+      "pez-esmaltado-circulo-501.webp": "7abaf967612bbb98"
+    }
+  },
+  "pez-esmaltado-tarjeta": {
+    "ancho": 644,
+    "alto": 483,
+    "color": "#081838",
+    "anchos": [480, 644],
+    "huella": "192149c23d53f823",
+    "archivos": {
+      "pez-esmaltado-tarjeta-480.avif": "5586d3d5a46ec967",
+      "pez-esmaltado-tarjeta-480.webp": "f0bf6b4f86023b0e",
+      "pez-esmaltado-tarjeta-644.avif": "43370d78f15616fe",
+      "pez-esmaltado-tarjeta-644.webp": "efe6908793309948"
+    }
+  },
+  "retratos-en-rojo-tarjeta": {
+    "ancho": 880,
+    "alto": 660,
+    "color": "#181808",
+    "anchos": [480, 880],
+    "huella": "fc7f7dcf459ed35b",
+    "archivos": {
+      "retratos-en-rojo-tarjeta-480.avif": "66e65753fb3c767b",
+      "retratos-en-rojo-tarjeta-480.webp": "3051b39d618f1047",
+      "retratos-en-rojo-tarjeta-880.avif": "b302e183083c3907",
+      "retratos-en-rojo-tarjeta-880.webp": "82e10beae9245316"
+    }
+  },
+  "risa-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#c8b888",
+    "anchos": [320, 640],
+    "huella": "96c987d2aa23a616",
+    "archivos": {
+      "risa-circulo-320.avif": "1f4f259600443c70",
+      "risa-circulo-320.webp": "082ee71d27024906",
+      "risa-circulo-640.avif": "9ff6c6b257ade766",
+      "risa-circulo-640.webp": "0429ade379f323c8"
+    }
+  },
+  "sierra-granate-circulo": {
+    "ancho": 640,
+    "alto": 640,
+    "color": "#c88878",
+    "anchos": [320, 640],
+    "huella": "84cf158bab646cb7",
+    "archivos": {
+      "sierra-granate-circulo-320.avif": "fb26ed3fd1b35135",
+      "sierra-granate-circulo-320.webp": "5d4fcc8ca416026f",
+      "sierra-granate-circulo-640.avif": "00c4ce528c21b5d6",
+      "sierra-granate-circulo-640.webp": "623217a7a9fd96c7"
+    }
+  },
+  "sierra-roja-fondo": {
+    "ancho": 1440,
+    "alto": 810,
+    "color": "#c8d8e8",
+    "anchos": [960, 1440],
+    "huella": "02b8344865595a2b",
+    "archivos": {
+      "sierra-roja-fondo-960.avif": "ea68ff1675c90dcb",
+      "sierra-roja-fondo-960.webp": "4e452f433b0eb5f6",
+      "sierra-roja-fondo-1440.avif": "bc213363e903644a",
+      "sierra-roja-fondo-1440.webp": "dfba3e717a9ca043"
+    }
+  }
+}

@@ -1,16 +1,16 @@
 import pablo from '../assets/pablo.webp'
-import { Imagen } from '../componentes/Imagen.tsx'
 import { Pase } from '../componentes/Pase.tsx'
+import { Recorte } from '../componentes/Recorte.tsx'
 import { useVisor } from '../componentes/useVisor.tsx'
 import { whatsapp } from '../datos/contacto.ts'
-import { BIOGRAFIA, ENCARGOS, MARCA, PRECIO_OBRA, TECNICAS_TEXTO } from '../datos/contenido.ts'
+import { BIOGRAFIA, DESTACADAS, ENCARGOS, MARCA, PRECIO_OBRA, TECNICAS_TEXTO } from '../datos/contenido.ts'
 import { obra, TECNICAS } from '../datos/obras.ts'
 import s from './Inicio.module.css'
 
-const DESTACADAS = ['pez-de-nacar', 'medusa-rosa', 'pez-esmaltado'].map(obra)
+const destacadas = DESTACADAS.map(obra)
 
 export function Inicio() {
-  const { abrir, visor } = useVisor(DESTACADAS)
+  const { abrir, visor } = useVisor(destacadas)
   return (
     <>
       <Pase />
@@ -21,9 +21,9 @@ export function Inicio() {
           <p>Piezas únicas, hechas a mano en Madrid. {PRECIO_OBRA}, con envíos a toda España.</p>
         </div>
         <ul className={s.tarjetas}>
-          {DESTACADAS.map((o) => (
+          {destacadas.map((o) => (
             <li key={o.slug} className={s.tarjeta}>
-              <Imagen obra={o} sizes="(max-width: 48rem) 92vw, 23rem" alt="" />
+              <Recorte foto={o.slug} forma="tarjeta" sizes="(max-width: 48rem) 92vw, 23rem" />
               <div>
                 <h3>{o.titulo}</h3>
                 <p>{TECNICAS[o.tecnica]}</p>
@@ -45,7 +45,7 @@ export function Inicio() {
           {TECNICAS_TEXTO.map((t) => (
             <li key={t.id}>
               <a href={`./obras.html?tecnica=${t.id}`}>
-                <Imagen obra={obra(t.portada)} sizes="(max-width: 48rem) 45vw, 16rem" alt="" />
+                <Recorte foto={t.portada} forma="circulo" sizes="(max-width: 48rem) 45vw, 16rem" />
                 <h3>{t.nombre}</h3>
               </a>
               <p>{t.texto}</p>
@@ -86,7 +86,7 @@ export function Inicio() {
         <ul className={`${s.tarjetas} ${s.encargos}`}>
           {ENCARGOS.map((e) => (
             <li key={e.id} className={s.tarjeta}>
-              <Imagen obra={obra(e.foto)} sizes="(max-width: 48rem) 92vw, 17rem" alt="" />
+              <Recorte foto={e.foto} forma="tarjeta" sizes="(max-width: 48rem) 92vw, 17rem" />
               <div>
                 <h3>{e.nombre}</h3>
                 <p>{e.texto}</p>

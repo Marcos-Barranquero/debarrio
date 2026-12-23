@@ -81,3 +81,27 @@ test('los encargos se abren directamente desde otra página', async ({ page }) =
   await page.getByRole('contentinfo').getByRole('link', { name: 'Retratos de mascotas' }).click()
   await expect(page.getByRole('heading', { name: 'Encargos', exact: true, level: 2 }).first()).toBeInViewport()
 })
+
+test('los retratos de mascotas tienen su círculo, su filtro y su encargo', async ({ page }) => {
+  await page.goto('./')
+  await page.getByRole('main').getByRole('link', { name: 'Retratos de mascotas' }).click()
+  await expect(page).toHaveURL(/tecnica=mascotas$/)
+  await expect(page.getByRole('heading', { name: 'De la tinta al color' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Encargar un retrato/ })).toHaveAttribute('href', /wa\.me/)
+})
+
+test('la marca de agua solo está en la galería', async ({ page }) => {
+  for (const { ruta } of PAGINAS) {
+    await page.goto(ruta)
+    const conMarca = await page.locator('main img[src*="/obras/"]').count()
+    expect(conMarca > 0, ruta).toBe(ruta.includes('obras'))
+  }
+})
+
+test('las flechas del pase cambian la imagen', async ({ page }) => {
+  await page.goto('./')
+  await page.getByRole('button', { name: 'Siguiente' }).click()
+  await expect(page.getByRole('heading', { name: 'Creaciones por encargo' })).toBeVisible()
+  await page.getByRole('button', { name: 'Anterior' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+})

@@ -1,12 +1,14 @@
 import pablo from '../assets/pablo.webp'
 import { Banda } from '../componentes/Banda.tsx'
-import { BIOGRAFIA, MARCA } from '../datos/contenido.ts'
+import { Proceso } from '../componentes/Proceso.tsx'
+import { Recorte } from '../componentes/Recorte.tsx'
+import { BIOGRAFIA, MARCA, PROCESOS, TALLER } from '../datos/contenido.ts'
 import s from './QuienSoy.module.css'
 
 export function QuienSoy() {
   return (
     <>
-      <Banda titulo="Quién soy" fondo="horizonte-verde">
+      <Banda titulo="Quién soy" fondo="quien-soy">
         {MARCA.proyecto}
       </Banda>
       <section className={`bloque ${s.biografia}`}>
@@ -28,6 +30,14 @@ export function QuienSoy() {
             <a href="./contacto.html">Escribirme</a>
           </p>
         </div>
+      </section>
+      <section className={s.taller} aria-label="Trabajando">
+        {TALLER.map((t) => (
+          <Recorte key={t.foto} foto={t.foto} forma="vertical" sizes="(max-width: 48rem) 92vw, 50vw" alt={t.alt} />
+        ))}
+      </section>
+      <section className="bloque gris">
+        <Proceso {...PROCESOS.peces} />
       </section>
       <section className={s.lema}>
         <p>{MARCA.lema}</p>

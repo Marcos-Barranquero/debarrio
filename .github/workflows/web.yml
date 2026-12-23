@@ -26,7 +26,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm test
-      # Falla si hay una obra sin marca de agua o un original en el repositorio.
+      # Falla si hay una imagen que no haya creado "pnpm obras" o un original en el repositorio.
       - run: pnpm obras:comprobar
       - run: pnpm build
       # Usa el Chrome que ya trae la máquina de GitHub.

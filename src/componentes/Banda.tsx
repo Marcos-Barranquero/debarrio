@@ -1,13 +1,21 @@
 import type { ReactNode } from 'react'
-import { obra } from '../datos/obras.ts'
+import { FONDOS } from '../datos/contenido.ts'
 import s from './Banda.module.css'
-import { Imagen } from './Imagen.tsx'
+import { Recorte } from './Recorte.tsx'
 
 /** Banda de título de las páginas interiores. */
-export function Banda({ titulo, fondo, children }: { titulo: string; fondo: string; children: ReactNode }) {
+export function Banda({
+  titulo,
+  fondo,
+  children,
+}: {
+  titulo: string
+  fondo: keyof typeof FONDOS
+  children: ReactNode
+}) {
   return (
     <section className={s.banda}>
-      <Imagen obra={obra(fondo)} sizes="100vw" prioridad alt="" />
+      <Recorte foto={FONDOS[fondo]} forma="fondo" sizes="100vw" prioridad />
       <div>
         <h1>{titulo}</h1>
         <p>{children}</p>

@@ -21,20 +21,26 @@ pnpm dev
 | `src/paginas/`                                                | El contenido de cada página                                                                      |
 | `src/componentes/`                                            | Cabecera, pie, pase de imágenes, visor…                                                          |
 | `src/datos/`                                                  | Textos y precios (`contenido.ts`), contacto (`contacto.ts`) y fichas de las obras (`obras.json`) |
-| `public/obras/`                                               | Las obras con marca de agua. Las crea `pnpm obras`; no se tocan a mano                           |
-| `scripts/`                                                    | Marca de agua y su comprobación                                                                  |
+| `public/obras/`                                               | La galería: las obras enteras, con marca de agua. Las crea `pnpm obras`; no se tocan a mano      |
+| `public/recortes/`                                            | Miniaturas, fondos y fotos del taller, sin marca. También las crea `pnpm obras`                  |
+| `scripts/`                                                    | Preparación de las imágenes y su comprobación                                                    |
 | `e2e/`                                                        | Pruebas en el navegador                                                                          |
 
 Hay tres carpetas que **solo están en el ordenador** y no se suben a GitHub: `originales/` (fotos sin marca), `referencias/` (el catálogo) y `sin-usar/` (las propuestas descartadas). Guarda una copia aparte.
 
 ## Añadir una obra
 
-1. Guarda la foto en `originales/<técnica>/nombre-de-la-obra.jpg`. Las técnicas son `acuarela`, `acrilico`, `oleo`, `grabado`, `dibujo`, `bajorrelieve`, `escultura` y `encargo`.
+1. Guarda la foto en `originales/<técnica>/nombre-de-la-obra.jpg`. Las técnicas son `acuarela`, `acrilico`, `oleo`, `grabado`, `dibujo`, `bajorrelieve`, `escultura`, `mascotas` y `encargo`.
 2. Ejecuta `pnpm obras`. Crea las versiones para la web con la marca de agua y sin metadatos.
 3. Completa su ficha (título, medidas y precio) en `src/datos/obras.json`.
 
 Para retirar una obra, borra su foto y ejecuta `pnpm obras --limpiar`. También borra su ficha.
 La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
+
+## Cambiar una miniatura, un fondo o una foto del taller
+
+1. Pon el nombre de la foto en `src/datos/contenido.ts`. Las fotos que no son obras van en `originales/taller/`.
+2. Ejecuta `pnpm obras`. Si el recorte corta algo importante, ajústalo en `ENCUADRES`, en `src/datos/recortes.ts`.
 
 ## Comprobaciones
 
@@ -43,7 +49,7 @@ La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 | `pnpm comprobar`       | Todo lo de abajo, en orden                                                                             |
 | `pnpm lint`            | Errores y formato. `pnpm formato` los corrige                                                          |
 | `pnpm test`            | Pruebas de los datos y los componentes                                                                 |
-| `pnpm obras:comprobar` | Que ninguna obra vaya sin marca y ningún original esté en git                                          |
+| `pnpm obras:comprobar` | Que todas las imágenes las haya creado `pnpm obras` y ningún original esté en git                      |
 | `pnpm build`           | Tipos y compilación                                                                                    |
 | `pnpm test:e2e`        | La web compilada en Chrome: ordenador, tableta y móvil, con accesibilidad. Necesita `pnpm build` antes |
 

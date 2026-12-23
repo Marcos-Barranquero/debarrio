@@ -53,7 +53,7 @@ function enviar(e: SubmitEvent<HTMLFormElement>) {
 export function Contacto() {
   return (
     <>
-      <Banda titulo="Contacto" fondo="pez-de-rio">
+      <Banda titulo="Contacto" fondo="contacto">
         Pregunta por una obra o encarga la tuya. Madrid, con envíos a toda España.
       </Banda>
       <section className="bloque">

@@ -1,5 +1,5 @@
 /**
- * Bloquea la publicación si se cuela una imagen sin marca de agua.
+ * Bloquea la publicación si se cuela una imagen que no haya creado "pnpm obras".
  *   pnpm obras:comprobar
  */
 
@@ -10,7 +10,6 @@ import path from 'node:path'
 import sharp from 'sharp'
 
 const RAIZ = path.resolve(import.meta.dirname, '..')
-const SALIDA = path.join(RAIZ, 'public', 'obras')
 const fallos: string[] = []
 
 const git = (...args: string[]) =>
@@ -20,29 +19,35 @@ for (const archivo of git('ls-files', '-z', '--', 'originales', 'referencias', '
   fallos.push(`${archivo}: no debe estar en git`)
 }
 
-const manifiesto = JSON.parse(await readFile(path.join(RAIZ, 'src/datos/obras.generado.json'), 'utf8')) as Record<
-  string,
-  { archivos: Record<string, string> }
->
-const esperados = new Map(Object.values(manifiesto).flatMap((o) => Object.entries(o.archivos)))
-const presentes = new Set(await readdir(SALIDA))
+type Manifiesto = Record<string, { archivos: Record<string, string> }>
 
-for (const nombre of presentes) {
-  const bytes = await readFile(path.join(SALIDA, nombre))
-  const huella = createHash('sha256').update(bytes).digest('hex').slice(0, 16)
-  if (esperados.get(nombre) !== huella) {
-    fallos.push(`public/obras/${nombre}: no la ha generado "pnpm obras", puede no llevar marca`)
-    continue
+/** Cada archivo de la carpeta tiene que ser, byte a byte, el que generó "pnpm obras". */
+async function revisar(carpeta: string, manifiesto: string, anchoMaximo: number) {
+  const datos = JSON.parse(await readFile(path.join(RAIZ, 'src/datos', manifiesto), 'utf8')) as Manifiesto
+  const esperados = new Map(Object.values(datos).flatMap((o) => Object.entries(o.archivos)))
+  const presentes = new Set(await readdir(path.join(RAIZ, 'public', carpeta)))
+  for (const nombre of presentes) {
+    const bytes = await readFile(path.join(RAIZ, 'public', carpeta, nombre))
+    const huella = createHash('sha256').update(bytes).digest('hex').slice(0, 16)
+    if (esperados.get(nombre) !== huella) {
+      fallos.push(`public/${carpeta}/${nombre}: no la ha generado "pnpm obras"`)
+      continue
+    }
+    const { exif, xmp, iptc, width } = await sharp(bytes).metadata()
+    if (exif || xmp || iptc) fallos.push(`public/${carpeta}/${nombre}: conserva metadatos`)
+    if (width > anchoMaximo) fallos.push(`public/${carpeta}/${nombre}: es demasiado grande`)
   }
-  const { exif, xmp, iptc } = await sharp(bytes).metadata()
-  if (exif || xmp || iptc) fallos.push(`public/obras/${nombre}: conserva metadatos`)
+  for (const nombre of esperados.keys()) {
+    if (!presentes.has(nombre)) fallos.push(`public/${carpeta}/${nombre}: falta; ejecuta "pnpm obras"`)
+  }
+  return presentes.size
 }
-for (const nombre of esperados.keys()) {
-  if (!presentes.has(nombre)) fallos.push(`public/obras/${nombre}: falta; ejecuta "pnpm obras"`)
-}
+
+const obras = await revisar('obras', 'obras.generado.json', 1600)
+const recortes = await revisar('recortes', 'recortes.generado.json', 1600)
 
 if (fallos.length) {
   console.error(`No se puede publicar:\n- ${fallos.join('\n- ')}`)
   process.exit(1)
 }
-console.log(`${presentes.size} imágenes comprobadas: todas llevan marca y ningún original está en git.`)
+console.log(`${obras} imágenes de la galería con marca y ${recortes} recortes sin ella. Ningún original está en git.`)

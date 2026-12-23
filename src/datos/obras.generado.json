@@ -1,31 +1,40 @@
 {
   "abrazo": {
-    "ancho": 750,
-    "alto": 811,
+    "ancho": 1080,
+    "alto": 1166,
     "color": "#e8e8e8",
     "anchos": [
       480,
-      750
+      960,
+      1080
     ],
-    "huella": "68c817b3b3e64f2c",
+    "huella": "3b505ead7c15a2e1",
     "archivos": {
-      "abrazo-480.avif": "ea9bbe165c11ec5b",
-      "abrazo-480.webp": "6a4476552e3a30d3",
-      "abrazo-750.avif": "07285992c7b3e648",
-      "abrazo-750.webp": "fe4c210023fcadea"
+      "abrazo-480.avif": "9cc71aae7a4baa8b",
+      "abrazo-480.webp": "fdb3726f636bcfcb",
+      "abrazo-960.avif": "944b5a06b82d506f",
+      "abrazo-960.webp": "488c6bdfa378f786",
+      "abrazo-1080.avif": "e504bcbef79360bf",
+      "abrazo-1080.webp": "534836b33bbc5cbf"
     }
   },
   "arboleda": {
-    "ancho": 402,
-    "alto": 542,
-    "color": "#c8c8c8",
+    "ancho": 1200,
+    "alto": 1600,
+    "color": "#181818",
     "anchos": [
-      402
+      480,
+      960,
+      1200
     ],
-    "huella": "5a5995befe9ebde5",
+    "huella": "f6799f40262228cc",
     "archivos": {
-      "arboleda-402.avif": "53c44ed8cab6efe6",
-      "arboleda-402.webp": "62029a35b3364f5b"
+      "arboleda-480.avif": "55e42d376a40ddbb",
+      "arboleda-480.webp": "eb1540ea0f90691c",
+      "arboleda-960.avif": "b9d31836ff0c9856",
+      "arboleda-960.webp": "bd5e60783a5a4a7c",
+      "arboleda-1200.avif": "44b811acbc022425",
+      "arboleda-1200.webp": "1bc8159625fa4859"
     }
   },
   "bocadillo": {
@@ -37,207 +46,407 @@
       960,
       1259
     ],
-    "huella": "b5a904069bc7f986",
+    "huella": "63cbc898385dd352",
     "archivos": {
-      "bocadillo-480.avif": "d90598abb277aac9",
-      "bocadillo-480.webp": "abfbfe22a72c9794",
-      "bocadillo-960.avif": "82902702c4f22e76",
-      "bocadillo-960.webp": "2a64b6eccbfa16b9",
-      "bocadillo-1259.avif": "56dc54acc1a430ea",
-      "bocadillo-1259.webp": "0fb41e61bc2f597f"
+      "bocadillo-480.avif": "73d73d05d7ff6279",
+      "bocadillo-480.webp": "5e947b18197ab062",
+      "bocadillo-960.avif": "68cb63aba5f2b867",
+      "bocadillo-960.webp": "c7ad4a76b2bedf6a",
+      "bocadillo-1259.avif": "25715bf9ea9b36b1",
+      "bocadillo-1259.webp": "d5626f88b3f7650a"
     }
   },
-  "bosque-con-luna": {
-    "ancho": 412,
-    "alto": 324,
-    "color": "#888878",
-    "anchos": [
-      412
-    ],
-    "huella": "cca171d1979b9977",
-    "archivos": {
-      "bosque-con-luna-412.avif": "8022ddf27a29c8c0",
-      "bosque-con-luna-412.webp": "40344b870d0d4369"
-    }
-  },
-  "bosque-en-espiral": {
-    "ancho": 340,
-    "alto": 370,
-    "color": "#e89888",
-    "anchos": [
-      340
-    ],
-    "huella": "c24de3991b65a85b",
-    "archivos": {
-      "bosque-en-espiral-340.avif": "510d4bca42324d5b",
-      "bosque-en-espiral-340.webp": "700306c94160c8b1"
-    }
-  },
-  "botella-verde": {
-    "ancho": 987,
-    "alto": 721,
-    "color": "#685848",
+  "bodegon-a-lapiz": {
+    "ancho": 1095,
+    "alto": 1600,
+    "color": "#c8c8b8",
     "anchos": [
       480,
       960,
-      987
+      1095
     ],
-    "huella": "6def636d81934b39",
+    "huella": "e8abce6bc6554e05",
     "archivos": {
-      "botella-verde-480.avif": "92b0942ecb6ccede",
-      "botella-verde-480.webp": "eff75091d129556b",
-      "botella-verde-960.avif": "85004b8154da9cf8",
-      "botella-verde-960.webp": "0ea67dd30860e6cf",
-      "botella-verde-987.avif": "f438ceca1f7405e9",
-      "botella-verde-987.webp": "6151461b53dcb7d9"
+      "bodegon-a-lapiz-480.avif": "3a9fe0fb79415509",
+      "bodegon-a-lapiz-480.webp": "b6f4db7400349c16",
+      "bodegon-a-lapiz-960.avif": "b5ba2d7a2c8fe6f1",
+      "bodegon-a-lapiz-960.webp": "f076f4c67e43bf99",
+      "bodegon-a-lapiz-1095.avif": "f99a8970d1d396bb",
+      "bodegon-a-lapiz-1095.webp": "48111f48c2cb9f1f"
+    }
+  },
+  "bosque-con-luna": {
+    "ancho": 1600,
+    "alto": 1269,
+    "color": "#787878",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "26b6a79df77adcfb",
+    "archivos": {
+      "bosque-con-luna-480.avif": "c8f6e6573385f59c",
+      "bosque-con-luna-480.webp": "7aafffd4e600bb0e",
+      "bosque-con-luna-960.avif": "d01c2c3079becee9",
+      "bosque-con-luna-960.webp": "628940cffc12ca2f",
+      "bosque-con-luna-1600.avif": "d54d7ab8307d7d20",
+      "bosque-con-luna-1600.webp": "eb9b817810bb00f8"
+    }
+  },
+  "bosque-en-espiral": {
+    "ancho": 1477,
+    "alto": 1600,
+    "color": "#a85848",
+    "anchos": [
+      480,
+      960,
+      1477
+    ],
+    "huella": "dd80b394c58af650",
+    "archivos": {
+      "bosque-en-espiral-480.avif": "ed53b89212ed08a7",
+      "bosque-en-espiral-480.webp": "e7b55d1fb37cb36a",
+      "bosque-en-espiral-960.avif": "318a57f9a2811d8b",
+      "bosque-en-espiral-960.webp": "783b49d2618906d6",
+      "bosque-en-espiral-1477.avif": "9aaaeb8683534ebb",
+      "bosque-en-espiral-1477.webp": "f8c49cf8cb4199db"
+    }
+  },
+  "botella-verde": {
+    "ancho": 1600,
+    "alto": 1171,
+    "color": "#584838",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "52d2dd593ecba0ba",
+    "archivos": {
+      "botella-verde-480.avif": "a5acf4afe6e2b84d",
+      "botella-verde-480.webp": "48c104db7b6c7a74",
+      "botella-verde-960.avif": "ecf307eb3ab8ef65",
+      "botella-verde-960.webp": "2cab731acf069b91",
+      "botella-verde-1600.avif": "778b54106c9b957f",
+      "botella-verde-1600.webp": "97b18ebf3b899465"
+    }
+  },
+  "botella-y-cuenco": {
+    "ancho": 1120,
+    "alto": 1425,
+    "color": "#f8c888",
+    "anchos": [
+      480,
+      960,
+      1120
+    ],
+    "huella": "7100845c2bc56637",
+    "archivos": {
+      "botella-y-cuenco-480.avif": "74f12bc86aa88620",
+      "botella-y-cuenco-480.webp": "023697b70bb2f16d",
+      "botella-y-cuenco-960.avif": "e14007ce684e017e",
+      "botella-y-cuenco-960.webp": "c2a2c19d10929dae",
+      "botella-y-cuenco-1120.avif": "4afa317ee5ba8311",
+      "botella-y-cuenco-1120.webp": "7e010a4d64ed02ee"
+    }
+  },
+  "cabeza-laureada": {
+    "ancho": 1191,
+    "alto": 1600,
+    "color": "#c8a878",
+    "anchos": [
+      480,
+      960,
+      1191
+    ],
+    "huella": "5ce0fc98b636dffc",
+    "archivos": {
+      "cabeza-laureada-480.avif": "48e132dca8be5e4b",
+      "cabeza-laureada-480.webp": "8e3ce09a50977fd5",
+      "cabeza-laureada-960.avif": "15d0d4037f1498ed",
+      "cabeza-laureada-960.webp": "34e43f4d314f7711",
+      "cabeza-laureada-1191.avif": "91cf07c91bda1ecd",
+      "cabeza-laureada-1191.webp": "1b330c3daa21cc3b"
     }
   },
   "cafetera-de-cobre": {
-    "ancho": 354,
-    "alto": 440,
+    "ancho": 1237,
+    "alto": 1600,
     "color": "#c8c8c8",
     "anchos": [
-      354
+      480,
+      960,
+      1237
     ],
-    "huella": "fe3ca1ec96b7f0d7",
+    "huella": "800d7859499dfd5f",
     "archivos": {
-      "cafetera-de-cobre-354.avif": "d89ea29efd502d8a",
-      "cafetera-de-cobre-354.webp": "e065278894e2b038"
+      "cafetera-de-cobre-480.avif": "1b292f4fda17334c",
+      "cafetera-de-cobre-480.webp": "2236d7798167dc0e",
+      "cafetera-de-cobre-960.avif": "aafd4ca251cdb37f",
+      "cafetera-de-cobre-960.webp": "e73a56e10c7d56be",
+      "cafetera-de-cobre-1237.avif": "bd18997475b60cbf",
+      "cafetera-de-cobre-1237.webp": "1599d1a6a06a7459"
     }
   },
   "campo-de-mostaza": {
-    "ancho": 487,
-    "alto": 392,
-    "color": "#686878",
+    "ancho": 1349,
+    "alto": 1091,
+    "color": "#787888",
     "anchos": [
       480,
-      487
+      960,
+      1349
     ],
-    "huella": "106d27562323468f",
+    "huella": "8f2917ebc0fcc636",
     "archivos": {
-      "campo-de-mostaza-480.avif": "0e9345eb28656aaa",
-      "campo-de-mostaza-480.webp": "829324942173a6d4",
-      "campo-de-mostaza-487.avif": "195124be776a7843",
-      "campo-de-mostaza-487.webp": "0952d4566d6057e2"
+      "campo-de-mostaza-480.avif": "66304dec2e0348a0",
+      "campo-de-mostaza-480.webp": "8502ea8f53bb4131",
+      "campo-de-mostaza-960.avif": "ca06a4678a58f69e",
+      "campo-de-mostaza-960.webp": "ab4b2898d0a5ed71",
+      "campo-de-mostaza-1349.avif": "8596367d8730c4f9",
+      "campo-de-mostaza-1349.webp": "d29cf4fc91d8461a"
     }
   },
   "caracol": {
-    "ancho": 800,
-    "alto": 954,
+    "ancho": 1134,
+    "alto": 1282,
     "color": "#d8d8d8",
     "anchos": [
       480,
-      800
+      960,
+      1134
     ],
-    "huella": "a480753c0d9fecd3",
+    "huella": "da559869f0126f03",
     "archivos": {
-      "caracol-480.avif": "8fb88b2dc2fe625b",
-      "caracol-480.webp": "2356581f15d2efbf",
-      "caracol-800.avif": "2d2c56f85e48dd3e",
-      "caracol-800.webp": "1dd64c3538db9eec"
+      "caracol-480.avif": "8799c652c6381ac8",
+      "caracol-480.webp": "51bd224e81e295ef",
+      "caracol-960.avif": "752decabe97d14bf",
+      "caracol-960.webp": "3d28bcf8210929c9",
+      "caracol-1134.avif": "813b6cbe11eaa647",
+      "caracol-1134.webp": "bb32e0d1eba50fcd"
     }
   },
-  "cebollas-y-ajo": {
-    "ancho": 632,
-    "alto": 352,
+  "cebollas-moradas": {
+    "ancho": 1600,
+    "alto": 841,
     "color": "#c8c8c8",
     "anchos": [
       480,
-      632
+      960,
+      1600
     ],
-    "huella": "ad966514350cfbef",
+    "huella": "08a69af311b79cf1",
     "archivos": {
-      "cebollas-y-ajo-480.avif": "d9bffe48602badb0",
-      "cebollas-y-ajo-480.webp": "70b74a6cdc02ee55",
-      "cebollas-y-ajo-632.avif": "d7a558b753f09022",
-      "cebollas-y-ajo-632.webp": "fd927a3e9e91812f"
+      "cebollas-moradas-480.avif": "a35d49263de88522",
+      "cebollas-moradas-480.webp": "8c6354d8bf53c816",
+      "cebollas-moradas-960.avif": "9e876b71f91ee025",
+      "cebollas-moradas-960.webp": "f03176fd569d86b0",
+      "cebollas-moradas-1600.avif": "9fe8a04ca81db18b",
+      "cebollas-moradas-1600.webp": "fbd39bf3695a5a78"
+    }
+  },
+  "cebollas-y-ajo": {
+    "ancho": 1600,
+    "alto": 902,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "c2f87eee8f23c9ba",
+    "archivos": {
+      "cebollas-y-ajo-480.avif": "133f146216e7b0c9",
+      "cebollas-y-ajo-480.webp": "22a97f891fd71b9c",
+      "cebollas-y-ajo-960.avif": "451abd5379fd46ab",
+      "cebollas-y-ajo-960.webp": "94e1d4affc02a9ad",
+      "cebollas-y-ajo-1600.avif": "e0595177ba8ad5ea",
+      "cebollas-y-ajo-1600.webp": "a0f18032e661275c"
+    }
+  },
+  "circulos": {
+    "ancho": 1428,
+    "alto": 1600,
+    "color": "#a8a8a8",
+    "anchos": [
+      480,
+      960,
+      1428
+    ],
+    "huella": "64eb0645b27273db",
+    "archivos": {
+      "circulos-480.avif": "91ecb4667cd5c19d",
+      "circulos-480.webp": "a9114afb5eba1833",
+      "circulos-960.avif": "7e198a3226badd5e",
+      "circulos-960.webp": "d796e5e19b464337",
+      "circulos-1428.avif": "595331bdd2706bc4",
+      "circulos-1428.webp": "abeb06901315ebd4"
     }
   },
   "coral": {
-    "ancho": 505,
-    "alto": 609,
+    "ancho": 1472,
+    "alto": 1467,
     "color": "#e8c8b8",
     "anchos": [
       480,
-      505
+      960,
+      1472
     ],
-    "huella": "b6686db041f44e2e",
+    "huella": "c35358f1bcf86655",
     "archivos": {
-      "coral-480.avif": "b9712bac9da45376",
-      "coral-480.webp": "3aac21ae84e82efd",
-      "coral-505.avif": "176ead49d4f5d03e",
-      "coral-505.webp": "36d8946eeacd0d7d"
+      "coral-480.avif": "63c37fcf31b792bd",
+      "coral-480.webp": "d40ed21f851ec706",
+      "coral-960.avif": "193d53e829d14bd6",
+      "coral-960.webp": "dfcbbe8c68850a44",
+      "coral-1472.avif": "1f7e7c83f749ef73",
+      "coral-1472.webp": "3e8290a8beb6f1dc"
+    }
+  },
+  "coral-azul": {
+    "ancho": 782,
+    "alto": 1600,
+    "color": "#c8d8d8",
+    "anchos": [
+      480,
+      782
+    ],
+    "huella": "c29ba9103fbc8b41",
+    "archivos": {
+      "coral-azul-480.avif": "6dece658261790b9",
+      "coral-azul-480.webp": "8484e7eb1991e4ad",
+      "coral-azul-782.avif": "3f35b22c1b4da6f4",
+      "coral-azul-782.webp": "f5b1bff0f0e62e5c"
+    }
+  },
+  "diablo": {
+    "ancho": 1200,
+    "alto": 1600,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1200
+    ],
+    "huella": "6950975d574f52cd",
+    "archivos": {
+      "diablo-480.avif": "fcdb9ef99b67ed9b",
+      "diablo-480.webp": "30fca83d1bc9156d",
+      "diablo-960.avif": "da7f0eecd38b03b5",
+      "diablo-960.webp": "4f4e3f0dc8aba7a3",
+      "diablo-1200.avif": "0db6a2095991ab6e",
+      "diablo-1200.webp": "4e27639c7da061f0"
     }
   },
   "estanque": {
-    "ancho": 505,
-    "alto": 388,
-    "color": "#083828",
+    "ancho": 878,
+    "alto": 716,
+    "color": "#e8e8d8",
     "anchos": [
       480,
-      505
+      878
     ],
-    "huella": "7b1608c716282994",
+    "huella": "ec32c308e06fb11d",
     "archivos": {
-      "estanque-480.avif": "e99bb54bbfbb449e",
-      "estanque-480.webp": "132a416005d0c0fb",
-      "estanque-505.avif": "46ab2ce859a42c30",
-      "estanque-505.webp": "8d7d600275dfad9c"
+      "estanque-480.avif": "328cbfab248f8a85",
+      "estanque-480.webp": "c589fc352c9d54d0",
+      "estanque-878.avif": "b328c42874a9f4d6",
+      "estanque-878.webp": "0ae0f94f91e7e1ee"
     }
   },
   "estrella": {
-    "ancho": 250,
-    "alto": 324,
-    "color": "#282828",
-    "anchos": [
-      250
-    ],
-    "huella": "a0ac9db4285fd7ef",
-    "archivos": {
-      "estrella-250.avif": "a19bed88c2dee481",
-      "estrella-250.webp": "556f6e1448aed8a2"
-    }
-  },
-  "estudio-de-van-gogh": {
-    "ancho": 355,
-    "alto": 440,
-    "color": "#587888",
-    "anchos": [
-      355
-    ],
-    "huella": "e723e30c819176c1",
-    "archivos": {
-      "estudio-de-van-gogh-355.avif": "d107611c0fdb2e60",
-      "estudio-de-van-gogh-355.webp": "4afda84b3cbff3c8"
-    }
-  },
-  "farolas": {
-    "ancho": 792,
-    "alto": 692,
+    "ancho": 1133,
+    "alto": 1600,
     "color": "#e8e8e8",
     "anchos": [
       480,
-      792
+      960,
+      1133
     ],
-    "huella": "2acef0133932a76e",
+    "huella": "31126c3523a1631d",
     "archivos": {
-      "farolas-480.avif": "e7d7fc5d40352cfb",
-      "farolas-480.webp": "eaaee788e1a22956",
-      "farolas-792.avif": "60755640fcb8fdc9",
-      "farolas-792.webp": "a5700b0c0e283b0e"
+      "estrella-480.avif": "732348ed83077735",
+      "estrella-480.webp": "22624237db31b169",
+      "estrella-960.avif": "f5a6639e228c44b1",
+      "estrella-960.webp": "5886037cc262be27",
+      "estrella-1133.avif": "54691f94b6d98b8c",
+      "estrella-1133.webp": "977cad5ee371f84f"
+    }
+  },
+  "estudio-anatomico": {
+    "ancho": 1001,
+    "alto": 1600,
+    "color": "#b8b8a8",
+    "anchos": [
+      480,
+      960,
+      1001
+    ],
+    "huella": "a1e77a44913b9b09",
+    "archivos": {
+      "estudio-anatomico-480.avif": "0e0051bd3762f382",
+      "estudio-anatomico-480.webp": "c49ea262bb0783ed",
+      "estudio-anatomico-960.avif": "45a797a0fc5ded1a",
+      "estudio-anatomico-960.webp": "85daa3008242cd3e",
+      "estudio-anatomico-1001.avif": "e43e85ee947005f1",
+      "estudio-anatomico-1001.webp": "c5f21f485e0678ff"
+    }
+  },
+  "estudio-de-van-gogh": {
+    "ancho": 1303,
+    "alto": 1600,
+    "color": "#587888",
+    "anchos": [
+      480,
+      960,
+      1303
+    ],
+    "huella": "cbdc310a88242e09",
+    "archivos": {
+      "estudio-de-van-gogh-480.avif": "3358c15ffce02f51",
+      "estudio-de-van-gogh-480.webp": "896f46ae1aa3b954",
+      "estudio-de-van-gogh-960.avif": "740797e8da40bbe9",
+      "estudio-de-van-gogh-960.webp": "cc3cc4ba9d4f1def",
+      "estudio-de-van-gogh-1303.avif": "2f18537f43e62dc7",
+      "estudio-de-van-gogh-1303.webp": "a53ecb70dab94eb1"
+    }
+  },
+  "farolas": {
+    "ancho": 1595,
+    "alto": 1395,
+    "color": "#e8e8e8",
+    "anchos": [
+      480,
+      960,
+      1595
+    ],
+    "huella": "bb01246d14c9ca3b",
+    "archivos": {
+      "farolas-480.avif": "cdea781d0538c210",
+      "farolas-480.webp": "7c175f76203abcdb",
+      "farolas-960.avif": "186cdbe76dac4adc",
+      "farolas-960.webp": "da8f59d53c0f6036",
+      "farolas-1595.avif": "be7ea6a1f982f42f",
+      "farolas-1595.webp": "cbfae879722b306a"
     }
   },
   "figura-tumbada": {
-    "ancho": 428,
-    "alto": 357,
-    "color": "#d8d8d8",
+    "ancho": 1600,
+    "alto": 1281,
+    "color": "#c8b888",
     "anchos": [
-      428
+      480,
+      960,
+      1600
     ],
-    "huella": "c1e6bbfbb10f5642",
+    "huella": "005a3198088ce479",
     "archivos": {
-      "figura-tumbada-428.avif": "0788fcea44e5da85",
-      "figura-tumbada-428.webp": "0b97722a0ae6b91b"
+      "figura-tumbada-480.avif": "3216ee60315d3f88",
+      "figura-tumbada-480.webp": "52fb1545414d313c",
+      "figura-tumbada-960.avif": "713fd84f142ed3fc",
+      "figura-tumbada-960.webp": "3350fc061376a126",
+      "figura-tumbada-1600.avif": "ff2775808620a2d8",
+      "figura-tumbada-1600.webp": "9cf472935bf938de"
     }
   },
   "formas-en-fuga": {
@@ -249,339 +458,757 @@
       960,
       1302
     ],
-    "huella": "b466b193de3d3fa8",
+    "huella": "a4659178a583b1e2",
     "archivos": {
-      "formas-en-fuga-480.avif": "e96ab3e637980cae",
-      "formas-en-fuga-480.webp": "f207e737f27ef0cc",
-      "formas-en-fuga-960.avif": "1d25a719bb666bb0",
-      "formas-en-fuga-960.webp": "edb96a29f743be23",
-      "formas-en-fuga-1302.avif": "e521aac0dabc03f6",
-      "formas-en-fuga-1302.webp": "154dcf4542cea596"
+      "formas-en-fuga-480.avif": "c481ec22fd200ef7",
+      "formas-en-fuga-480.webp": "4e69fc5cd0070195",
+      "formas-en-fuga-960.avif": "2a987de5d5d9b93a",
+      "formas-en-fuga-960.webp": "a4ed7bdaeaac3269",
+      "formas-en-fuga-1302.avif": "8630929595156cdc",
+      "formas-en-fuga-1302.webp": "6c6378c6e516466d"
+    }
+  },
+  "frasco": {
+    "ancho": 1117,
+    "alto": 1600,
+    "color": "#a8a8a8",
+    "anchos": [
+      480,
+      960,
+      1117
+    ],
+    "huella": "dab4688cfe5e01d3",
+    "archivos": {
+      "frasco-480.avif": "411603bf9638ebfc",
+      "frasco-480.webp": "73ab2e32ed3ca3b7",
+      "frasco-960.avif": "9e57fa7d270b17e5",
+      "frasco-960.webp": "8c3e3eff2388f03f",
+      "frasco-1117.avif": "2b6cc7652f757314",
+      "frasco-1117.webp": "695f83ee254c3f4b"
     }
   },
   "gris-y-ocre": {
-    "ancho": 261,
-    "alto": 353,
-    "color": "#b8b8b8",
+    "ancho": 1184,
+    "alto": 1600,
+    "color": "#a8a898",
     "anchos": [
-      261
+      480,
+      960,
+      1184
     ],
-    "huella": "e2e3658f89807fb2",
+    "huella": "f06f0c36efce5576",
     "archivos": {
-      "gris-y-ocre-261.avif": "c23a5bd1b6e594f1",
-      "gris-y-ocre-261.webp": "2414f1cfd6d1d97e"
+      "gris-y-ocre-480.avif": "6d7f7c43306fec90",
+      "gris-y-ocre-480.webp": "da48a8b4cc19ee35",
+      "gris-y-ocre-960.avif": "c1f45bc695aa7646",
+      "gris-y-ocre-960.webp": "a94de5d141f33cb9",
+      "gris-y-ocre-1184.avif": "fd1fa18cb226a8aa",
+      "gris-y-ocre-1184.webp": "5546a781185208ba"
+    }
+  },
+  "gris-y-turquesa": {
+    "ancho": 1179,
+    "alto": 1600,
+    "color": "#a8a8a8",
+    "anchos": [
+      480,
+      960,
+      1179
+    ],
+    "huella": "8e1865a10e411ef1",
+    "archivos": {
+      "gris-y-turquesa-480.avif": "e5f9d096bc75441a",
+      "gris-y-turquesa-480.webp": "1aaba3238e1a22e6",
+      "gris-y-turquesa-960.avif": "7bfbe4bfcd1b8899",
+      "gris-y-turquesa-960.webp": "90fee388d7291d23",
+      "gris-y-turquesa-1179.avif": "ea2517ec2f6e6585",
+      "gris-y-turquesa-1179.webp": "098321381b89c11a"
+    }
+  },
+  "grito-de-color": {
+    "ancho": 1093,
+    "alto": 1600,
+    "color": "#d8c8b8",
+    "anchos": [
+      480,
+      960,
+      1093
+    ],
+    "huella": "4ed48d8e007f13fd",
+    "archivos": {
+      "grito-de-color-480.avif": "9043f7d11414fc6f",
+      "grito-de-color-480.webp": "2ff50b9974bfd478",
+      "grito-de-color-960.avif": "2d7c22d9ca3b61e4",
+      "grito-de-color-960.webp": "6b197744f92878e7",
+      "grito-de-color-1093.avif": "1a424902c95f054e",
+      "grito-de-color-1093.webp": "43c5ccb0da8f9a92"
     }
   },
   "hoja-de-monstera": {
-    "ancho": 683,
-    "alto": 977,
+    "ancho": 1121,
+    "alto": 1600,
     "color": "#c8c8c8",
     "anchos": [
       480,
-      683
+      960,
+      1121
     ],
-    "huella": "dd5ab0fe90ce5bb4",
+    "huella": "96eab7d1911169bd",
     "archivos": {
-      "hoja-de-monstera-480.avif": "277b29b55db326f3",
-      "hoja-de-monstera-480.webp": "5a52d63f12a7e323",
-      "hoja-de-monstera-683.avif": "7f0f85ca17957511",
-      "hoja-de-monstera-683.webp": "a41d761625c1e9da"
+      "hoja-de-monstera-480.avif": "f8847c21b135782d",
+      "hoja-de-monstera-480.webp": "d9e458f121e2cdad",
+      "hoja-de-monstera-960.avif": "4ab068c3ca61b5d4",
+      "hoja-de-monstera-960.webp": "75b9b895675b9de8",
+      "hoja-de-monstera-1121.avif": "e2fa34c95226bd92",
+      "hoja-de-monstera-1121.webp": "98bbfdb305d3c980"
+    }
+  },
+  "hombre-de-azul": {
+    "ancho": 698,
+    "alto": 1047,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      698
+    ],
+    "huella": "e8026246300a6e08",
+    "archivos": {
+      "hombre-de-azul-480.avif": "35d09227e22022ed",
+      "hombre-de-azul-480.webp": "033fd0154a1460f8",
+      "hombre-de-azul-698.avif": "df0663c15e0a4a93",
+      "hombre-de-azul-698.webp": "82157eab1596a79a"
+    }
+  },
+  "hombre-de-rojo": {
+    "ancho": 752,
+    "alto": 1311,
+    "color": "#d8d8d8",
+    "anchos": [
+      480,
+      752
+    ],
+    "huella": "bdf6b2a841855f92",
+    "archivos": {
+      "hombre-de-rojo-480.avif": "95cd6eac4f300d2e",
+      "hombre-de-rojo-480.webp": "9a533b9909cf5dfa",
+      "hombre-de-rojo-752.avif": "df688f13c2ddb535",
+      "hombre-de-rojo-752.webp": "7da3c5ee2d46a295"
+    }
+  },
+  "horizonte-rojo": {
+    "ancho": 1302,
+    "alto": 1599,
+    "color": "#a82818",
+    "anchos": [
+      480,
+      960,
+      1302
+    ],
+    "huella": "99f72e5776daae51",
+    "archivos": {
+      "horizonte-rojo-480.avif": "204a6c3c25df8084",
+      "horizonte-rojo-480.webp": "a7e2048fac30aa20",
+      "horizonte-rojo-960.avif": "0777b90b73910b46",
+      "horizonte-rojo-960.webp": "8c7d10a0b98710c8",
+      "horizonte-rojo-1302.avif": "a9535311e9265c02",
+      "horizonte-rojo-1302.webp": "a8831760977e96fd"
     }
   },
   "horizonte-verde": {
     "ancho": 1440,
     "alto": 1105,
-    "color": "#d8d8e8",
+    "color": "#c8d8d8",
     "anchos": [
       480,
       960,
       1440
     ],
-    "huella": "89013ce6e2b191f5",
+    "huella": "736c02d98b36bee2",
     "archivos": {
-      "horizonte-verde-480.avif": "2982c964f5155442",
-      "horizonte-verde-480.webp": "1df10dbf97180554",
-      "horizonte-verde-960.avif": "54ba69205e3336d7",
-      "horizonte-verde-960.webp": "0094024ac0ac4738",
-      "horizonte-verde-1440.avif": "57e84806cf289076",
-      "horizonte-verde-1440.webp": "5cd2a94567094453"
+      "horizonte-verde-480.avif": "c344b9e4274ffbb5",
+      "horizonte-verde-480.webp": "7ade6e9343e47f85",
+      "horizonte-verde-960.avif": "a1f476fb0264ba39",
+      "horizonte-verde-960.webp": "9ccd2119a754b054",
+      "horizonte-verde-1440.avif": "bfef879aad4606ec",
+      "horizonte-verde-1440.webp": "76313a9923c3a8e8"
     }
   },
   "huellas": {
-    "ancho": 364,
-    "alto": 596,
+    "ancho": 983,
+    "alto": 1600,
     "color": "#c85858",
     "anchos": [
-      364
+      480,
+      960,
+      983
     ],
-    "huella": "6eeb1cc7a723cd78",
+    "huella": "931ed5b7ed42762b",
     "archivos": {
-      "huellas-364.avif": "30bdd0b30b923ce8",
-      "huellas-364.webp": "668c3adbbd996d15"
+      "huellas-480.avif": "4347090dd3b4f3d2",
+      "huellas-480.webp": "e9182c28afab6bfb",
+      "huellas-960.avif": "89e8ad1c094e199f",
+      "huellas-960.webp": "fe6586f30ec5530d",
+      "huellas-983.avif": "723f455db00bf19d",
+      "huellas-983.webp": "c76863f236abbc7f"
     }
   },
   "libelula": {
-    "ancho": 750,
-    "alto": 1100,
+    "ancho": 1094,
+    "alto": 1600,
     "color": "#d8c8a8",
     "anchos": [
       480,
-      750
+      960,
+      1094
     ],
-    "huella": "393d0ff97058c829",
+    "huella": "13541b6f9159ca70",
     "archivos": {
-      "libelula-480.avif": "ef1302ff5d751329",
-      "libelula-480.webp": "afe1f6e5ab846e77",
-      "libelula-750.avif": "4ebf41dde93ae8bd",
-      "libelula-750.webp": "561b2ac70dca4795"
+      "libelula-480.avif": "1e456c4fcc539593",
+      "libelula-480.webp": "9270e02dec8a7429",
+      "libelula-960.avif": "00a9c3fecbf2561b",
+      "libelula-960.webp": "1691f11de07d1d45",
+      "libelula-1094.avif": "4098b0805ac32be3",
+      "libelula-1094.webp": "c18d95d20dc46bcf"
     }
   },
   "lluvia-malva": {
-    "ancho": 547,
-    "alto": 370,
+    "ancho": 1600,
+    "alto": 1100,
     "color": "#d8c8b8",
     "anchos": [
       480,
-      547
+      960,
+      1600
     ],
-    "huella": "f0eb85718bdd0c5d",
+    "huella": "32474542138140a9",
     "archivos": {
-      "lluvia-malva-480.avif": "3626253fabe58501",
-      "lluvia-malva-480.webp": "18ee011f74e0e155",
-      "lluvia-malva-547.avif": "067952cc2512c989",
-      "lluvia-malva-547.webp": "7c6a0f235ec4a896"
+      "lluvia-malva-480.avif": "702649380a331a50",
+      "lluvia-malva-480.webp": "cd8d1420425945ae",
+      "lluvia-malva-960.avif": "51a793c176ed3d1f",
+      "lluvia-malva-960.webp": "70cf356e2fd87762",
+      "lluvia-malva-1600.avif": "70786591111b437f",
+      "lluvia-malva-1600.webp": "50141a9257dbf465"
+    }
+  },
+  "lluvia-verde": {
+    "ancho": 1600,
+    "alto": 1194,
+    "color": "#c8b8a8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "2fc72cf991009dbe",
+    "archivos": {
+      "lluvia-verde-480.avif": "d84c71a55cca0043",
+      "lluvia-verde-480.webp": "8ee1f642769c1820",
+      "lluvia-verde-960.avif": "72e7521bdb5f303c",
+      "lluvia-verde-960.webp": "7a5ffad1255bb25a",
+      "lluvia-verde-1600.avif": "5662fbef34519b7a",
+      "lluvia-verde-1600.webp": "ed569569b19f7894"
     }
   },
   "mancha-roja": {
-    "ancho": 401,
-    "alto": 353,
-    "color": "#c8c8b8",
+    "ancho": 1274,
+    "alto": 1600,
+    "color": "#b8b8b8",
     "anchos": [
-      401
+      480,
+      960,
+      1274
     ],
-    "huella": "9355215f28830825",
+    "huella": "835a070b989bb4a8",
     "archivos": {
-      "mancha-roja-401.avif": "821a23e25f686d91",
-      "mancha-roja-401.webp": "f7f84b993d4c6bb1"
+      "mancha-roja-480.avif": "92f704fd3b82371b",
+      "mancha-roja-480.webp": "7565c5b881c9ee97",
+      "mancha-roja-960.avif": "3ffa47cdd06cb7cc",
+      "mancha-roja-960.webp": "95ae9250b50a2bcb",
+      "mancha-roja-1274.avif": "094e36af38794948",
+      "mancha-roja-1274.webp": "5d4e08edda06cd7c"
     }
   },
   "mano": {
-    "ancho": 292,
-    "alto": 387,
+    "ancho": 1225,
+    "alto": 1600,
     "color": "#988868",
     "anchos": [
-      292
+      480,
+      960,
+      1225
     ],
-    "huella": "1927f3cf020a1bbf",
+    "huella": "2ff598cca91d5440",
     "archivos": {
-      "mano-292.avif": "27af3939b80b52c2",
-      "mano-292.webp": "24093f8e341f63da"
+      "mano-480.avif": "1d6eb9c156e983f0",
+      "mano-480.webp": "eb493eb0d35446a2",
+      "mano-960.avif": "6753af1711415ba3",
+      "mano-960.webp": "1939a3d5d2f728be",
+      "mano-1225.avif": "9b9e27f1b1d50e8a",
+      "mano-1225.webp": "03cefe252192aa28"
     }
   },
   "manzanas-y-vaso": {
-    "ancho": 488,
-    "alto": 399,
-    "color": "#786858",
+    "ancho": 1600,
+    "alto": 1312,
+    "color": "#583838",
     "anchos": [
       480,
-      488
+      960,
+      1600
     ],
-    "huella": "3a9d8f01b08dfea0",
+    "huella": "782dce02f1fa390e",
     "archivos": {
-      "manzanas-y-vaso-480.avif": "01cbed24890fa663",
-      "manzanas-y-vaso-480.webp": "894d0bc5d144bdd6",
-      "manzanas-y-vaso-488.avif": "be785c631a0a6545",
-      "manzanas-y-vaso-488.webp": "5aef72d5fa24a5cc"
+      "manzanas-y-vaso-480.avif": "94d19a41ef6334f3",
+      "manzanas-y-vaso-480.webp": "c72dc1b7d3722223",
+      "manzanas-y-vaso-960.avif": "6abbd2045ff0aa4e",
+      "manzanas-y-vaso-960.webp": "40e9f1a3f2de6069",
+      "manzanas-y-vaso-1600.avif": "71a4535fd372667c",
+      "manzanas-y-vaso-1600.webp": "b068c63a29bb24d5"
     }
   },
   "mar-en-calma": {
-    "ancho": 425,
-    "alto": 318,
+    "ancho": 1552,
+    "alto": 1164,
     "color": "#989898",
     "anchos": [
-      425
+      480,
+      960,
+      1552
     ],
-    "huella": "be0c2d4d4fd0dd85",
+    "huella": "3d6c93b22c5bbf68",
     "archivos": {
-      "mar-en-calma-425.avif": "daa1ccca0bc335ca",
-      "mar-en-calma-425.webp": "b7455e4543b18059"
+      "mar-en-calma-480.avif": "83748de23fcaf91c",
+      "mar-en-calma-480.webp": "ce462e2e24ca9595",
+      "mar-en-calma-960.avif": "6b065265c171d352",
+      "mar-en-calma-960.webp": "17b3886cd45b5900",
+      "mar-en-calma-1552.avif": "f246f313af2133a4",
+      "mar-en-calma-1552.webp": "ee41be020ad19443"
+    }
+  },
+  "mascara-de-dia": {
+    "ancho": 711,
+    "alto": 1071,
+    "color": "#383838",
+    "anchos": [
+      480,
+      711
+    ],
+    "huella": "97e34f96a58233d3",
+    "archivos": {
+      "mascara-de-dia-480.avif": "84bb2a65741eb5ba",
+      "mascara-de-dia-480.webp": "32eb8c8b0a78b92d",
+      "mascara-de-dia-711.avif": "0f5244778a1fa7ce",
+      "mascara-de-dia-711.webp": "b383b916812bdeaf"
+    }
+  },
+  "mascara-de-noche": {
+    "ancho": 760,
+    "alto": 1054,
+    "color": "#384848",
+    "anchos": [
+      480,
+      760
+    ],
+    "huella": "8e7b25642152206f",
+    "archivos": {
+      "mascara-de-noche-480.avif": "07386c35569d839c",
+      "mascara-de-noche-480.webp": "f08676963ab7aa9c",
+      "mascara-de-noche-760.avif": "b9211ec242b4b076",
+      "mascara-de-noche-760.webp": "e231d42e0a051cbb"
+    }
+  },
+  "mazo": {
+    "ancho": 1600,
+    "alto": 1281,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "5868ab00af5eefc2",
+    "archivos": {
+      "mazo-480.avif": "0d4cd152886b6950",
+      "mazo-480.webp": "2f93f533feb97d7e",
+      "mazo-960.avif": "6607394217d12c95",
+      "mazo-960.webp": "e38e655fc401111a",
+      "mazo-1600.avif": "0ff28a0abb513c8d",
+      "mazo-1600.webp": "3d1877eb9d0bd9ea"
+    }
+  },
+  "medusa-de-confeti": {
+    "ancho": 752,
+    "alto": 1600,
+    "color": "#c8c8b8",
+    "anchos": [
+      480,
+      752
+    ],
+    "huella": "5c7a1c64823291ea",
+    "archivos": {
+      "medusa-de-confeti-480.avif": "3fd5c214612b35f6",
+      "medusa-de-confeti-480.webp": "a39d320056f4ab89",
+      "medusa-de-confeti-752.avif": "b076a5bbb378cf6e",
+      "medusa-de-confeti-752.webp": "1a0db531c97f0743"
     }
   },
   "medusa-de-corteza": {
-    "ancho": 270,
-    "alto": 613,
-    "color": "#a89888",
+    "ancho": 720,
+    "alto": 1600,
+    "color": "#989888",
     "anchos": [
-      270
+      480,
+      720
     ],
-    "huella": "5cdef87cbe18cff0",
+    "huella": "7645c6407e40e843",
     "archivos": {
-      "medusa-de-corteza-270.avif": "0ae1614d89599bda",
-      "medusa-de-corteza-270.webp": "cd3a7780e54b8c22"
+      "medusa-de-corteza-480.avif": "0fcde0ea78959188",
+      "medusa-de-corteza-480.webp": "a5985079b90f1056",
+      "medusa-de-corteza-720.avif": "3f9485bfed8c947d",
+      "medusa-de-corteza-720.webp": "8bb3e1ee26780f23"
+    }
+  },
+  "medusa-de-cresta": {
+    "ancho": 764,
+    "alto": 1585,
+    "color": "#c8a898",
+    "anchos": [
+      480,
+      764
+    ],
+    "huella": "03fbb1987031e2f0",
+    "archivos": {
+      "medusa-de-cresta-480.avif": "f63817f00b25f96c",
+      "medusa-de-cresta-480.webp": "1d8e4f4c8fb10de5",
+      "medusa-de-cresta-764.avif": "0419fcd48d8b2f17",
+      "medusa-de-cresta-764.webp": "f912db7b4402f95d"
     }
   },
   "medusa-en-relieve": {
-    "ancho": 423,
-    "alto": 854,
-    "color": "#c8a888",
+    "ancho": 798,
+    "alto": 1600,
+    "color": "#c8a898",
     "anchos": [
-      423
+      480,
+      798
     ],
-    "huella": "0a5b49a7fa978042",
+    "huella": "3364a91da43524b9",
     "archivos": {
-      "medusa-en-relieve-423.avif": "4d34ab14ed1b87eb",
-      "medusa-en-relieve-423.webp": "f9ace8fa8f91da16"
+      "medusa-en-relieve-480.avif": "383ca9af38d51712",
+      "medusa-en-relieve-480.webp": "256a02ab930876c0",
+      "medusa-en-relieve-798.avif": "b7f855b2b523d345",
+      "medusa-en-relieve-798.webp": "a67941675b1535fa"
     }
   },
   "medusa-rosa": {
-    "ancho": 550,
-    "alto": 577,
-    "color": "#c8c8c8",
+    "ancho": 1405,
+    "alto": 1600,
+    "color": "#d8d8d8",
     "anchos": [
       480,
-      550
+      960,
+      1405
     ],
-    "huella": "d1c648e390052ee8",
+    "huella": "314c44088cca4d55",
     "archivos": {
-      "medusa-rosa-480.avif": "5c86851196202f73",
-      "medusa-rosa-480.webp": "9462354b8852db0d",
-      "medusa-rosa-550.avif": "c55b38b39f81d72e",
-      "medusa-rosa-550.webp": "a3e5ee431d2d1416"
+      "medusa-rosa-480.avif": "5bc5bcb08aaea80f",
+      "medusa-rosa-480.webp": "c314e99a3f0aa29a",
+      "medusa-rosa-960.avif": "0db583d76e02ccc6",
+      "medusa-rosa-960.webp": "fcc0490d436be744",
+      "medusa-rosa-1405.avif": "e5cd8b98810db6cc",
+      "medusa-rosa-1405.webp": "60080936244b9257"
     }
   },
   "medusa-violeta": {
-    "ancho": 483,
-    "alto": 1018,
+    "ancho": 763,
+    "alto": 1600,
     "color": "#b8a898",
     "anchos": [
       480,
-      483
+      763
     ],
-    "huella": "4307766e2c3a3aa1",
+    "huella": "c771d68206502b91",
     "archivos": {
-      "medusa-violeta-480.avif": "d411ab5c463d0a6c",
-      "medusa-violeta-480.webp": "0fdec66115ed61ea",
-      "medusa-violeta-483.avif": "dced2d685036e4fa",
-      "medusa-violeta-483.webp": "b70b94bec0e621ab"
+      "medusa-violeta-480.avif": "df8cb23f44208cf7",
+      "medusa-violeta-480.webp": "bee7805f28e13e4d",
+      "medusa-violeta-763.avif": "69a9c47da0883a8e",
+      "medusa-violeta-763.webp": "9919631690e8a091"
+    }
+  },
+  "mirada": {
+    "ancho": 1080,
+    "alto": 1328,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1080
+    ],
+    "huella": "7c4671cde76ec3c7",
+    "archivos": {
+      "mirada-480.avif": "d3124a465ea766dc",
+      "mirada-480.webp": "d7cc133051e95eff",
+      "mirada-960.avif": "768d67e911354bf9",
+      "mirada-960.webp": "f6177f9709e092a8",
+      "mirada-1080.avif": "f96b645e93598181",
+      "mirada-1080.webp": "526b5b0fd7074281"
+    }
+  },
+  "nacar": {
+    "ancho": 768,
+    "alto": 1260,
+    "color": "#c8c8d8",
+    "anchos": [
+      480,
+      768
+    ],
+    "huella": "8f9cb08e0baeb5f1",
+    "archivos": {
+      "nacar-480.avif": "a0599012ad47f56f",
+      "nacar-480.webp": "ed0291fb3af80de9",
+      "nacar-768.avif": "a825d657679e14ae",
+      "nacar-768.webp": "e9f2032550fcfc78"
+    }
+  },
+  "ocho-horizontes": {
+    "ancho": 1600,
+    "alto": 1119,
+    "color": "#e8d8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "837a35670801149e",
+    "archivos": {
+      "ocho-horizontes-480.avif": "183963cc600faf72",
+      "ocho-horizontes-480.webp": "f563d986daeca926",
+      "ocho-horizontes-960.avif": "23d64d93b6a0c5f9",
+      "ocho-horizontes-960.webp": "8a601ccca017aff7",
+      "ocho-horizontes-1600.avif": "85445197cd756616",
+      "ocho-horizontes-1600.webp": "0569e79c43308621"
+    }
+  },
+  "ojos-en-la-noche": {
+    "ancho": 1255,
+    "alto": 1600,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1255
+    ],
+    "huella": "c41b43bfe5cdd3f5",
+    "archivos": {
+      "ojos-en-la-noche-480.avif": "7a5a448a5e0ce740",
+      "ojos-en-la-noche-480.webp": "5bd8e8e32edd9ea0",
+      "ojos-en-la-noche-960.avif": "7af8b2c7e3f9c251",
+      "ojos-en-la-noche-960.webp": "f6be692cabab5850",
+      "ojos-en-la-noche-1255.avif": "0650fcce730ae7b2",
+      "ojos-en-la-noche-1255.webp": "e348cec9059b1d41"
     }
   },
   "olivo": {
-    "ancho": 248,
-    "alto": 343,
-    "color": "#e8e8e8",
+    "ancho": 1080,
+    "alto": 1314,
+    "color": "#d8d8d8",
     "anchos": [
-      248
+      480,
+      960,
+      1080
     ],
-    "huella": "45a99b4754e0ec40",
+    "huella": "d0cee4a2fb644810",
     "archivos": {
-      "olivo-248.avif": "951bdb6c4c107baf",
-      "olivo-248.webp": "22d0be3a384eb8f0"
+      "olivo-480.avif": "79dbbdd57d458a93",
+      "olivo-480.webp": "f533f9a453386013",
+      "olivo-960.avif": "e5d535b44fb70fdd",
+      "olivo-960.webp": "7e44c5f45d1cb909",
+      "olivo-1080.avif": "70a03989e5e84dd5",
+      "olivo-1080.webp": "418e5a41448942ea"
+    }
+  },
+  "olivo-ocre": {
+    "ancho": 1124,
+    "alto": 1600,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1124
+    ],
+    "huella": "668a63e237459252",
+    "archivos": {
+      "olivo-ocre-480.avif": "271fc43a9d2898de",
+      "olivo-ocre-480.webp": "d9144d36ea65ce25",
+      "olivo-ocre-960.avif": "6c7ebd8041430051",
+      "olivo-ocre-960.webp": "5b33759ac09ec241",
+      "olivo-ocre-1124.avif": "d5e1ff786c61e030",
+      "olivo-ocre-1124.webp": "523f4a189e3c01be"
     }
   },
   "ondas-de-color": {
-    "ancho": 583,
-    "alto": 437,
+    "ancho": 1600,
+    "alto": 1188,
     "color": "#a8a898",
     "anchos": [
       480,
-      583
+      960,
+      1600
     ],
-    "huella": "2de7f2b5f0936c3a",
+    "huella": "4beadac7331cd53a",
     "archivos": {
-      "ondas-de-color-480.avif": "ef5cd73141ff4539",
-      "ondas-de-color-480.webp": "538fc5afcd8e4049",
-      "ondas-de-color-583.avif": "92b896bf55678f81",
-      "ondas-de-color-583.webp": "5ea294bf04f6d11a"
+      "ondas-de-color-480.avif": "75ceddf55b407781",
+      "ondas-de-color-480.webp": "fd0d2453ab4c12e2",
+      "ondas-de-color-960.avif": "7fb3e34874123f64",
+      "ondas-de-color-960.webp": "5e7305105837b236",
+      "ondas-de-color-1600.avif": "9287fcf4840f7fd0",
+      "ondas-de-color-1600.webp": "84b76a6bbddf87cb"
     }
   },
   "orilla-turquesa": {
-    "ancho": 432,
-    "alto": 304,
-    "color": "#08c8a8",
+    "ancho": 1600,
+    "alto": 1129,
+    "color": "#18c8a8",
     "anchos": [
-      432
+      480,
+      960,
+      1600
     ],
-    "huella": "98ea325c3b33e143",
+    "huella": "2f8582c8c76b7cff",
     "archivos": {
-      "orilla-turquesa-432.avif": "36bc0c39987f28dd",
-      "orilla-turquesa-432.webp": "de912b904731f4ef"
+      "orilla-turquesa-480.avif": "624d42f8d36f3d27",
+      "orilla-turquesa-480.webp": "6078f395f466a179",
+      "orilla-turquesa-960.avif": "ee41557e06524212",
+      "orilla-turquesa-960.webp": "cfc68faaf93fbc17",
+      "orilla-turquesa-1600.avif": "e14339af0f7b57ed",
+      "orilla-turquesa-1600.webp": "c527dee37bfa8b9d"
     }
   },
   "palma": {
-    "ancho": 558,
-    "alto": 954,
-    "color": "#787878",
+    "ancho": 947,
+    "alto": 1600,
+    "color": "#282828",
     "anchos": [
       480,
-      558
+      947
     ],
-    "huella": "55b04e1de0544a17",
+    "huella": "f9ac8a29c78e88a3",
     "archivos": {
-      "palma-480.avif": "8a7618d07f68ec36",
-      "palma-480.webp": "e92984991d4e76f8",
-      "palma-558.avif": "3adfe87012d59faa",
-      "palma-558.webp": "a607cc44a7d29c8c"
+      "palma-480.avif": "2ca5ff0acc9f96f9",
+      "palma-480.webp": "5e63372db3afb70b",
+      "palma-947.avif": "ddf14a888263a791",
+      "palma-947.webp": "93071edd8d822d4f"
     }
   },
   "pareja-de-perros": {
-    "ancho": 715,
-    "alto": 1018,
+    "ancho": 1127,
+    "alto": 1600,
     "color": "#d8d8d8",
     "anchos": [
       480,
-      715
+      960,
+      1127
     ],
-    "huella": "f3d360dbb8c356c8",
+    "huella": "ca1482f6dfb8e4ca",
     "archivos": {
-      "pareja-de-perros-480.avif": "5cd853d8065f29ba",
-      "pareja-de-perros-480.webp": "b94acd0f2b08d60f",
-      "pareja-de-perros-715.avif": "b08a3fd2d08a18ed",
-      "pareja-de-perros-715.webp": "3070408c2e65a14f"
+      "pareja-de-perros-480.avif": "2b5d243adf9e2a5e",
+      "pareja-de-perros-480.webp": "4e2c955667c5b070",
+      "pareja-de-perros-960.avif": "913f65104f72c58d",
+      "pareja-de-perros-960.webp": "3e547075acad6347",
+      "pareja-de-perros-1127.avif": "6e3600ff268a0fc1",
+      "pareja-de-perros-1127.webp": "6e4cb6719774cbde"
     }
   },
   "pargo": {
-    "ancho": 451,
-    "alto": 328,
+    "ancho": 1552,
+    "alto": 1176,
     "color": "#c8c8c8",
     "anchos": [
-      451
+      480,
+      960,
+      1552
     ],
-    "huella": "006d357a3cb748f8",
+    "huella": "4d6803d89ec8964d",
     "archivos": {
-      "pargo-451.avif": "5127fbfd9a97e5c2",
-      "pargo-451.webp": "b8519522ddcd20e8"
+      "pargo-480.avif": "96a8f7e19543a018",
+      "pargo-480.webp": "9ac8950a71dfa428",
+      "pargo-960.avif": "8c4e6997052a4c8d",
+      "pargo-960.webp": "65b083980c28a403",
+      "pargo-1552.avif": "a2df819b1280ff41",
+      "pargo-1552.webp": "16d11c539a97e4ce"
+    }
+  },
+  "peces-gemelos": {
+    "ancho": 1135,
+    "alto": 1600,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1135
+    ],
+    "huella": "55c114fe92cdce94",
+    "archivos": {
+      "peces-gemelos-480.avif": "7446625e014140cd",
+      "peces-gemelos-480.webp": "ef3f4c2c4b5f3712",
+      "peces-gemelos-960.avif": "ff9779a1f8af2dfe",
+      "peces-gemelos-960.webp": "de8090ea6a434c94",
+      "peces-gemelos-1135.avif": "8ba82449adb126b8",
+      "peces-gemelos-1135.webp": "ea3aba1a773344b6"
+    }
+  },
+  "perfil-con-espinas": {
+    "ancho": 1200,
+    "alto": 1600,
+    "color": "#b8b8b8",
+    "anchos": [
+      480,
+      960,
+      1200
+    ],
+    "huella": "476969ee768ac2e9",
+    "archivos": {
+      "perfil-con-espinas-480.avif": "1e94e27c5985f187",
+      "perfil-con-espinas-480.webp": "c98f4a8eb1a9278a",
+      "perfil-con-espinas-960.avif": "dd42a20c0b550c9d",
+      "perfil-con-espinas-960.webp": "c13b2c120fc50cb0",
+      "perfil-con-espinas-1200.avif": "7cbd9b8a383dee11",
+      "perfil-con-espinas-1200.webp": "fb8e0dbd7c512229"
     }
   },
   "perfiles": {
-    "ancho": 488,
-    "alto": 542,
+    "ancho": 955,
+    "alto": 1061,
     "color": "#d8e8f8",
     "anchos": [
       480,
-      488
+      955
     ],
-    "huella": "523b55e73519db77",
+    "huella": "7de68a10a0c8ab9a",
     "archivos": {
-      "perfiles-480.avif": "150122e3dbcd4ede",
-      "perfiles-480.webp": "4a4fbf137ea8aacb",
-      "perfiles-488.avif": "163d6ee6ed1fba60",
-      "perfiles-488.webp": "92785fcc8b15cedf"
+      "perfiles-480.avif": "8d4ac9e0e9ece28d",
+      "perfiles-480.webp": "a04cb681bd0cbc50",
+      "perfiles-955.avif": "06af72015d78b0a2",
+      "perfiles-955.webp": "15aa3a594ca7bf17"
     }
   },
   "perro-a-lapiz": {
-    "ancho": 544,
-    "alto": 808,
-    "color": "#d8d8d8",
+    "ancho": 1159,
+    "alto": 1600,
+    "color": "#c8c8a8",
     "anchos": [
       480,
-      544
+      960,
+      1159
     ],
-    "huella": "059e55cf38057103",
+    "huella": "7952766633c58fa9",
     "archivos": {
-      "perro-a-lapiz-480.avif": "e6fe90935336b6f5",
-      "perro-a-lapiz-480.webp": "d332b943c762e889",
-      "perro-a-lapiz-544.avif": "e110390b77e69d6e",
-      "perro-a-lapiz-544.webp": "c24c7fb101e9ed74"
+      "perro-a-lapiz-480.avif": "112ebc470827294c",
+      "perro-a-lapiz-480.webp": "ec990deaad3bc831",
+      "perro-a-lapiz-960.avif": "8fb4538319082de3",
+      "perro-a-lapiz-960.webp": "213bf3e2f5687bd9",
+      "perro-a-lapiz-1159.avif": "9e70842b91036585",
+      "perro-a-lapiz-1159.webp": "eab5d652cd4fb810"
     }
   },
   "pez-a-rayas": {
@@ -592,12 +1219,31 @@
       480,
       906
     ],
-    "huella": "1ec6ef014adc3b04",
+    "huella": "2caef6b57eed95de",
     "archivos": {
-      "pez-a-rayas-480.avif": "202164b3edcf2cec",
-      "pez-a-rayas-480.webp": "77e7fac621fa41a4",
-      "pez-a-rayas-906.avif": "a49b6bb236709908",
-      "pez-a-rayas-906.webp": "9b7a49ad55c31fa0"
+      "pez-a-rayas-480.avif": "68f46159fcd77d21",
+      "pez-a-rayas-480.webp": "ac30f71d06e832b0",
+      "pez-a-rayas-906.avif": "221a2fa808047a72",
+      "pez-a-rayas-906.webp": "6b0a2a12a5d00d9d"
+    }
+  },
+  "pez-azul": {
+    "ancho": 1600,
+    "alto": 1012,
+    "color": "#d8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "2f4962eff223f1a0",
+    "archivos": {
+      "pez-azul-480.avif": "b68797d6473d03ab",
+      "pez-azul-480.webp": "11c30c3a15ba6836",
+      "pez-azul-960.avif": "b71a9adbe305a7b7",
+      "pez-azul-960.webp": "9f108469735ec672",
+      "pez-azul-1600.avif": "02e2427f95023e14",
+      "pez-azul-1600.webp": "f50d7273cffc7d87"
     }
   },
   "pez-blanco": {
@@ -608,31 +1254,50 @@
       480,
       597
     ],
-    "huella": "0944e4a1777ac661",
+    "huella": "2be737ad57552aa8",
     "archivos": {
-      "pez-blanco-480.avif": "3a06d87fb89cdc3b",
-      "pez-blanco-480.webp": "68ea25d6530d2d05",
-      "pez-blanco-597.avif": "ec8a25c5dbaa7826",
-      "pez-blanco-597.webp": "b8bd8c8427550c27"
+      "pez-blanco-480.avif": "b6300e4e8c19ae88",
+      "pez-blanco-480.webp": "e194a778af2e8177",
+      "pez-blanco-597.avif": "aabf90d64525f70c",
+      "pez-blanco-597.webp": "be1ac2b20d965c47"
+    }
+  },
+  "pez-camuflaje": {
+    "ancho": 1520,
+    "alto": 1320,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1520
+    ],
+    "huella": "4da0a0edf1696590",
+    "archivos": {
+      "pez-camuflaje-480.avif": "1e9f95b1eee46390",
+      "pez-camuflaje-480.webp": "f47970fa39461929",
+      "pez-camuflaje-960.avif": "a0b58a4c21f54559",
+      "pez-camuflaje-960.webp": "9bf655062f72436d",
+      "pez-camuflaje-1520.avif": "41abd5c93ae63443",
+      "pez-camuflaje-1520.webp": "cb0742f66b36d184"
     }
   },
   "pez-caracola": {
-    "ancho": 1440,
-    "alto": 964,
+    "ancho": 1600,
+    "alto": 1090,
     "color": "#d8d8c8",
     "anchos": [
       480,
       960,
-      1440
+      1600
     ],
-    "huella": "211b1584ff297f43",
+    "huella": "7d00b2bed4a71870",
     "archivos": {
-      "pez-caracola-480.avif": "bca18d27c5221315",
-      "pez-caracola-480.webp": "26cb8a7e6f94882f",
-      "pez-caracola-960.avif": "27aa7eb40e215450",
-      "pez-caracola-960.webp": "44d15436594910c1",
-      "pez-caracola-1440.avif": "0aee8a643cd41d54",
-      "pez-caracola-1440.webp": "d02679bc67ce47c3"
+      "pez-caracola-480.avif": "07e40bfe33e7a5ad",
+      "pez-caracola-480.webp": "35a5c2bbc598e546",
+      "pez-caracola-960.avif": "9d71b4da0d1cff96",
+      "pez-caracola-960.webp": "0279042ff841fe7f",
+      "pez-caracola-1600.avif": "a824d04131e2da42",
+      "pez-caracola-1600.webp": "c1b6c1d26b53e813"
     }
   },
   "pez-corazon": {
@@ -644,14 +1309,14 @@
       960,
       1440
     ],
-    "huella": "3bd3d0c1fdaa7f89",
+    "huella": "04852e2719ed0a07",
     "archivos": {
-      "pez-corazon-480.avif": "1041df95dd19cd7f",
-      "pez-corazon-480.webp": "f1bc0037d4ed5707",
-      "pez-corazon-960.avif": "c978318e3754a818",
-      "pez-corazon-960.webp": "ccb2c85c5dc98dd0",
-      "pez-corazon-1440.avif": "5bac35eb17eb9219",
-      "pez-corazon-1440.webp": "c46ed61cdc99da99"
+      "pez-corazon-480.avif": "84fe440f31f0350f",
+      "pez-corazon-480.webp": "467c25e230ab45c6",
+      "pez-corazon-960.avif": "da7207795d9f8bf2",
+      "pez-corazon-960.webp": "4686dc85d0edb948",
+      "pez-corazon-1440.avif": "b2fb874c8b08994a",
+      "pez-corazon-1440.webp": "6e7380e1897a8830"
     }
   },
   "pez-de-alambre": {
@@ -663,14 +1328,14 @@
       960,
       1056
     ],
-    "huella": "e6c2b14656e1db19",
+    "huella": "f947a730d62dfa6f",
     "archivos": {
-      "pez-de-alambre-480.avif": "d57348acc0e56e01",
-      "pez-de-alambre-480.webp": "14b5c74f18626c9f",
-      "pez-de-alambre-960.avif": "9c7f198a5d2c149e",
-      "pez-de-alambre-960.webp": "31b74cdd6b04d202",
-      "pez-de-alambre-1056.avif": "79ab8619cfa6fbee",
-      "pez-de-alambre-1056.webp": "84e55117e4652791"
+      "pez-de-alambre-480.avif": "9ca119539a797bf4",
+      "pez-de-alambre-480.webp": "28978933098f81c4",
+      "pez-de-alambre-960.avif": "e774d1a927221837",
+      "pez-de-alambre-960.webp": "454ec24e4e93eb78",
+      "pez-de-alambre-1056.avif": "fdcb4c4355bca216",
+      "pez-de-alambre-1056.webp": "a785fddd14d488f1"
     }
   },
   "pez-de-barro": {
@@ -682,30 +1347,71 @@
       960,
       1440
     ],
-    "huella": "2b83609fcbef83ca",
+    "huella": "febfa9a92cfa614e",
     "archivos": {
-      "pez-de-barro-480.avif": "37e4891d3fbb49c9",
-      "pez-de-barro-480.webp": "378eb38b013a8881",
-      "pez-de-barro-960.avif": "26833486fda1265c",
-      "pez-de-barro-960.webp": "fc2e911d76bdaa6c",
-      "pez-de-barro-1440.avif": "501898ba6bba1fe2",
-      "pez-de-barro-1440.webp": "d055fbe04ccdf0b3"
+      "pez-de-barro-480.avif": "c24f41bbe67aba7f",
+      "pez-de-barro-480.webp": "dedec31496365ed8",
+      "pez-de-barro-960.avif": "76192ab2fce1d001",
+      "pez-de-barro-960.webp": "8b021ba52816cff1",
+      "pez-de-barro-1440.avif": "4c86f0b8fdfd1cbf",
+      "pez-de-barro-1440.webp": "1c8ef70fe1bf7c6f"
+    }
+  },
+  "pez-de-cueva": {
+    "ancho": 1600,
+    "alto": 1060,
+    "color": "#d8c8b8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "a9e599503418694e",
+    "archivos": {
+      "pez-de-cueva-480.avif": "6f32fe405a37695e",
+      "pez-de-cueva-480.webp": "69c5a85438482ce5",
+      "pez-de-cueva-960.avif": "addcde8315df1dc2",
+      "pez-de-cueva-960.webp": "65a6f20400b3ee34",
+      "pez-de-cueva-1600.avif": "d0c70e7b893f5aed",
+      "pez-de-cueva-1600.webp": "781da1c0c605fad5"
     }
   },
   "pez-de-fuego": {
-    "ancho": 794,
-    "alto": 594,
+    "ancho": 1600,
+    "alto": 1218,
     "color": "#a8a8a8",
     "anchos": [
       480,
-      794
+      960,
+      1600
     ],
-    "huella": "28248c80f4626b4a",
+    "huella": "6502cc85016f1bf4",
     "archivos": {
-      "pez-de-fuego-480.avif": "6ca3165627b6ca57",
-      "pez-de-fuego-480.webp": "2bd7f6409f71efdd",
-      "pez-de-fuego-794.avif": "f87a60dc60fdc4b9",
-      "pez-de-fuego-794.webp": "079f499e3703cab3"
+      "pez-de-fuego-480.avif": "e2e29af5c47dd442",
+      "pez-de-fuego-480.webp": "2b3fb211ac20ceaf",
+      "pez-de-fuego-960.avif": "5467628d7c91ce43",
+      "pez-de-fuego-960.webp": "0088f10fe09100b9",
+      "pez-de-fuego-1600.avif": "e40d1346df37501d",
+      "pez-de-fuego-1600.webp": "86e1491915354faf"
+    }
+  },
+  "pez-de-granito": {
+    "ancho": 1600,
+    "alto": 969,
+    "color": "#d8d8d8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "9df6cb262e001c35",
+    "archivos": {
+      "pez-de-granito-480.avif": "f5b2f48983e8f804",
+      "pez-de-granito-480.webp": "76438a463a81de40",
+      "pez-de-granito-960.avif": "0971c5ec1914b2d5",
+      "pez-de-granito-960.webp": "f4eeec51890bade5",
+      "pez-de-granito-1600.avif": "94999ad665906c0b",
+      "pez-de-granito-1600.webp": "b0677b3219b81ffa"
     }
   },
   "pez-de-la-concha": {
@@ -717,14 +1423,14 @@
       960,
       1440
     ],
-    "huella": "8b6a7d4a0b7d3705",
+    "huella": "962a471092000f98",
     "archivos": {
-      "pez-de-la-concha-480.avif": "694b76461ac2a126",
-      "pez-de-la-concha-480.webp": "c4611bb510cd67e6",
-      "pez-de-la-concha-960.avif": "1096bf62db64371c",
-      "pez-de-la-concha-960.webp": "607ec0c53efa9abf",
-      "pez-de-la-concha-1440.avif": "ec7274833a506276",
-      "pez-de-la-concha-1440.webp": "70f6d2080e8cbc02"
+      "pez-de-la-concha-480.avif": "98e9c24a25064cd6",
+      "pez-de-la-concha-480.webp": "0369053c33fb3a12",
+      "pez-de-la-concha-960.avif": "4f5a0faebf59a191",
+      "pez-de-la-concha-960.webp": "0b7c9be0f0eb2e77",
+      "pez-de-la-concha-1440.avif": "1d314ba9ac53aaf3",
+      "pez-de-la-concha-1440.webp": "1be03f6298bb694d"
     }
   },
   "pez-de-linea-azul": {
@@ -736,14 +1442,14 @@
       960,
       1440
     ],
-    "huella": "c1c13cec2ea6d3e8",
+    "huella": "51dae4d75d8b6207",
     "archivos": {
-      "pez-de-linea-azul-480.avif": "371eb02059087956",
-      "pez-de-linea-azul-480.webp": "4275f23f8fa0d909",
-      "pez-de-linea-azul-960.avif": "53891ba5aae302ca",
-      "pez-de-linea-azul-960.webp": "e1579c8ff43bc626",
-      "pez-de-linea-azul-1440.avif": "12e970251dffc2c2",
-      "pez-de-linea-azul-1440.webp": "65a73683f3d917c5"
+      "pez-de-linea-azul-480.avif": "c4702db48ffe3637",
+      "pez-de-linea-azul-480.webp": "0aa162fce0e16669",
+      "pez-de-linea-azul-960.avif": "ae1d3ae7e8b7c144",
+      "pez-de-linea-azul-960.webp": "b63fb23b37eb75ba",
+      "pez-de-linea-azul-1440.avif": "0b5f3fc0429a7146",
+      "pez-de-linea-azul-1440.webp": "e2ede9630de8fbdf"
     }
   },
   "pez-de-linea-rosa": {
@@ -755,14 +1461,14 @@
       960,
       1440
     ],
-    "huella": "d8487b5a291f1db7",
+    "huella": "be1d343878de285a",
     "archivos": {
-      "pez-de-linea-rosa-480.avif": "1932f1efd0fa58eb",
-      "pez-de-linea-rosa-480.webp": "caaa85a621945a1b",
-      "pez-de-linea-rosa-960.avif": "98ab6922ec17a54e",
-      "pez-de-linea-rosa-960.webp": "bba4182bb2544c85",
-      "pez-de-linea-rosa-1440.avif": "f29763ff5390983e",
-      "pez-de-linea-rosa-1440.webp": "49de7459195aa22e"
+      "pez-de-linea-rosa-480.avif": "8f6d643fe051fc92",
+      "pez-de-linea-rosa-480.webp": "8c541a18bd9a6354",
+      "pez-de-linea-rosa-960.avif": "0453f2173979953d",
+      "pez-de-linea-rosa-960.webp": "57bfc7e002ebfcae",
+      "pez-de-linea-rosa-1440.avif": "5ba233482ae82d90",
+      "pez-de-linea-rosa-1440.webp": "1f5dcdf622d9ae02"
     }
   },
   "pez-de-nacar": {
@@ -774,46 +1480,49 @@
       960,
       1440
     ],
-    "huella": "73ec4b8096a2dd4a",
+    "huella": "b3868672e2d2f58f",
     "archivos": {
-      "pez-de-nacar-480.avif": "5f79a4f7dc5dceff",
-      "pez-de-nacar-480.webp": "73a0463e0eb3023f",
-      "pez-de-nacar-960.avif": "c8a411d337e9baad",
-      "pez-de-nacar-960.webp": "08a9504cd219304e",
-      "pez-de-nacar-1440.avif": "99636ce603c77be5",
-      "pez-de-nacar-1440.webp": "e4962ccdbffb2090"
+      "pez-de-nacar-480.avif": "6acb1f21f036a25f",
+      "pez-de-nacar-480.webp": "9710a119cd018690",
+      "pez-de-nacar-960.avif": "038d6c06b3c943d3",
+      "pez-de-nacar-960.webp": "25389d52ae06f757",
+      "pez-de-nacar-1440.avif": "1e4f7c6643c939fd",
+      "pez-de-nacar-1440.webp": "5db14fdaf93110c5"
     }
   },
   "pez-de-orilla": {
-    "ancho": 483,
-    "alto": 303,
-    "color": "#d8c8c8",
+    "ancho": 1600,
+    "alto": 1013,
+    "color": "#d8d8d8",
     "anchos": [
       480,
-      483
+      960,
+      1600
     ],
-    "huella": "1d3f6ad773ec3f87",
+    "huella": "4071faeaf81cc8a0",
     "archivos": {
-      "pez-de-orilla-480.avif": "50983dbea1dae5be",
-      "pez-de-orilla-480.webp": "ba040047bb245394",
-      "pez-de-orilla-483.avif": "78100df573b38c54",
-      "pez-de-orilla-483.webp": "3fe9e3ffc1c36787"
+      "pez-de-orilla-480.avif": "7271a9f7a9c13a50",
+      "pez-de-orilla-480.webp": "43fc31c854b451fc",
+      "pez-de-orilla-960.avif": "1a9e0c44d482b116",
+      "pez-de-orilla-960.webp": "fd3a249a31ef4712",
+      "pez-de-orilla-1600.avif": "b5faac02d6e93d7e",
+      "pez-de-orilla-1600.webp": "2f65bd82dc91c545"
     }
   },
   "pez-de-piedra": {
-    "ancho": 512,
-    "alto": 388,
+    "ancho": 742,
+    "alto": 555,
     "color": "#182828",
     "anchos": [
       480,
-      512
+      742
     ],
-    "huella": "00097a21207fccab",
+    "huella": "08595481faaaad67",
     "archivos": {
-      "pez-de-piedra-480.avif": "141cb210bbed9208",
-      "pez-de-piedra-480.webp": "08c02f6c7993bb34",
-      "pez-de-piedra-512.avif": "d21e5d266edaa575",
-      "pez-de-piedra-512.webp": "d1c0f98d9fdddb1a"
+      "pez-de-piedra-480.avif": "1ff5213ea284cdf2",
+      "pez-de-piedra-480.webp": "59b943bad4a7b03b",
+      "pez-de-piedra-742.avif": "1d0daafdc5a3d0b4",
+      "pez-de-piedra-742.webp": "8bd386e457ab69bc"
     }
   },
   "pez-de-rio": {
@@ -825,14 +1534,52 @@
       960,
       1440
     ],
-    "huella": "ade11895326f52d0",
+    "huella": "8ba83584d274444a",
     "archivos": {
-      "pez-de-rio-480.avif": "b3516f6d48d6f48d",
-      "pez-de-rio-480.webp": "fdca4df77658b05a",
-      "pez-de-rio-960.avif": "6b8909f31e2127d5",
-      "pez-de-rio-960.webp": "26488de84f86a83f",
-      "pez-de-rio-1440.avif": "373cdf490e6bfdf4",
-      "pez-de-rio-1440.webp": "6c8319a60c88bcbb"
+      "pez-de-rio-480.avif": "c59d1a4a717b67e3",
+      "pez-de-rio-480.webp": "414e0b9a0bea980c",
+      "pez-de-rio-960.avif": "48e3eacf4e6408fe",
+      "pez-de-rio-960.webp": "52c8de4fa4ade054",
+      "pez-de-rio-1440.avif": "ac61ab7187754a50",
+      "pez-de-rio-1440.webp": "e46efa86cf3b5272"
+    }
+  },
+  "pez-de-teja": {
+    "ancho": 1600,
+    "alto": 996,
+    "color": "#d8d8d8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "b607fcf6a898e517",
+    "archivos": {
+      "pez-de-teja-480.avif": "906dfce73958aab7",
+      "pez-de-teja-480.webp": "6cf552e8206c2e6e",
+      "pez-de-teja-960.avif": "4fb96af0c6953492",
+      "pez-de-teja-960.webp": "c927ca18870f8c31",
+      "pez-de-teja-1600.avif": "a568fd1c9e90f8be",
+      "pez-de-teja-1600.webp": "f7342ecbc861a452"
+    }
+  },
+  "pez-dorado": {
+    "ancho": 1600,
+    "alto": 1211,
+    "color": "#d8d8d8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "84d00aa7369298b6",
+    "archivos": {
+      "pez-dorado-480.avif": "d1614cfcd6da6abb",
+      "pez-dorado-480.webp": "f95c2e30a89e2d06",
+      "pez-dorado-960.avif": "7327ad6bccef6d79",
+      "pez-dorado-960.webp": "70631d3b1491b662",
+      "pez-dorado-1600.avif": "899847a6b589b8fd",
+      "pez-dorado-1600.webp": "c4536daea33b2502"
     }
   },
   "pez-esmaltado": {
@@ -843,41 +1590,88 @@
       480,
       644
     ],
-    "huella": "09041670115b735b",
+    "huella": "d1b871170802bb5e",
     "archivos": {
-      "pez-esmaltado-480.avif": "275c3df0e261ed74",
-      "pez-esmaltado-480.webp": "839f2c69574e10a9",
-      "pez-esmaltado-644.avif": "90ef3ea34d6d3ded",
-      "pez-esmaltado-644.webp": "6f9cfbae7f2f69b0"
+      "pez-esmaltado-480.avif": "51aee6556b625d48",
+      "pez-esmaltado-480.webp": "abfd1ca1879468d7",
+      "pez-esmaltado-644.avif": "1baf4cfd20c6e0ec",
+      "pez-esmaltado-644.webp": "d0112206fbaee901"
     }
   },
   "pez-espiral": {
-    "ancho": 836,
-    "alto": 610,
+    "ancho": 1600,
+    "alto": 1200,
     "color": "#d8d8d8",
     "anchos": [
       480,
-      836
+      960,
+      1600
     ],
-    "huella": "ed2130745f8fa0b6",
+    "huella": "e68814ee4e573e2f",
     "archivos": {
-      "pez-espiral-480.avif": "8f155d10d0c19689",
-      "pez-espiral-480.webp": "a8e5b12abcc21336",
-      "pez-espiral-836.avif": "f80f8489540c8665",
-      "pez-espiral-836.webp": "ae87785553c0ffdf"
+      "pez-espiral-480.avif": "7e4c714b8020b9c4",
+      "pez-espiral-480.webp": "f05dd531b0df71a3",
+      "pez-espiral-960.avif": "ba2a46f57b279b31",
+      "pez-espiral-960.webp": "ad5b8cee95062899",
+      "pez-espiral-1600.avif": "be8b797c1a48f213",
+      "pez-espiral-1600.webp": "7faeff581dae5ecc"
+    }
+  },
+  "pez-espiral-azul": {
+    "ancho": 1600,
+    "alto": 1200,
+    "color": "#d8d8d8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "083d9175041b637b",
+    "archivos": {
+      "pez-espiral-azul-480.avif": "f968bc480c3ce896",
+      "pez-espiral-azul-480.webp": "1903b51a11e231cc",
+      "pez-espiral-azul-960.avif": "f6a01801308b32dd",
+      "pez-espiral-azul-960.webp": "e1daf80d1de2f2a6",
+      "pez-espiral-azul-1600.avif": "5af9a1542f84d17b",
+      "pez-espiral-azul-1600.webp": "4e2b7d3354661cf9"
+    }
+  },
+  "pez-geometrico": {
+    "ancho": 1200,
+    "alto": 1600,
+    "color": "#b8b8b8",
+    "anchos": [
+      480,
+      960,
+      1200
+    ],
+    "huella": "c0bd0d2552503e19",
+    "archivos": {
+      "pez-geometrico-480.avif": "6eaef20b8a3fecda",
+      "pez-geometrico-480.webp": "0cec954541d6bb4b",
+      "pez-geometrico-960.avif": "7dcfeca876dd67a8",
+      "pez-geometrico-960.webp": "2aa07a0dd6adc3c4",
+      "pez-geometrico-1200.avif": "49db074d1e848484",
+      "pez-geometrico-1200.webp": "7c6347ff8bca9c4e"
     }
   },
   "pez-lija": {
-    "ancho": 405,
-    "alto": 303,
+    "ancho": 1600,
+    "alto": 1198,
     "color": "#c8c8c8",
     "anchos": [
-      405
+      480,
+      960,
+      1600
     ],
-    "huella": "16d1e14c0a199460",
+    "huella": "6fbc3ae2b94a2400",
     "archivos": {
-      "pez-lija-405.avif": "089362848afe5a55",
-      "pez-lija-405.webp": "8717c92109919aa4"
+      "pez-lija-480.avif": "95218a2a6961473e",
+      "pez-lija-480.webp": "1d6956f938b4cf7d",
+      "pez-lija-960.avif": "bb22b2cf423e3a27",
+      "pez-lija-960.webp": "e6d95ac743ad3771",
+      "pez-lija-1600.avif": "29cedf72f66ef987",
+      "pez-lija-1600.webp": "9a5801c04402c99c"
     }
   },
   "pez-luna-azul": {
@@ -887,10 +1681,10 @@
     "anchos": [
       264
     ],
-    "huella": "c77124f4ab1ee878",
+    "huella": "e2010db81c6f6e4f",
     "archivos": {
-      "pez-luna-azul-264.avif": "d7b7fc1917340215",
-      "pez-luna-azul-264.webp": "5740c0a5eec1e2ee"
+      "pez-luna-azul-264.avif": "0c1b15467867c0ca",
+      "pez-luna-azul-264.webp": "a2ef2bafbe12ec1d"
     }
   },
   "pez-luna-lima": {
@@ -900,10 +1694,10 @@
     "anchos": [
       269
     ],
-    "huella": "4679848865ebf02d",
+    "huella": "ae2f504dc744b99b",
     "archivos": {
-      "pez-luna-lima-269.avif": "4826faaf86e7e176",
-      "pez-luna-lima-269.webp": "f15796a04b325023"
+      "pez-luna-lima-269.avif": "b8ef560a864b011e",
+      "pez-luna-lima-269.webp": "701d1dc8b99554c2"
     }
   },
   "pez-luna-malva": {
@@ -913,119 +1707,270 @@
     "anchos": [
       284
     ],
-    "huella": "cba757da77bcdb8e",
+    "huella": "22db21767d3098ac",
     "archivos": {
-      "pez-luna-malva-284.avif": "5f1a5ac717ae4343",
-      "pez-luna-malva-284.webp": "8ddfac3686b7c79b"
+      "pez-luna-malva-284.avif": "81a084aa36f350e4",
+      "pez-luna-malva-284.webp": "91be13f0a9e12a69"
     }
   },
-  "rama": {
-    "ancho": 866,
-    "alto": 881,
-    "color": "#685848",
-    "anchos": [
-      480,
-      866
-    ],
-    "huella": "d27c22ccf590cd8a",
-    "archivos": {
-      "rama-480.avif": "3020f39d25014e2e",
-      "rama-480.webp": "885c929930c4a9f2",
-      "rama-866.avif": "c68bd184edb817cf",
-      "rama-866.webp": "1d503f7b87e570db"
-    }
-  },
-  "remolino": {
-    "ancho": 634,
-    "alto": 479,
-    "color": "#98a8a8",
-    "anchos": [
-      480,
-      634
-    ],
-    "huella": "845c6d46ef3f4fb9",
-    "archivos": {
-      "remolino-480.avif": "15d18f999faa5816",
-      "remolino-480.webp": "247355a10f29d599",
-      "remolino-634.avif": "888558aebcc4af88",
-      "remolino-634.webp": "529d853d330490ff"
-    }
-  },
-  "retrato-rojo": {
-    "ancho": 252,
-    "alto": 304,
-    "color": "#e8e8e8",
-    "anchos": [
-      252
-    ],
-    "huella": "cfee6951977a4015",
-    "archivos": {
-      "retrato-rojo-252.avif": "ecc6cd6f65ea70c1",
-      "retrato-rojo-252.webp": "f81bb9cb6c304e07"
-    }
-  },
-  "retratos-en-rojo": {
-    "ancho": 750,
-    "alto": 748,
-    "color": "#181818",
-    "anchos": [
-      480,
-      750
-    ],
-    "huella": "a8343d34f114b1b5",
-    "archivos": {
-      "retratos-en-rojo-480.avif": "05529dc812382106",
-      "retratos-en-rojo-480.webp": "f6b6fb181387e72e",
-      "retratos-en-rojo-750.avif": "7b98dd9b0ab643e7",
-      "retratos-en-rojo-750.webp": "709959220553c532"
-    }
-  },
-  "risa": {
-    "ancho": 252,
-    "alto": 324,
-    "color": "#e8d8b8",
-    "anchos": [
-      252
-    ],
-    "huella": "1873863168f5fd3a",
-    "archivos": {
-      "risa-252.avif": "b6fbe2a151c95a72",
-      "risa-252.webp": "9a5a8124be8bd2a2"
-    }
-  },
-  "rostro": {
-    "ancho": 516,
-    "alto": 610,
-    "color": "#281818",
-    "anchos": [
-      480,
-      516
-    ],
-    "huella": "9962bb3719b47c3f",
-    "archivos": {
-      "rostro-480.avif": "b9dc05870283e2be",
-      "rostro-480.webp": "5d7ae9e0bbc861fe",
-      "rostro-516.avif": "28b7e264142dff24",
-      "rostro-516.webp": "867e06a078620f0a"
-    }
-  },
-  "sierra-granate": {
-    "ancho": 1020,
-    "alto": 838,
-    "color": "#b87868",
+  "pez-malva": {
+    "ancho": 1600,
+    "alto": 998,
+    "color": "#d8d8d8",
     "anchos": [
       480,
       960,
-      1020
+      1600
     ],
-    "huella": "26da1e960ec44127",
+    "huella": "c0536fbac11977e0",
     "archivos": {
-      "sierra-granate-480.avif": "0e24cbe8b2007dbc",
-      "sierra-granate-480.webp": "6391b6c728f43ffa",
-      "sierra-granate-960.avif": "211b541d2eba14f0",
-      "sierra-granate-960.webp": "045b52c50b26761b",
-      "sierra-granate-1020.avif": "5514324e4f2d552a",
-      "sierra-granate-1020.webp": "b334a4ce7ca59eb4"
+      "pez-malva-480.avif": "1b2d25c4c60b8599",
+      "pez-malva-480.webp": "26b271281222b132",
+      "pez-malva-960.avif": "301cbe5bb8a22c01",
+      "pez-malva-960.webp": "98d610079ae10c6d",
+      "pez-malva-1600.avif": "4a55e3c0eaf948ac",
+      "pez-malva-1600.webp": "45adaa033686820f"
+    }
+  },
+  "pez-ocaso": {
+    "ancho": 1600,
+    "alto": 1084,
+    "color": "#d8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "8c0589ac297f4401",
+    "archivos": {
+      "pez-ocaso-480.avif": "1a685b71482d7037",
+      "pez-ocaso-480.webp": "5700eb7d91d0c52f",
+      "pez-ocaso-960.avif": "e52ec8e4d40f792f",
+      "pez-ocaso-960.webp": "9759243a09506014",
+      "pez-ocaso-1600.avif": "468951ab0c6b0987",
+      "pez-ocaso-1600.webp": "0696d6e4455035b6"
+    }
+  },
+  "pez-pomez": {
+    "ancho": 1600,
+    "alto": 1151,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "40c09d663528ce25",
+    "archivos": {
+      "pez-pomez-480.avif": "0edb6eda0b5d7a55",
+      "pez-pomez-480.webp": "159ad250a0f492ef",
+      "pez-pomez-960.avif": "73fed44b1959d042",
+      "pez-pomez-960.webp": "94303d33b3badc4d",
+      "pez-pomez-1600.avif": "3f6b4858a7c2f0f3",
+      "pez-pomez-1600.webp": "f8007f95239da56b"
+    }
+  },
+  "pez-rojo": {
+    "ancho": 1600,
+    "alto": 1243,
+    "color": "#c8c8c8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "a5a961d7df54ef26",
+    "archivos": {
+      "pez-rojo-480.avif": "6fe30b20d28d6ac6",
+      "pez-rojo-480.webp": "e059a7b41ccb7854",
+      "pez-rojo-960.avif": "77c97b026fe6c52e",
+      "pez-rojo-960.webp": "5a62f9d0df9f0b84",
+      "pez-rojo-1600.avif": "d934ddfdf9eebe2f",
+      "pez-rojo-1600.webp": "28373c05feb41731"
+    }
+  },
+  "rama": {
+    "ancho": 1452,
+    "alto": 1477,
+    "color": "#685848",
+    "anchos": [
+      480,
+      960,
+      1452
+    ],
+    "huella": "b13299a5c9378ce7",
+    "archivos": {
+      "rama-480.avif": "fe76ffe91d3aaab3",
+      "rama-480.webp": "cfeb234fe851d924",
+      "rama-960.avif": "44fe4519a8e02df3",
+      "rama-960.webp": "a5ddd6a63dbf56cd",
+      "rama-1452.avif": "b42c38efa35de610",
+      "rama-1452.webp": "509069ad97be072c"
+    }
+  },
+  "remolino": {
+    "ancho": 1568,
+    "alto": 1187,
+    "color": "#98a8a8",
+    "anchos": [
+      480,
+      960,
+      1568
+    ],
+    "huella": "1ee334ea59eac63a",
+    "archivos": {
+      "remolino-480.avif": "d18846b549e4f7d2",
+      "remolino-480.webp": "f9fc6abccf09b816",
+      "remolino-960.avif": "4afe2206ff8e0d59",
+      "remolino-960.webp": "415b10341e1b454a",
+      "remolino-1568.avif": "9d00761c3e63c200",
+      "remolino-1568.webp": "91643ab48f03f2f3"
+    }
+  },
+  "retrato-de-neon": {
+    "ancho": 695,
+    "alto": 1064,
+    "color": "#e8d8d8",
+    "anchos": [
+      480,
+      695
+    ],
+    "huella": "94f15d9b2bcd967c",
+    "archivos": {
+      "retrato-de-neon-480.avif": "6674a64007c25a1e",
+      "retrato-de-neon-480.webp": "9a125d570e7559ce",
+      "retrato-de-neon-695.avif": "7c014a477721651f",
+      "retrato-de-neon-695.webp": "e91d6c9aa03b91b8"
+    }
+  },
+  "retrato-rojo": {
+    "ancho": 884,
+    "alto": 1053,
+    "color": "#e8e8e8",
+    "anchos": [
+      480,
+      884
+    ],
+    "huella": "2f6cc92cd2fe4874",
+    "archivos": {
+      "retrato-rojo-480.avif": "8d3926357daa0662",
+      "retrato-rojo-480.webp": "3b4ec69ef0ab6fa0",
+      "retrato-rojo-884.avif": "92dca51c92b12ffc",
+      "retrato-rojo-884.webp": "7345689e4f8d06f6"
+    }
+  },
+  "retratos-en-rojo": {
+    "ancho": 1080,
+    "alto": 1076,
+    "color": "#180808",
+    "anchos": [
+      480,
+      960,
+      1080
+    ],
+    "huella": "7f47efea112ab20f",
+    "archivos": {
+      "retratos-en-rojo-480.avif": "29dd4fa7be4be071",
+      "retratos-en-rojo-480.webp": "0b767bdd05a8626a",
+      "retratos-en-rojo-960.avif": "9cdcc6ec2e1519ff",
+      "retratos-en-rojo-960.webp": "9b06153034e350c6",
+      "retratos-en-rojo-1080.avif": "11bb9137636f84a2",
+      "retratos-en-rojo-1080.webp": "677cf6e128630200"
+    }
+  },
+  "risa": {
+    "ancho": 1236,
+    "alto": 1600,
+    "color": "#c8b888",
+    "anchos": [
+      480,
+      960,
+      1236
+    ],
+    "huella": "d5c979cb21c35fe0",
+    "archivos": {
+      "risa-480.avif": "a456c647e40f4724",
+      "risa-480.webp": "4e687b0eb6e53875",
+      "risa-960.avif": "5cd621cb9b171183",
+      "risa-960.webp": "b1d72c5dc8fcaf2c",
+      "risa-1236.avif": "051baf85a0d8f9d4",
+      "risa-1236.webp": "2bcb4309431ff407"
+    }
+  },
+  "rostro": {
+    "ancho": 1080,
+    "alto": 1312,
+    "color": "#281818",
+    "anchos": [
+      480,
+      960,
+      1080
+    ],
+    "huella": "06d742bbeb72c937",
+    "archivos": {
+      "rostro-480.avif": "c840bed0352d252f",
+      "rostro-480.webp": "a0959913224675d1",
+      "rostro-960.avif": "0dd144912697ede6",
+      "rostro-960.webp": "75fd7e27e1381230",
+      "rostro-1080.avif": "2dda509a665c16b8",
+      "rostro-1080.webp": "0673e62a490d2db1"
+    }
+  },
+  "semillas-grises": {
+    "ancho": 1600,
+    "alto": 1079,
+    "color": "#a89878",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "4b74764bccd05e9c",
+    "archivos": {
+      "semillas-grises-480.avif": "d2ea7f3808a14af7",
+      "semillas-grises-480.webp": "f5973c4c1b49f189",
+      "semillas-grises-960.avif": "aced0b22996b48c0",
+      "semillas-grises-960.webp": "8b58404b1de6313f",
+      "semillas-grises-1600.avif": "9a5409eaff03b991",
+      "semillas-grises-1600.webp": "9061bc40564f5391"
+    }
+  },
+  "semillas-ocres": {
+    "ancho": 1600,
+    "alto": 1104,
+    "color": "#b88828",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "befeb43996f064a1",
+    "archivos": {
+      "semillas-ocres-480.avif": "54cf0efb25702d51",
+      "semillas-ocres-480.webp": "be621d910b217bd8",
+      "semillas-ocres-960.avif": "06a266b610ac3dbe",
+      "semillas-ocres-960.webp": "dbae1dfd2d1ba8d3",
+      "semillas-ocres-1600.avif": "c4348cd2c5944fe6",
+      "semillas-ocres-1600.webp": "59ab2dd25edc0290"
+    }
+  },
+  "sierra-granate": {
+    "ancho": 1600,
+    "alto": 1316,
+    "color": "#c88878",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "441c818df8539f4a",
+    "archivos": {
+      "sierra-granate-480.avif": "f145b807b970f15b",
+      "sierra-granate-480.webp": "275ff720895f5964",
+      "sierra-granate-960.avif": "a5dba8f265969114",
+      "sierra-granate-960.webp": "cc312205a0b53c20",
+      "sierra-granate-1600.avif": "0d30693e87d733b9",
+      "sierra-granate-1600.webp": "dc79d511d66960e4"
     }
   },
   "sierra-roja": {
@@ -1037,53 +1982,90 @@
       960,
       1440
     ],
-    "huella": "80be882bcb297035",
+    "huella": "f9f6048f43fd1e7f",
     "archivos": {
-      "sierra-roja-480.avif": "722fccf5b7ff85d1",
-      "sierra-roja-480.webp": "2f16bb8d1fe54402",
-      "sierra-roja-960.avif": "e066e6c37ef4830d",
-      "sierra-roja-960.webp": "e208c909550242b1",
-      "sierra-roja-1440.avif": "c0242b37ea1c1479",
-      "sierra-roja-1440.webp": "7a408b3975b6203c"
+      "sierra-roja-480.avif": "28c11109648c8e2c",
+      "sierra-roja-480.webp": "93478f8f2f0d33db",
+      "sierra-roja-960.avif": "dbc166e41c1806d4",
+      "sierra-roja-960.webp": "4a90b323e0205270",
+      "sierra-roja-1440.avif": "49444401b2d07ad8",
+      "sierra-roja-1440.webp": "bd04e4e39f3296ad"
+    }
+  },
+  "trigal": {
+    "ancho": 1600,
+    "alto": 1200,
+    "color": "#a8a8a8",
+    "anchos": [
+      480,
+      960,
+      1600
+    ],
+    "huella": "50618c594cd2e1bd",
+    "archivos": {
+      "trigal-480.avif": "ab4fd2366c33b57d",
+      "trigal-480.webp": "8c0b049d3d9f56c9",
+      "trigal-960.avif": "1cbdd3db7d309ad5",
+      "trigal-960.webp": "46d03c9388686f90",
+      "trigal-1600.avif": "2f9e68b7a7dfb24a",
+      "trigal-1600.webp": "574d0a77fc895725"
     }
   },
   "troncos": {
-    "ancho": 438,
-    "alto": 532,
+    "ancho": 1180,
+    "alto": 1427,
     "color": "#e8b888",
     "anchos": [
-      438
+      480,
+      960,
+      1180
     ],
-    "huella": "edb39adfca7b5648",
+    "huella": "9149f6df3352de9f",
     "archivos": {
-      "troncos-438.avif": "9be4f89a326e5201",
-      "troncos-438.webp": "414785afc83bd206"
+      "troncos-480.avif": "77c7a31b0cc0c413",
+      "troncos-480.webp": "9ec87f3522d88ba9",
+      "troncos-960.avif": "f6e81dfd66d31699",
+      "troncos-960.webp": "6cc27ac158b47446",
+      "troncos-1180.avif": "2eb543696edb6ab1",
+      "troncos-1180.webp": "08701957232f8f33"
     }
   },
   "vasija": {
-    "ancho": 385,
-    "alto": 394,
+    "ancho": 1564,
+    "alto": 1600,
     "color": "#989888",
     "anchos": [
-      385
+      480,
+      960,
+      1564
     ],
-    "huella": "bab691b436f46a46",
+    "huella": "28b3d94556c8e4dd",
     "archivos": {
-      "vasija-385.avif": "e89d20e23a442c22",
-      "vasija-385.webp": "3d0a81f71d845f20"
+      "vasija-480.avif": "6f124d2d8b8d3a8d",
+      "vasija-480.webp": "1d2fb98dcbd518ae",
+      "vasija-960.avif": "7ba4708b35f8f682",
+      "vasija-960.webp": "29c651be345a4490",
+      "vasija-1564.avif": "c0d93cfe0854b9dd",
+      "vasija-1564.webp": "dee60b60b7892936"
     }
   },
   "vidriera": {
-    "ancho": 324,
-    "alto": 437,
+    "ancho": 1192,
+    "alto": 1600,
     "color": "#c8c8b8",
     "anchos": [
-      324
+      480,
+      960,
+      1192
     ],
-    "huella": "eb7d87026bb4e664",
+    "huella": "9804b5fa6974ebef",
     "archivos": {
-      "vidriera-324.avif": "1cb435a5082b8dd0",
-      "vidriera-324.webp": "94a5ae12a20ae776"
+      "vidriera-480.avif": "00308eda358bec0c",
+      "vidriera-480.webp": "e5bf7f4d06b81011",
+      "vidriera-960.avif": "e8fc0ed56f7dc4c7",
+      "vidriera-960.webp": "acfc584b2aade71a",
+      "vidriera-1192.avif": "809d014f25998685",
+      "vidriera-1192.webp": "cf36add0e4dfd642"
     }
   }
 }

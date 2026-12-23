@@ -1,0 +1,35 @@
+.pasos {
+  display: flex;
+  justify-content: center;
+  gap: 1.8rem;
+}
+.pasos li {
+  flex: 0 1 23rem;
+  min-width: 0;
+}
+.pasos img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.18);
+}
+.pasos p {
+  margin-top: 0.8rem;
+}
+@media (max-width: 48rem) {
+  .pasos {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .pasos li {
+    flex-basis: auto;
+  }
+  /* Los dos perros se comparan mejor uno al lado del otro. */
+  .pasos[data-forma="vertical"] {
+    flex-direction: row;
+    gap: 0.9rem;
+  }
+  .pasos[data-forma="vertical"] li {
+    flex: 1;
+  }
+}

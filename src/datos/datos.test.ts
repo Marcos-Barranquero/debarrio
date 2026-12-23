@@ -1,10 +1,12 @@
 import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { CONTACTO, whatsapp } from './contacto.ts'
-import { ENCARGOS, TECNICAS_TEXTO } from './contenido.ts'
+import { DESTACADAS, ENCARGOS, TECNICAS_TEXTO } from './contenido.ts'
 import generadas from './obras.generado.json'
 import fichas from './obras.json'
 import { OBRAS, obra, TECNICAS } from './obras.ts'
+import recortes from './recortes.generado.json'
+import { idRecorte, RECORTES } from './recortes.ts'
 
 describe('fichas de obras', () => {
   it('no repiten nombre de archivo', () => {
@@ -36,9 +38,19 @@ describe('fichas de obras', () => {
   })
 })
 
+describe('recortes sin marca', () => {
+  it('están generados justo los que usa la web', () => {
+    expect(RECORTES.map((r) => idRecorte(r.foto, r.forma)).sort()).toEqual(Object.keys(recortes).sort())
+    for (const archivo of Object.values(recortes).flatMap((r) => Object.keys(r.archivos))) {
+      expect(existsSync(`public/recortes/${archivo}`), archivo).toBe(true)
+    }
+  })
+})
+
 describe('contenido', () => {
   it('usa obras que existen en técnicas y encargos', () => {
     for (const t of TECNICAS_TEXTO) expect(obra(t.portada).tecnica).toBe(t.id)
+    for (const slug of DESTACADAS) expect(obra(slug).slug).toBe(slug)
     for (const e of ENCARGOS) expect(obra(e.foto).slug).toBe(e.foto)
   })
 

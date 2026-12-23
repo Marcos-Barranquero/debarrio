@@ -5,35 +5,43 @@
  *   pnpm obras --todo     vuelve a generar todas las imágenes
  *   pnpm obras --limpiar  retira las obras (imágenes y ficha) cuyo original ya no está
  *
- * Lee originales/<técnica>/<nombre>.jpg y escribe en public/obras versiones
- * sin metadatos, con la firma repetida por toda la imagen y el logo en una esquina.
+ * Lee originales/<técnica>/<nombre>.jpg y escribe, siempre sin metadatos:
+ * - public/obras: la obra entera, con la firma repetida y el logo en una esquina
+ * - public/recortes: miniaturas y fondos sin marca, según src/datos/recortes.ts
+ * Las fotos de originales/taller no son obras: solo se usan en recortes.
  */
 import { createHash } from 'node:crypto'
 import { existsSync } from 'node:fs'
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { availableParallelism } from 'node:os'
 import path from 'node:path'
-import sharp from 'sharp'
+import sharp, { type Sharp } from 'sharp'
+import { ENCUADRES, FORMAS, idRecorte, RECORTES } from '../src/datos/recortes.ts'
 
 const RAIZ = path.resolve(import.meta.dirname, '..')
 const ORIGINALES = path.join(RAIZ, 'originales')
 const SALIDA = path.join(RAIZ, 'public', 'obras')
+const SALIDA_RECORTES = path.join(RAIZ, 'public', 'recortes')
 const FICHAS = path.join(RAIZ, 'src', 'datos', 'obras.json')
 const MANIFIESTO = path.join(RAIZ, 'src', 'datos', 'obras.generado.json')
 
+const MANIFIESTO_RECORTES = path.join(RAIZ, 'src', 'datos', 'recortes.generado.json')
+
 /** Ajustes de la marca. Cambiar cualquiera de ellos regenera todas las obras. */
 const MARCA = {
-  version: 1,
+  version: 2,
   anchoMaximo: 1600,
   anchos: [480, 960, 1600],
   /** Fuerza de la trama repetida, de 0 (invisible) a 1 (opaca). */
-  trama: 0.26,
+  trama: 0.08,
   /** Ancho de cada firma de la trama respecto al lado corto de la imagen. */
-  tamanoTrama: 0.34,
+  tamanoTrama: 0.42,
+  /** Hueco entre firmas, en alto de firma. */
+  separacion: 3,
   angulo: -24,
   /** Fuerza y ancho del logo de la esquina. */
-  logo: 0.85,
-  tamanoLogo: 0.2,
+  logo: 0.5,
+  tamanoLogo: 0.16,
 }
 
 interface Ficha {
@@ -75,7 +83,7 @@ async function mascaras(ancho: number, alto: number, semilla: string) {
   const firma = Math.max(120, corto * MARCA.tamanoTrama)
   const escala = firma / vw
   const pasoX = firma * 1.18
-  const pasoY = vh * escala * 2.1
+  const pasoY = vh * escala * MARCA.separacion
   // Cada obra desplaza la trama: así no se puede restar comparando varias.
   const azar = parseInt(sha(semilla).slice(0, 6), 16) / 0xffffff
   const marco = (contenido: string) =>
@@ -146,13 +154,11 @@ async function marcar(original: Buffer, slug: string) {
   return { data, crudo, width, height }
 }
 
-async function procesar(archivo: string, slug: string, huella: string): Promise<Generada> {
-  const { data, crudo, width, height } = await marcar(await readFile(archivo), slug)
-  const anchos = [...new Set(MARCA.anchos.map((a) => Math.min(a, width)))]
+/** Escribe la imagen en cada ancho, en avif y webp. */
+async function exportar(imagen: Sharp, carpeta: string, nombre: string, anchos: number[]) {
   const archivos: Record<string, string> = {}
-
   for (const ancho of anchos) {
-    const base = sharp(data, crudo).resize({ width: ancho })
+    const base = imagen.clone().resize({ width: ancho })
     const [avif, webp] = await Promise.all([
       base.clone().avif({ quality: 58, effort: 4 }).toBuffer(),
       base.clone().webp({ quality: 80, effort: 4 }).toBuffer(),
@@ -161,16 +167,83 @@ async function procesar(archivo: string, slug: string, huella: string): Promise<
       ['avif', avif],
       ['webp', webp],
     ] as const) {
-      const nombre = `${slug}-${ancho}.${ext}`
-      await writeFile(path.join(SALIDA, nombre), bytes)
-      archivos[nombre] = sha(bytes)
+      const archivo = `${nombre}-${ancho}.${ext}`
+      await writeFile(path.join(carpeta, archivo), bytes)
+      archivos[archivo] = sha(bytes)
     }
   }
-
-  const { dominant: d } = await sharp(data, crudo).resize(64).stats()
-  const color = `#${[d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
-  return { ancho: width, alto: height, color, anchos, huella, archivos }
+  return archivos
 }
+
+const colorMedio = async (imagen: Sharp) => {
+  const { dominant: d } = await sharp(await imagen.clone().resize(64).png().toBuffer()).stats()
+  return `#${[d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
+}
+
+async function procesar(archivo: string, slug: string, huella: string): Promise<Generada> {
+  const { data, crudo, width, height } = await marcar(await readFile(archivo), slug)
+  const imagen = sharp(data, crudo)
+  const anchos = [...new Set(MARCA.anchos.map((a) => Math.min(a, width)))]
+  const archivos = await exportar(imagen, SALIDA, slug, anchos)
+  return { ancho: width, alto: height, color: await colorMedio(imagen), anchos, huella, archivos }
+}
+
+/** Recorta la foto con la proporción de su forma, sin marca. */
+async function recortar(archivo: string, id: string, forma: keyof typeof FORMAS, huella: string): Promise<Generada> {
+  const { proporcion, anchos: pedidos } = FORMAS[forma]
+  const [x, y, zoom = 1] = ENCUADRES[id] ?? [0.5, 0.5]
+  const { data, info } = await sharp(archivo)
+    .rotate()
+    .toColourspace('srgb')
+    .flatten({ background: '#fff' })
+    .raw()
+    .toBuffer({ resolveWithObject: true })
+  const width = Math.floor(Math.min(info.width, info.height * proporcion) / zoom)
+  const height = Math.floor(width / proporcion)
+  const imagen = sharp(data, { raw: info }).extract({
+    left: Math.round((info.width - width) * x),
+    top: Math.round((info.height - height) * y),
+    width,
+    height,
+  })
+  const anchos = [...new Set(pedidos.map((a) => Math.min(a, width)))]
+  const archivos = await exportar(imagen, SALIDA_RECORTES, id, anchos)
+  const ancho = Math.max(...anchos)
+  return { ancho, alto: Math.round(ancho / proporcion), color: await colorMedio(imagen), anchos, huella, archivos }
+}
+
+/** Crea los recortes que piden los textos de la web y borra los que ya no se usan. */
+async function prepararRecortes(fotos: Map<string, string>, todo: boolean) {
+  await mkdir(SALIDA_RECORTES, { recursive: true })
+  const antes = await leerJson<Record<string, Generada>>(MANIFIESTO_RECORTES, {})
+  const ahora: Record<string, Generada> = {}
+  let hechos = 0
+  await Promise.all(
+    RECORTES.map(async ({ foto, forma }) => {
+      const id = idRecorte(foto, forma)
+      const archivo = fotos.get(foto)
+      if (!archivo) throw new Error(`No hay foto original para el recorte "${id}"`)
+      const huella = sha(sha(await readFile(archivo)) + JSON.stringify([FORMAS[forma], ENCUADRES[id]]))
+      const previo = antes[id]
+      const completo = previo && Object.keys(previo.archivos).every((a) => existsSync(path.join(SALIDA_RECORTES, a)))
+      if (!todo && completo && previo.huella === huella) {
+        ahora[id] = previo
+        return
+      }
+      ahora[id] = await recortar(archivo, id, forma, huella)
+      hechos++
+    }),
+  )
+  const vigentes = new Set(Object.values(ahora).flatMap((r) => Object.keys(r.archivos)))
+  for (const viejo of Object.values(antes).flatMap((r) => Object.keys(r.archivos))) {
+    if (!vigentes.has(viejo)) await rm(path.join(SALIDA_RECORTES, viejo), { force: true })
+  }
+  await writeFile(MANIFIESTO_RECORTES, `${JSON.stringify(ordenar(ahora), null, 2)}\n`)
+  console.log(`${hechos} recortes generados, ${RECORTES.length - hechos} sin cambios.`)
+}
+
+const ordenar = <T>(o: Record<string, T>) =>
+  Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)))
 
 async function principal() {
   const todo = process.argv.includes('--todo')
@@ -184,7 +257,7 @@ async function principal() {
   const manifiesto = await leerJson<Record<string, Generada>>(MANIFIESTO, {})
   const ajustes = JSON.stringify(MARCA) + sha(await readFile(path.join(RAIZ, 'marca', 'firma.svg')))
 
-  const entradas = (await readdir(ORIGINALES, { recursive: true, withFileTypes: true }))
+  const fotos = (await readdir(ORIGINALES, { recursive: true, withFileTypes: true }))
     .filter((e) => e.isFile() && /\.(jpe?g|png|webp|tiff?|avif)$/i.test(e.name))
     .map((e) => ({
       archivo: path.join(e.parentPath, e.name),
@@ -198,8 +271,10 @@ async function principal() {
         .replace(/^-|-$/g, ''),
     }))
 
+  const entradas = fotos.filter((f) => f.tecnica !== 'taller')
+
   const vistos = new Map<string, string>()
-  for (const { slug, archivo } of entradas) {
+  for (const { slug, archivo } of fotos) {
     if (vistos.has(slug)) throw new Error(`Dos fotos con el mismo nombre: ${vistos.get(slug)} y ${archivo}`)
     vistos.set(slug, archivo)
   }
@@ -242,11 +317,11 @@ async function principal() {
     fichas.splice(0, fichas.length, ...conFoto)
   }
 
-  const ordenado = Object.fromEntries(Object.entries(manifiesto).sort(([a], [b]) => a.localeCompare(b)))
   await writeFile(FICHAS, `${JSON.stringify(fichas, null, 2)}\n`)
-  await writeFile(MANIFIESTO, `${JSON.stringify(ordenado, null, 2)}\n`)
+  await writeFile(MANIFIESTO, `${JSON.stringify(ordenar(manifiesto), null, 2)}\n`)
 
   console.log(`${hechas} obras generadas, ${entradas.length - hechas} sin cambios.`)
+  await prepararRecortes(vistos, todo)
   if (nuevas.length) console.log(`Fichas nuevas por completar en src/datos/obras.json: ${nuevas.join(', ')}`)
   if (sinOriginal.length) {
     console.log(
