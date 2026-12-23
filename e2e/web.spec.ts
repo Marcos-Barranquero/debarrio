@@ -138,3 +138,28 @@ test('la medusa sale una sola vez y se puede tocar', async ({ page }, { project 
   await medusa.dispatchEvent('click')
   await expect(page.locator('main i')).toHaveCount(1)
 })
+
+test('la firma del muro se lee entera en la foto de Pablo', async ({ page }, { project }) => {
+  test.skip(project.name !== 'ordenador', 'Prueba varios anchos por su cuenta')
+  for (const width of [390, 820, 1100, 1279, 1280, 1366, 1440, 1536, 1920]) {
+    await page.setViewportSize({ width, height: 768 })
+    await page.goto('./')
+    const foto = page.getByRole('main').getByAltText(/firma DEBARRIO/)
+    await foto.scrollIntoViewIfNeeded()
+    const visto = await foto.evaluate((i: HTMLImageElement) => {
+      const { width: w, height: h } = i.getBoundingClientRect()
+      const [px, py] = getComputedStyle(i)
+        .objectPosition.split(' ')
+        .map((v) => Number.parseFloat(v) / 100)
+      const lado = Math.max(w, h)
+      const x = ((lado - w) * px) / lado
+      const y = ((lado - h) * py) / lado
+      return { izquierda: x, derecha: x + w / lado, arriba: y, abajo: y + h / lado }
+    })
+    // Dónde están la cabeza y la firma dentro de la foto, que es cuadrada.
+    expect(visto.izquierda, `${width}px`).toBeLessThan(0.09)
+    expect(visto.derecha, `${width}px`).toBeGreaterThan(0.96)
+    expect(visto.arriba, `${width}px`).toBeLessThan(0.12)
+    expect(visto.abajo, `${width}px`).toBeGreaterThan(0.54)
+  }
+})
