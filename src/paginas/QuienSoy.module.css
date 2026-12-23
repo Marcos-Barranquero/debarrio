@@ -17,6 +17,9 @@
 .biografia p {
   margin-bottom: 1.15rem;
   font-size: 1.05rem;
+  /* Los guiones evitan huecos grandes entre palabras. */
+  hyphens: auto;
+  text-align: justify;
 }
 .biografia .botones {
   display: flex;

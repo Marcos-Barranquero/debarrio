@@ -129,6 +129,9 @@
 }
 .partida p {
   margin-bottom: 1.2rem;
+  /* Los guiones evitan huecos grandes entre palabras. */
+  hyphens: auto;
+  text-align: justify;
 }
 .franja {
   display: flex;
