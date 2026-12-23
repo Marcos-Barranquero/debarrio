@@ -3,7 +3,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#b89858",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "dbf80939d938bd2c",
     "archivos": {
       "abrazo-tarjeta-480.avif": "4d576a3c1623aaef",
@@ -16,7 +19,10 @@
     "ancho": 880,
     "alto": 1100,
     "color": "#585858",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "8f978f6ed4f241dd",
     "archivos": {
       "azulejos-vertical-480.avif": "b42b2d580e634985",
@@ -29,7 +35,10 @@
     "ancho": 1440,
     "alto": 810,
     "color": "#5898a8",
-    "anchos": [960, 1440],
+    "anchos": [
+      960,
+      1440
+    ],
     "huella": "4b28f0bc35687dd6",
     "archivos": {
       "bocadillo-fondo-960.avif": "f78d40ec80caf7b2",
@@ -42,7 +51,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#e8c8b8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "348d8e8775a6ad0d",
     "archivos": {
       "coral-tarjeta-480.avif": "898565a2aace2e0a",
@@ -55,7 +67,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#685848",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "e9f0a1b66745874b",
     "archivos": {
       "elegir-piedras-tarjeta-480.avif": "41117fb54a8ff0e7",
@@ -68,7 +83,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#e8e8d8",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "7cfd60b7ce5a8aea",
     "archivos": {
       "estanque-circulo-320.avif": "7995938d3942231e",
@@ -81,7 +99,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#c8c8c8",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "2f693599af6428ca",
     "archivos": {
       "hoja-de-monstera-circulo-320.avif": "451ded7e7edfc0cb",
@@ -94,7 +115,10 @@
     "ancho": 1440,
     "alto": 810,
     "color": "#c8d8d8",
-    "anchos": [960, 1440],
+    "anchos": [
+      960,
+      1440
+    ],
     "huella": "732f86bf667719a5",
     "archivos": {
       "horizonte-verde-fondo-960.avif": "85edcdd2d2b476f2",
@@ -107,7 +131,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#c8c8c8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "fab2227def0c961a",
     "archivos": {
       "medusa-rosa-tarjeta-480.avif": "53eab5a73ab704e9",
@@ -120,7 +147,10 @@
     "ancho": 1539,
     "alto": 866,
     "color": "#c8b8a8",
-    "anchos": [960, 1539],
+    "anchos": [
+      960,
+      1539
+    ],
     "huella": "62d962d058abf96d",
     "archivos": {
       "pablo-con-los-peces-fondo-960.avif": "a733bc63a2f3a3cc",
@@ -133,7 +163,10 @@
     "ancho": 880,
     "alto": 1100,
     "color": "#382818",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "a16459585a4a7c65",
     "archivos": {
       "pablo-con-los-peces-vertical-480.avif": "af711be14b0f3c5b",
@@ -146,7 +179,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#d8d8d8",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "e092c0ac51b64d70",
     "archivos": {
       "pareja-de-perros-circulo-320.avif": "7a6685795255d9c9",
@@ -159,7 +195,10 @@
     "ancho": 880,
     "alto": 1100,
     "color": "#d8d8d8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "2bc82e98dabe43f9",
     "archivos": {
       "pareja-de-perros-vertical-480.avif": "549c12a9d38de60d",
@@ -172,7 +211,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#c8c8b8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "4c36d7134823605b",
     "archivos": {
       "peces-montados-tarjeta-480.avif": "5fcb18e6d755e192",
@@ -185,7 +227,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#d8d8c8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "9abe295492bb5d76",
     "archivos": {
       "peces-pintados-tarjeta-480.avif": "a11711598495a2a8",
@@ -198,7 +243,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#c8c8a8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "98e8b341ac10759f",
     "archivos": {
       "perro-a-lapiz-tarjeta-480.avif": "1c8ab3cada247594",
@@ -211,7 +259,10 @@
     "ancho": 880,
     "alto": 1100,
     "color": "#c8b8b8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "a72a731c0b21b7de",
     "archivos": {
       "perros-a-tinta-vertical-480.avif": "fb6bcffe43b3b457",
@@ -224,7 +275,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#d8d8c8",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "165e727a8e04b599",
     "archivos": {
       "pez-caracola-circulo-320.avif": "87348bac696fba56",
@@ -237,7 +291,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#d8d8d8",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "038e183ff9f9ad2f",
     "archivos": {
       "pez-de-linea-azul-circulo-320.avif": "c2a83bb057bd93ad",
@@ -250,7 +307,10 @@
     "ancho": 1440,
     "alto": 810,
     "color": "#d8d8d8",
-    "anchos": [960, 1440],
+    "anchos": [
+      960,
+      1440
+    ],
     "huella": "05cc89f1cf3bfb36",
     "archivos": {
       "pez-de-linea-azul-fondo-960.avif": "a291e2262a689d68",
@@ -263,7 +323,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#d8d8c8",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "4f51b88ad2dade78",
     "archivos": {
       "pez-de-nacar-tarjeta-480.avif": "4d81ce0c4d980369",
@@ -276,7 +339,10 @@
     "ancho": 1440,
     "alto": 810,
     "color": "#d8d8c8",
-    "anchos": [960, 1440],
+    "anchos": [
+      960,
+      1440
+    ],
     "huella": "07d7052dca316039",
     "archivos": {
       "pez-de-rio-fondo-960.avif": "23e53e393082f7ac",
@@ -289,7 +355,10 @@
     "ancho": 501,
     "alto": 501,
     "color": "#081838",
-    "anchos": [320, 501],
+    "anchos": [
+      320,
+      501
+    ],
     "huella": "62b345afb4bee0f0",
     "archivos": {
       "pez-esmaltado-circulo-320.avif": "6c0a566ad00ed48b",
@@ -302,7 +371,10 @@
     "ancho": 644,
     "alto": 483,
     "color": "#081838",
-    "anchos": [480, 644],
+    "anchos": [
+      480,
+      644
+    ],
     "huella": "192149c23d53f823",
     "archivos": {
       "pez-esmaltado-tarjeta-480.avif": "5586d3d5a46ec967",
@@ -315,7 +387,10 @@
     "ancho": 880,
     "alto": 660,
     "color": "#181808",
-    "anchos": [480, 880],
+    "anchos": [
+      480,
+      880
+    ],
     "huella": "fc7f7dcf459ed35b",
     "archivos": {
       "retratos-en-rojo-tarjeta-480.avif": "66e65753fb3c767b",
@@ -328,7 +403,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#c8b888",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "96c987d2aa23a616",
     "archivos": {
       "risa-circulo-320.avif": "1f4f259600443c70",
@@ -341,7 +419,10 @@
     "ancho": 640,
     "alto": 640,
     "color": "#c88878",
-    "anchos": [320, 640],
+    "anchos": [
+      320,
+      640
+    ],
     "huella": "84cf158bab646cb7",
     "archivos": {
       "sierra-granate-circulo-320.avif": "fb26ed3fd1b35135",
@@ -354,7 +435,10 @@
     "ancho": 1440,
     "alto": 810,
     "color": "#c8d8e8",
-    "anchos": [960, 1440],
+    "anchos": [
+      960,
+      1440
+    ],
     "huella": "02b8344865595a2b",
     "archivos": {
       "sierra-roja-fondo-960.avif": "ea68ff1675c90dcb",

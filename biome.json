@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!src/datos/obras.generado.json", "!marca", "!public"]
+    "includes": ["**", "!src/datos/*.generado.json", "!marca", "!public"]
   },
   "formatter": {
     "indentStyle": "space",

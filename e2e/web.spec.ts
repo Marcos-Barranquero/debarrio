@@ -15,7 +15,9 @@ async function menu(page: Page, proyecto: string) {
   return page.getByRole('dialog', { name: 'Menú' })
 }
 
-for (const { ruta, nombre, titulo } of PAGINAS) {
+const FICHA = { ruta: './obra/pez-de-nacar/', nombre: 'Ficha de una obra', titulo: 'Pez de nácar' }
+
+for (const { ruta, nombre, titulo } of [...PAGINAS, FICHA]) {
   test(`${nombre}: carga sin errores, no desborda y es accesible`, async ({ page }) => {
     const errores: string[] = []
     page.on('pageerror', (e) => errores.push(e.message))
@@ -104,4 +106,35 @@ test('las flechas del pase cambian la imagen', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Creaciones por encargo' })).toBeVisible()
   await page.getByRole('button', { name: 'Anterior' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+})
+
+test('cada obra tiene su enlace, con vista previa y botón de pedir', async ({ page, request }) => {
+  await page.goto(FICHA.ruta)
+  const imagen = await page.locator('meta[property="og:image"]').getAttribute('content')
+  expect(imagen).toMatch(/^https:.*\/compartir\/pez-de-nacar\.jpg$/)
+  expect((await request.get('./compartir/pez-de-nacar.jpg')).ok()).toBe(true)
+  const pedir = await page.getByRole('link', { name: 'Pedir esta obra' }).getAttribute('href')
+  expect(decodeURIComponent(pedir ?? '')).toContain('/obra/pez-de-nacar/')
+  // Los enlaces de una carpeta interior tienen que seguir llevando a la raíz.
+  await page.getByRole('main').getByRole('listitem').getByRole('link').first().click()
+  await expect(page).toHaveURL(/\/debarrio\/obra\/[a-z0-9-]+\/$/)
+  await page.getByRole('main').getByRole('link', { name: 'Acuarelas' }).click()
+  await expect(page).toHaveURL(/\/debarrio\/obras\.html\?tecnica=acuarela$/)
+})
+
+test('«Saltar al contenido» no saca de la ficha', async ({ page }) => {
+  await page.goto(FICHA.ruta)
+  await page.getByRole('link', { name: 'Saltar al contenido' }).press('Enter')
+  await expect(page).toHaveURL(/\/obra\/pez-de-nacar\/#contenido$/)
+})
+
+test('la medusa sale una sola vez y se puede tocar', async ({ page }, { project }) => {
+  await page.goto('./')
+  const medusa = page.locator('main canvas')
+  await expect(medusa).toHaveCount(1)
+  if (project.name === 'ordenador') await page.mouse.wheel(0, 1200)
+  else await medusa.scrollIntoViewIfNeeded()
+  await expect(medusa).toBeInViewport({ ratio: 0.8 })
+  await medusa.dispatchEvent('click')
+  await expect(page.locator('main i')).toHaveCount(1)
 })

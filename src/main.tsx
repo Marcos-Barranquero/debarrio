@@ -9,24 +9,27 @@ import { Pie } from './componentes/Pie.tsx'
 import type { Pagina } from './datos/menu.ts'
 import { Contacto } from './paginas/Contacto.tsx'
 import { Inicio } from './paginas/Inicio.tsx'
+import { Obra } from './paginas/Obra.tsx'
 import { Obras } from './paginas/Obras.tsx'
 import { QuienSoy } from './paginas/QuienSoy.tsx'
 
-const PAGINAS: Record<Pagina, ComponentType> = {
+const raiz = document.getElementById('raiz')!
+
+const PAGINAS: Record<Pagina | 'obra', ComponentType> = {
   inicio: Inicio,
   'quien-soy': QuienSoy,
   obras: Obras,
   contacto: Contacto,
+  obra: () => <Obra slug={raiz.dataset.obra!} />,
 }
 
 // Cada HTML dice qué página es en data-pagina.
-const raiz = document.getElementById('raiz')!
-const pagina = raiz.dataset.pagina as Pagina
+const pagina = raiz.dataset.pagina as Pagina | 'obra'
 const Contenido = PAGINAS[pagina]
 
 createRoot(raiz).render(
   <StrictMode>
-    <Cabecera pagina={pagina} />
+    <Cabecera pagina={pagina === 'obra' ? 'obras' : pagina} />
     <main id="contenido">
       <Contenido />
     </main>

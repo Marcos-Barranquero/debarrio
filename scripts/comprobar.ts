@@ -44,10 +44,13 @@ async function revisar(carpeta: string, manifiesto: string, anchoMaximo: number)
 }
 
 const obras = await revisar('obras', 'obras.generado.json', 1600)
+const vistas = await revisar('compartir', 'compartir.generado.json', 1200)
 const recortes = await revisar('recortes', 'recortes.generado.json', 1600)
 
 if (fallos.length) {
   console.error(`No se puede publicar:\n- ${fallos.join('\n- ')}`)
   process.exit(1)
 }
-console.log(`${obras} imágenes de la galería con marca y ${recortes} recortes sin ella. Ningún original está en git.`)
+console.log(
+  `${obras} imágenes de la galería con marca, ${vistas} vistas previas y ${recortes} recortes sin marca. Ningún original está en git.`,
+)

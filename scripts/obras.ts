@@ -8,6 +8,7 @@
  * Lee originales/<técnica>/<nombre>.jpg y escribe, siempre sin metadatos:
  * - public/obras: la obra entera, con la firma repetida y el logo en una esquina
  * - public/recortes: miniaturas y fondos sin marca, según src/datos/recortes.ts
+ * - public/compartir: la vista previa de WhatsApp y redes, con marca
  * Las fotos de originales/taller no son obras: solo se usan en recortes.
  */
 import { createHash } from 'node:crypto'
@@ -16,16 +17,19 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { availableParallelism } from 'node:os'
 import path from 'node:path'
 import sharp, { type Sharp } from 'sharp'
+import { DESTACADAS } from '../src/datos/contenido.ts'
 import { ENCUADRES, FORMAS, idRecorte, RECORTES } from '../src/datos/recortes.ts'
 
 const RAIZ = path.resolve(import.meta.dirname, '..')
 const ORIGINALES = path.join(RAIZ, 'originales')
 const SALIDA = path.join(RAIZ, 'public', 'obras')
 const SALIDA_RECORTES = path.join(RAIZ, 'public', 'recortes')
+const SALIDA_COMPARTIR = path.join(RAIZ, 'public', 'compartir')
 const FICHAS = path.join(RAIZ, 'src', 'datos', 'obras.json')
 const MANIFIESTO = path.join(RAIZ, 'src', 'datos', 'obras.generado.json')
 
 const MANIFIESTO_RECORTES = path.join(RAIZ, 'src', 'datos', 'recortes.generado.json')
+const MANIFIESTO_COMPARTIR = path.join(RAIZ, 'src', 'datos', 'compartir.generado.json')
 
 /** Ajustes de la marca. Cambiar cualquiera de ellos regenera todas las obras. */
 const MARCA = {
@@ -242,6 +246,58 @@ async function prepararRecortes(fotos: Map<string, string>, todo: boolean) {
   console.log(`${hechos} recortes generados, ${RECORTES.length - hechos} sin cambios.`)
 }
 
+const COMPARTIR = { version: 1, width: 1200, height: 630, fondo: '#d9dedc' }
+
+/** Vista previa de cada obra, a partir de la imagen ya marcada, y una para el resto de páginas. */
+async function prepararVistasPrevias(obras: Record<string, Generada>) {
+  await mkdir(SALIDA_COMPARTIR, { recursive: true })
+  const { width, height, fondo } = COMPARTIR
+  const antes = await leerJson<Record<string, { huella: string; archivos: Record<string, string> }>>(
+    MANIFIESTO_COMPARTIR,
+    {},
+  )
+  const ahora: typeof antes = {}
+  const guardar = async (id: string, fuentes: string[], pintar: (b: Buffer[]) => Promise<Sharp>) => {
+    const bytes = await Promise.all(fuentes.map((f) => readFile(f)))
+    const huella = sha(JSON.stringify(COMPARTIR) + bytes.map(sha).join())
+    const archivo = `${id}.jpg`
+    if (antes[id]?.huella === huella && existsSync(path.join(SALIDA_COMPARTIR, archivo))) {
+      ahora[id] = antes[id]
+      return
+    }
+    const jpg = await (await pintar(bytes)).jpeg({ quality: 80, mozjpeg: true }).toBuffer()
+    await writeFile(path.join(SALIDA_COMPARTIR, archivo), jpg)
+    ahora[id] = { huella, archivos: { [archivo]: sha(jpg) } }
+  }
+  await Promise.all([
+    ...Object.entries(obras).map(([slug, o]) =>
+      guardar(slug, [path.join(SALIDA, `${slug}-${o.anchos.at(-1)}.webp`)], async ([b]) =>
+        sharp(b).resize({ width, height, fit: 'contain', background: fondo }),
+      ),
+    ),
+    guardar(
+      'web',
+      DESTACADAS.map((d) => path.join(SALIDA_RECORTES, `${d}-tarjeta-480.webp`)),
+      async (tres) =>
+        sharp({ create: { width, height, channels: 3, background: fondo } }).composite(
+          await Promise.all(
+            tres.map(async (b, i) => ({
+              input: await sharp(b)
+                .resize({ width: width / 3, height, fit: 'cover' })
+                .toBuffer(),
+              left: (i * width) / 3,
+              top: 0,
+            })),
+          ),
+        ),
+    ),
+  ])
+  for (const id of Object.keys(antes)) {
+    if (!ahora[id]) await rm(path.join(SALIDA_COMPARTIR, `${id}.jpg`), { force: true })
+  }
+  await writeFile(MANIFIESTO_COMPARTIR, `${JSON.stringify(ordenar(ahora), null, 2)}\n`)
+}
+
 const ordenar = <T>(o: Record<string, T>) =>
   Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)))
 
@@ -322,6 +378,7 @@ async function principal() {
 
   console.log(`${hechas} obras generadas, ${entradas.length - hechas} sin cambios.`)
   await prepararRecortes(vistos, todo)
+  await prepararVistasPrevias(manifiesto)
   if (nuevas.length) console.log(`Fichas nuevas por completar en src/datos/obras.json: ${nuevas.join(', ')}`)
   if (sinOriginal.length) {
     console.log(

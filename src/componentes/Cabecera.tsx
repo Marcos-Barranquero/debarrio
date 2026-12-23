@@ -54,7 +54,7 @@ export function Cabecera({ pagina }: { pagina: Pagina }) {
   const actual = (id: Pagina) => (id === pagina ? 'page' : undefined)
   return (
     <>
-      <a className={s.saltar} href="#contenido">
+      <a className={s.saltar} href={`${location.pathname}${location.search}#contenido`}>
         Saltar al contenido
       </a>
       <aside className={s.superior} aria-label="Contacto rápido">

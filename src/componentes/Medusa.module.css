@@ -1,0 +1,89 @@
+.suelta {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+.quieta {
+  position: relative;
+  width: 170px;
+  height: 200px;
+  margin: -1.5rem 0;
+}
+.suelta canvas,
+.quieta canvas {
+  display: block;
+  /* Solo se puede tocar la medusa, no el aire que la rodea. */
+  clip-path: inset(0 1rem);
+  cursor: pointer;
+}
+.tinta {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 170px;
+  height: 200px;
+  filter: url(#acuarela);
+  pointer-events: none;
+}
+.filtro {
+  position: absolute;
+}
+.tinta b {
+  position: absolute;
+  top: 24%;
+  left: 22%;
+  width: 5.5rem;
+  height: 5rem;
+  border-radius: 46% 54% 60% 40% / 52% 44% 56% 48%;
+  background: var(--rosa-fuerte);
+  opacity: 0;
+  animation: mancha 2.6s ease-out;
+}
+.tinta b:nth-child(2) {
+  top: 14%;
+  left: 52%;
+  width: 3rem;
+  height: 3.2rem;
+  background: #7b35b5;
+  animation-delay: 60ms;
+}
+.tinta b:nth-child(3) {
+  top: 52%;
+  left: 12%;
+  width: 2.6rem;
+  height: 2.4rem;
+  background: #f5821f;
+  animation-delay: 110ms;
+}
+.tinta b:nth-child(4) {
+  top: 60%;
+  left: 58%;
+  width: 1.5rem;
+  height: 1.4rem;
+  animation-delay: 150ms;
+}
+.tinta b:nth-child(5) {
+  top: 12%;
+  left: 22%;
+  width: 1rem;
+  height: 1.1rem;
+  background: #7b35b5;
+  animation-delay: 90ms;
+}
+@keyframes mancha {
+  0% {
+    opacity: 0;
+    transform: scale(0.1);
+  }
+  12% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35) translateY(0.6rem);
+  }
+}

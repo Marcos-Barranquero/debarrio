@@ -1,4 +1,5 @@
 import pablo from '../assets/pablo.webp'
+import { Medusa, useMedusaSuelta } from '../componentes/Medusa.tsx'
 import { Pase } from '../componentes/Pase.tsx'
 import { Recorte } from '../componentes/Recorte.tsx'
 import { useVisor } from '../componentes/useVisor.tsx'
@@ -11,6 +12,7 @@ const destacadas = DESTACADAS.map(obra)
 
 export function Inicio() {
   const { abrir, visor } = useVisor(destacadas)
+  const suelta = useMedusaSuelta()
   return (
     <>
       <Pase />
@@ -99,11 +101,13 @@ export function Inicio() {
       </section>
 
       <section className={s.franja}>
+        {!suelta && <Medusa suelta={false} />}
         <h2>¿Buscas una pieza o tienes una idea?</h2>
         <a className="boton" href="./contacto.html">
           Contactar
         </a>
       </section>
+      {suelta && <Medusa suelta />}
       {visor}
     </>
   )

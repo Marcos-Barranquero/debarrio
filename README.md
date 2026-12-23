@@ -23,6 +23,8 @@ pnpm dev
 | `src/datos/`                                                  | Textos y precios (`contenido.ts`), contacto (`contacto.ts`) y fichas de las obras (`obras.json`) |
 | `public/obras/`                                               | La galería: las obras enteras, con marca de agua. Las crea `pnpm obras`; no se tocan a mano      |
 | `public/recortes/`                                            | Miniaturas, fondos y fotos del taller, sin marca. También las crea `pnpm obras`                  |
+| `public/compartir/`                                           | La vista previa de cada obra en WhatsApp y redes. También la crea `pnpm obras`                   |
+| `obra.html`                                                   | Plantilla de la ficha. `scripts/paginas.ts` la repite en `/obra/<obra>/`                         |
 | `scripts/`                                                    | Preparación de las imágenes y su comprobación                                                    |
 | `e2e/`                                                        | Pruebas en el navegador                                                                          |
 
@@ -41,6 +43,10 @@ La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 
 1. Pon el nombre de la foto en `src/datos/contenido.ts`. Las fotos que no son obras van en `originales/taller/`.
 2. Ejecuta `pnpm obras`. Si el recorte corta algo importante, ajústalo en `ENCUADRES`, en `src/datos/recortes.ts`.
+
+## Cambiar de dominio
+
+Pon la dirección nueva en `src/datos/sitio.ts` y corrige las dos rutas `/debarrio/` de `public/404.html`. Los enlaces que se comparten salen de ahí.
 
 ## Comprobaciones
 
