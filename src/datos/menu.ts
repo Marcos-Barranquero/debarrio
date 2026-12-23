@@ -3,13 +3,13 @@ import { TECNICAS_TEXTO } from './contenido.ts'
 export type Pagina = 'inicio' | 'quien-soy' | 'obras' | 'contacto'
 
 export const MENU: { id: Pagina; nombre: string; href: string; hijos?: { nombre: string; href: string }[] }[] = [
-  { id: 'inicio', nombre: 'Inicio', href: './index.html' },
-  { id: 'quien-soy', nombre: 'Quién soy', href: './quien-soy.html' },
+  { id: 'inicio', nombre: 'Inicio', href: './' },
+  { id: 'quien-soy', nombre: 'Quién soy', href: './quien-soy' },
   {
     id: 'obras',
     nombre: 'Mis obras',
-    href: './obras.html',
-    hijos: TECNICAS_TEXTO.map((t) => ({ nombre: t.nombre, href: `./obras.html?tecnica=${t.id}` })),
+    href: './obras',
+    hijos: TECNICAS_TEXTO.map((t) => ({ nombre: t.nombre, href: `./obras?tecnica=${t.id}` })),
   },
-  { id: 'contacto', nombre: 'Contacto', href: './contacto.html' },
+  { id: 'contacto', nombre: 'Contacto', href: './contacto' },
 ]

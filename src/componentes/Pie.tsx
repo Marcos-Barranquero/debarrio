@@ -34,7 +34,7 @@ export function Pie() {
           <ul>
             {ENCARGOS.map((e) => (
               <li key={e.id}>
-                <a href="./index.html#encargos">{e.nombre}</a>
+                <a href="./#encargos">{e.nombre}</a>
               </li>
             ))}
           </ul>

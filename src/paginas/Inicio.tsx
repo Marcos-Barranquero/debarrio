@@ -46,7 +46,7 @@ export function Inicio() {
         <ul className={s.tecnicas}>
           {TECNICAS_TEXTO.map((t) => (
             <li key={t.id}>
-              <a href={`./obras.html?tecnica=${t.id}`}>
+              <a href={`./obras?tecnica=${t.id}`}>
                 <Recorte foto={t.portada} forma="circulo" sizes="(max-width: 48rem) 45vw, 16rem" />
                 <h3>{t.nombre}</h3>
               </a>
@@ -55,7 +55,7 @@ export function Inicio() {
           ))}
         </ul>
         <p className={s.centro}>
-          <a className="boton" href="./obras.html">
+          <a className="boton" href="./obras">
             Ver todas mis obras
           </a>
         </p>
@@ -74,7 +74,7 @@ export function Inicio() {
           {BIOGRAFIA.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <a className="boton" href="./contacto.html">
+          <a className="boton" href="./contacto">
             Escribirme
           </a>
         </div>
@@ -103,7 +103,7 @@ export function Inicio() {
       <section className={s.franja}>
         {!suelta && <Medusa suelta={false} />}
         <h2>¿Buscas una pieza o tienes una idea?</h2>
-        <a className="boton" href="./contacto.html">
+        <a className="boton" href="./contacto">
           Contactar
         </a>
       </section>

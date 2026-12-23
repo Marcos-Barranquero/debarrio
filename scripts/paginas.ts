@@ -52,7 +52,7 @@ export function paginas(): Plugin {
       if (ruta.endsWith('/obra.html')) return
       const titulo = html.match(/<title>(.*?)<\/title>/)?.[1] ?? 'DEBARRIO'
       const descripcion = html.match(/name="description"\s+content="([^"]*)"/)?.[1] ?? ''
-      const url = SITIO + ruta.slice(1).replace('index.html', '')
+      const url = SITIO + ruta.slice(1).replace(/(index)?\.html$/, '')
       return html.replace('  </head>', () => vistaPrevia(titulo, descripcion, url, 'web'))
     },
     configureServer(servidor) {

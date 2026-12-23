@@ -31,12 +31,28 @@ jobs:
       - run: pnpm build
       # Usa el Chrome que ya trae la máquina de GitHub.
       - run: pnpm test:e2e
+      # La dirección antigua, en GitHub Pages, solo lleva a la nueva.
+      - if: github.ref == 'refs/heads/main'
+        run: node scripts/redireccion.ts
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'
         with:
-          path: dist
+          path: dist-antigua
 
+  # Cloudflare Pages publica la rama "publicada", que solo avanza cuando todo lo anterior pasa.
   publicar:
+    needs: comprobar
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: git push origin HEAD:refs/heads/publicada
+
+  direccion-antigua:
     needs: comprobar
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest

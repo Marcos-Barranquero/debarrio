@@ -24,7 +24,7 @@ export function Obra({ slug }: { slug: string }) {
         </button>
         <div>
           {tecnica && (
-            <a className={s.volver} href={`./obras.html?tecnica=${tecnica.id}`}>
+            <a className={s.volver} href={`./obras?tecnica=${tecnica.id}`}>
               {tecnica.nombre}
             </a>
           )}

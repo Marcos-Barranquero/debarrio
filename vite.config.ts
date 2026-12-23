@@ -6,7 +6,7 @@ import { paginas } from './scripts/paginas.ts'
 const pagina = (ruta: string) => path.resolve(import.meta.dirname, ruta)
 
 export default defineConfig({
-  // Rutas relativas: funciona igual en usuario.github.io/repo y en un dominio propio.
+  // Rutas relativas: funciona igual en la raíz de un dominio que dentro de una carpeta.
   base: './',
   plugins: [react(), paginas()],
   test: {

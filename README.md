@@ -2,7 +2,7 @@
 
 Web de Pablo de Barrio: obra original y encargos. Hecha con Vite, React y TypeScript.
 
-**https://marcos-barranquero.github.io/debarrio/**
+**https://debarrio.pages.dev/**
 
 ## Ponerla en marcha
 
@@ -46,7 +46,7 @@ La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 
 ## Cambiar de dominio
 
-Pon la dirección nueva en `src/datos/sitio.ts` y corrige las dos rutas `/debarrio/` de `public/404.html`. Los enlaces que se comparten salen de ahí.
+Pon la dirección nueva en `src/datos/sitio.ts`. Los enlaces que se comparten y las redirecciones de la dirección antigua salen de ahí.
 
 ## Comprobaciones
 
@@ -64,6 +64,10 @@ Pon la dirección nueva en `src/datos/sitio.ts` y corrige las dos rutas `/debarr
 1. Crea una rama, haz los cambios y súbela.
 2. Abre un pull request. GitHub pasa todas las comprobaciones.
 3. Al unirlo a `main`, la web se publica sola. Si algo falla, se queda la versión anterior.
+
+La web se aloja en Cloudflare Pages, que publica la rama `publicada`. Esa rama la actualiza GitHub cuando pasan las comprobaciones: no hay que tocarla a mano.
+
+La dirección antigua (`marcos-barranquero.github.io/debarrio`) sigue en GitHub Pages y solo lleva a la nueva. Las redirecciones las crea `scripts/redireccion.ts`.
 
 ## Pendiente antes del lanzamiento
 

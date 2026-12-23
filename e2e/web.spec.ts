@@ -3,9 +3,9 @@ import { expect, type Page, test } from '@playwright/test'
 
 const PAGINAS = [
   { ruta: './', nombre: 'Inicio', titulo: 'DEBARRIO' },
-  { ruta: './quien-soy.html', nombre: 'Quién soy', titulo: 'Quién soy' },
-  { ruta: './obras.html', nombre: 'Mis obras', titulo: 'Mis obras' },
-  { ruta: './contacto.html', nombre: 'Contacto', titulo: 'Contacto' },
+  { ruta: './quien-soy', nombre: 'Quién soy', titulo: 'Quién soy' },
+  { ruta: './obras', nombre: 'Mis obras', titulo: 'Mis obras' },
+  { ruta: './contacto', nombre: 'Contacto', titulo: 'Contacto' },
 ]
 
 /** El menú está arriba en ordenador y en un lateral en tablet y móvil. */
@@ -50,7 +50,7 @@ test('el submenú abre las obras filtradas', async ({ page }, { project }) => {
   const nav = await menu(page, project.name)
   if (project.name === 'ordenador') await nav.getByRole('link', { name: 'Mis obras' }).hover()
   await nav.getByRole('link', { name: 'Grabados' }).click()
-  await expect(page).toHaveURL(/obras\.html\?tecnica=grabado$/)
+  await expect(page).toHaveURL(/obras\?tecnica=grabado$/)
   await expect(page.getByRole('button', { name: 'Grabados' })).toHaveAttribute('aria-pressed', 'true')
 })
 
@@ -67,7 +67,7 @@ test('el menú lateral se cierra con Escape y tocando fuera', async ({ page }, {
 })
 
 test('una obra se amplía, se pasa a la siguiente y se puede pedir', async ({ page }) => {
-  await page.goto('./obras.html?tecnica=oleo')
+  await page.goto('./obras?tecnica=oleo')
   await page.getByRole('main').getByRole('listitem').getByRole('button').first().click()
   const pedir = page.getByRole('link', { name: 'Pedir esta obra' })
   await expect(pedir).toHaveAttribute('href', /wa\.me\/\d+\?text=/)
@@ -79,7 +79,7 @@ test('una obra se amplía, se pasa a la siguiente y se puede pedir', async ({ pa
 })
 
 test('los encargos se abren directamente desde otra página', async ({ page }) => {
-  await page.goto('./contacto.html')
+  await page.goto('./contacto')
   await page.getByRole('contentinfo').getByRole('link', { name: 'Retratos de mascotas' }).click()
   await expect(page.getByRole('heading', { name: 'Encargos', exact: true, level: 2 }).first()).toBeInViewport()
 })
@@ -117,9 +117,9 @@ test('cada obra tiene su enlace, con vista previa y botón de pedir', async ({ p
   expect(decodeURIComponent(pedir ?? '')).toContain('/obra/pez-de-nacar/')
   // Los enlaces de una carpeta interior tienen que seguir llevando a la raíz.
   await page.getByRole('main').getByRole('listitem').getByRole('link').first().click()
-  await expect(page).toHaveURL(/\/debarrio\/obra\/[a-z0-9-]+\/$/)
+  await expect(page).toHaveURL(/\/obra\/[a-z0-9-]+\/$/)
   await page.getByRole('main').getByRole('link', { name: 'Acuarelas' }).click()
-  await expect(page).toHaveURL(/\/debarrio\/obras\.html\?tecnica=acuarela$/)
+  await expect(page).toHaveURL(/\/obras\?tecnica=acuarela$/)
 })
 
 test('«Saltar al contenido» no saca de la ficha', async ({ page }) => {

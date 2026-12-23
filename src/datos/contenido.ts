@@ -70,13 +70,13 @@ export const VISTAS: {
   boton: string
   href: string
 }[] = [
-  { foto: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: './obras.html' },
+  { foto: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: './obras' },
   {
     foto: 'bocadillo',
     titulo: 'Creaciones por encargo',
     texto: 'Retratos de mascotas, grabados para bodas, bajorrelieves y fotograbados.',
     boton: 'Ver los encargos',
-    href: './index.html#encargos',
+    href: './#encargos',
   },
   {
     foto: 'pablo-con-los-peces',
@@ -84,7 +84,7 @@ export const VISTAS: {
     titulo: 'Pablo de Barrio',
     texto: 'Artista plástico. Pintura, grabado, escultura y upcycling en Madrid.',
     boton: 'Quién soy',
-    href: './quien-soy.html',
+    href: './quien-soy',
   },
 ]
 

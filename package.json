@@ -4,7 +4,7 @@
   "description": "Web de DEBARRIO, el proyecto artístico de Pablo de Barrio",
   "private": true,
   "type": "module",
-  "homepage": "https://marcos-barranquero.github.io/debarrio/",
+  "homepage": "https://debarrio.pages.dev/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Marcos-Barranquero/debarrio.git"
@@ -16,7 +16,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --base /debarrio/",
+    "preview": "vite preview",
     "lint": "biome check",
     "formato": "biome check --write",
     "test": "vitest run",

@@ -24,10 +24,10 @@ export function QuienSoy() {
             <p key={p}>{p}</p>
           ))}
           <p className={s.botones}>
-            <a className="boton" href="./obras.html">
+            <a className="boton" href="./obras">
               Ver mis obras
             </a>
-            <a href="./contacto.html">Escribirme</a>
+            <a href="./contacto">Escribirme</a>
           </p>
         </div>
       </section>

@@ -72,7 +72,7 @@ export function Cabecera({ pagina }: { pagina: Pagina }) {
       </aside>
       <header className={s.cabecera} data-fija={fija}>
         <div className={s.barra}>
-          <a className={s.firma} href="./index.html" aria-label="DEBARRIO, inicio">
+          <a className={s.firma} href="./" aria-label="DEBARRIO, inicio">
             <Firma />
           </a>
           <nav className={s.menu} aria-label="Principal">

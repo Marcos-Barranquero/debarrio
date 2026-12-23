@@ -1,8 +1,8 @@
 import { defineConfig, devices } from '@playwright/test'
 
-const URL = 'http://localhost:4173/debarrio/'
+const URL = 'http://localhost:4173/'
 
-// Usa el Chrome instalado y la web compilada, en la misma ruta que GitHub Pages.
+// Usa el Chrome instalado y la web compilada, en la raíz, como en Cloudflare Pages.
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
