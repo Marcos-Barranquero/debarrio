@@ -3,7 +3,7 @@
  *
  *   pnpm obras            procesa solo lo nuevo o lo que haya cambiado
  *   pnpm obras --todo     vuelve a generar todas las imágenes
- *   pnpm obras --limpiar  borra las imágenes publicadas cuyo original ya no está
+ *   pnpm obras --limpiar  retira las obras (imágenes y ficha) cuyo original ya no está
  *
  * Lee originales/<técnica>/<nombre>.jpg y escribe en public/obras versiones
  * sin metadatos, con la firma repetida por toda la imagen y el logo en una esquina.
@@ -114,7 +114,12 @@ async function marcar(original: Buffer, slug: string) {
   const { width, height, channels } = info
   const crudo = { raw: { width, height, channels } }
   const [luz, [trama, logo]] = await Promise.all([
-    sharp(data, crudo).greyscale().toColourspace('b-w').blur(Math.max(6, width / 60)).raw().toBuffer(),
+    sharp(data, crudo)
+      .greyscale()
+      .toColourspace('b-w')
+      .blur(Math.max(6, width / 60))
+      .raw()
+      .toBuffer(),
     mascaras(width, height, slug),
   ])
 
@@ -152,7 +157,10 @@ async function procesar(archivo: string, slug: string, huella: string): Promise<
       base.clone().avif({ quality: 58, effort: 4 }).toBuffer(),
       base.clone().webp({ quality: 80, effort: 4 }).toBuffer(),
     ])
-    for (const [ext, bytes] of [['avif', avif], ['webp', webp]] as const) {
+    for (const [ext, bytes] of [
+      ['avif', avif],
+      ['webp', webp],
+    ] as const) {
       const nombre = `${slug}-${ancho}.${ext}`
       await writeFile(path.join(SALIDA, nombre), bytes)
       archivos[nombre] = sha(bytes)
@@ -160,7 +168,7 @@ async function procesar(archivo: string, slug: string, huella: string): Promise<
   }
 
   const { dominant: d } = await sharp(data, crudo).resize(64).stats()
-  const color = '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')
+  const color = `#${[d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
   return { ancho: width, alto: height, color, anchos, huella, archivos }
 }
 
@@ -230,11 +238,13 @@ async function principal() {
       for (const a of Object.keys(manifiesto[s].archivos)) await rm(path.join(SALIDA, a), { force: true })
       delete manifiesto[s]
     }
+    const conFoto = fichas.filter((f) => vistos.has(f.slug))
+    fichas.splice(0, fichas.length, ...conFoto)
   }
 
   const ordenado = Object.fromEntries(Object.entries(manifiesto).sort(([a], [b]) => a.localeCompare(b)))
-  await writeFile(FICHAS, JSON.stringify(fichas, null, 2) + '\n')
-  await writeFile(MANIFIESTO, JSON.stringify(ordenado, null, 2) + '\n')
+  await writeFile(FICHAS, `${JSON.stringify(fichas, null, 2)}\n`)
+  await writeFile(MANIFIESTO, `${JSON.stringify(ordenado, null, 2)}\n`)
 
   console.log(`${hechas} obras generadas, ${entradas.length - hechas} sin cambios.`)
   if (nuevas.length) console.log(`Fichas nuevas por completar en src/datos/obras.json: ${nuevas.join(', ')}`)

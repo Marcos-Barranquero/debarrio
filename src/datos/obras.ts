@@ -1,5 +1,5 @@
-import fichas from './obras.json'
 import generadas from './obras.generado.json'
+import fichas from './obras.json'
 
 export const TECNICAS = {
   acuarela: 'Acuarela',

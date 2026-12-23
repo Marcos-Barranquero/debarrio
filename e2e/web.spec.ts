@@ -1,0 +1,83 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, type Page, test } from '@playwright/test'
+
+const PAGINAS = [
+  { ruta: './', nombre: 'Inicio', titulo: 'DEBARRIO' },
+  { ruta: './quien-soy.html', nombre: 'Quién soy', titulo: 'Quién soy' },
+  { ruta: './obras.html', nombre: 'Mis obras', titulo: 'Mis obras' },
+  { ruta: './contacto.html', nombre: 'Contacto', titulo: 'Contacto' },
+]
+
+/** El menú está arriba en ordenador y en un lateral en tablet y móvil. */
+async function menu(page: Page, proyecto: string) {
+  if (proyecto === 'ordenador') return page.getByRole('navigation', { name: 'Principal' })
+  await page.getByRole('button', { name: 'Abrir el menú' }).click()
+  return page.getByRole('dialog', { name: 'Menú' })
+}
+
+for (const { ruta, nombre, titulo } of PAGINAS) {
+  test(`${nombre}: carga sin errores, no desborda y es accesible`, async ({ page }) => {
+    const errores: string[] = []
+    page.on('pageerror', (e) => errores.push(e.message))
+    page.on('console', (m) => m.type() === 'error' && errores.push(m.text()))
+    page.on('response', (r) => r.status() >= 400 && errores.push(`${r.status()} ${r.url()}`))
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await page.goto(ruta)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(titulo)
+    const ancho = page.viewportSize()?.width ?? 0
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(ancho)
+    const { violations } = await new AxeBuilder({ page }).analyze()
+    expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(', ')}`)).toEqual([])
+    expect(errores).toEqual([])
+  })
+}
+
+test('el menú lleva a cada página y marca la actual', async ({ page }, { project }) => {
+  await page.goto('./')
+  for (const { nombre, titulo } of PAGINAS.slice(1)) {
+    await (await menu(page, project.name)).getByRole('link', { name: nombre, exact: true }).click()
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(titulo)
+    const enlace = (await menu(page, project.name)).getByRole('link', { name: nombre, exact: true })
+    await expect(enlace).toHaveAttribute('aria-current', 'page')
+    if (project.name !== 'ordenador') await page.keyboard.press('Escape')
+  }
+})
+
+test('el submenú abre las obras filtradas', async ({ page }, { project }) => {
+  await page.goto('./')
+  const nav = await menu(page, project.name)
+  if (project.name === 'ordenador') await nav.getByRole('link', { name: 'Mis obras' }).hover()
+  await nav.getByRole('link', { name: 'Grabados' }).click()
+  await expect(page).toHaveURL(/obras\.html\?tecnica=grabado$/)
+  await expect(page.getByRole('button', { name: 'Grabados' })).toHaveAttribute('aria-pressed', 'true')
+})
+
+test('el menú lateral se cierra con Escape y tocando fuera', async ({ page }, { project }) => {
+  test.skip(project.name === 'ordenador', 'En ordenador no hay menú lateral')
+  await page.goto('./')
+  const lateral = await menu(page, project.name)
+  await page.keyboard.press('Escape')
+  await expect(lateral).toBeHidden()
+  await menu(page, project.name)
+  await expect(lateral).toBeVisible()
+  await page.mouse.click(10, 400)
+  await expect(lateral).toBeHidden()
+})
+
+test('una obra se amplía, se pasa a la siguiente y se puede pedir', async ({ page }) => {
+  await page.goto('./obras.html?tecnica=oleo')
+  await page.getByRole('main').getByRole('listitem').getByRole('button').first().click()
+  const pedir = page.getByRole('link', { name: 'Pedir esta obra' })
+  await expect(pedir).toHaveAttribute('href', /wa\.me\/\d+\?text=/)
+  const primera = await pedir.getAttribute('href')
+  await page.keyboard.press('ArrowRight')
+  await expect(pedir).not.toHaveAttribute('href', primera ?? '')
+  await page.keyboard.press('Escape')
+  await expect(pedir).toBeHidden()
+})
+
+test('los encargos se abren directamente desde otra página', async ({ page }) => {
+  await page.goto('./contacto.html')
+  await page.getByRole('contentinfo').getByRole('link', { name: 'Retratos de mascotas' }).click()
+  await expect(page.getByRole('heading', { name: 'Encargos', exact: true, level: 2 }).first()).toBeInViewport()
+})

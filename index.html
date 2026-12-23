@@ -2,26 +2,15 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>DEBARRIO · Cuatro propuestas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>DEBARRIO · Obra original y encargos en Madrid</title>
+    <meta name="description" content="El proyecto artístico de Pablo de Barrio. Pintura, grabado, escultura y upcycling. Piezas únicas y creaciones por encargo desde Madrid, con envíos a toda España." />
     <meta name="robots" content="noindex" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <!-- PROVISIONAL: índice para comparar propuestas. Al elegir una, su carpeta pasa a ser la raíz. -->
-    <style>
-      body { margin: 0; min-height: 100svh; display: grid; grid-auto-rows: 1fr; font: 600 1.15rem/1.35 system-ui, sans-serif; }
-      a { display: grid; align-content: center; padding: 2rem clamp(1.25rem, 6vw, 6rem); color: #17201f; background: #f3cfd6; text-decoration: none; }
-      a:nth-child(2) { background: #125389; color: #fff; }
-      a:nth-child(3) { background: #a53d27; color: #fff; }
-      a:nth-child(4) { background: #26282c; color: #fff; }
-      strong { font-size: clamp(2.2rem, 6vw, 5rem); line-height: 1; letter-spacing: -0.03em; }
-      a:hover strong, a:focus-visible strong { text-decoration: underline 0.06em; text-underline-offset: 0.12em; }
-      span { max-width: 38rem; margin-top: 0.6rem; }
-    </style>
+    <meta name="theme-color" content="#26282c" />
   </head>
   <body>
-    <a href="./pez/index.html"><strong>1. El pez</strong><span>Portada con la que se juega y las obras en su propia página.</span></a>
-    <a href="./medusa/index.html"><strong>2. La medusa</strong><span>Una sola página. La medusa en 3D gira y cambia de lado al bajar.</span></a>
-    <a href="./edificio/index.html"><strong>3. El edificio</strong><span>De la azotea al portal: una técnica en cada planta y los encargos en los bajos.</span></a>
-    <a href="./clasica/index.html"><strong>4. La clásica</strong><span>Una web tradicional: inicio, quién soy, mis obras y contacto.</span></a>
+    <div id="raiz" data-pagina="inicio"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

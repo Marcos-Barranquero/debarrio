@@ -1,22 +1,31 @@
 # DEBARRIO
 
-Web de Pablo de Barrio: obra original y encargos.
+Web de Pablo de Barrio: obra original y encargos. Hecha con Vite, React y TypeScript.
+
+**https://marcos-barranquero.github.io/debarrio/**
 
 ## Ponerla en marcha
+
+Necesitas [Node](https://nodejs.org) (la versión de `.node-version`) y [pnpm](https://pnpm.io).
 
 ```
 pnpm install
 pnpm dev
 ```
 
-Hay cuatro propuestas para elegir una. `index.html` es un índice provisional para compararlas:
+## Qué hay en cada sitio
 
-- `pez/`: portada interactiva y las obras en su propia página.
-- `medusa/`: una sola página con una medusa en 3D que gira al bajar.
-- `edificio/`: de la azotea al portal, una técnica en cada planta.
-- `clasica/`: web tradicional de cuatro páginas, con cabecera arriba y menú lateral en móvil.
+| Carpeta                                                       | Contenido                                                                                        |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `index.html`, `quien-soy.html`, `obras.html`, `contacto.html` | Las cuatro páginas                                                                               |
+| `src/paginas/`                                                | El contenido de cada página                                                                      |
+| `src/componentes/`                                            | Cabecera, pie, pase de imágenes, visor…                                                          |
+| `src/datos/`                                                  | Textos y precios (`contenido.ts`), contacto (`contacto.ts`) y fichas de las obras (`obras.json`) |
+| `public/obras/`                                               | Las obras con marca de agua. Las crea `pnpm obras`; no se tocan a mano                           |
+| `scripts/`                                                    | Marca de agua y su comprobación                                                                  |
+| `e2e/`                                                        | Pruebas en el navegador                                                                          |
 
-Las cuatro comparten textos y precios (`src/datos/contenido.ts`), contacto (`src/datos/contacto.ts`) y obras.
+Hay tres carpetas que **solo están en el ordenador** y no se suben a GitHub: `originales/` (fotos sin marca), `referencias/` (el catálogo) y `sin-usar/` (las propuestas descartadas). Guarda una copia aparte.
 
 ## Añadir una obra
 
@@ -24,16 +33,29 @@ Las cuatro comparten textos y precios (`src/datos/contenido.ts`), contacto (`src
 2. Ejecuta `pnpm obras`. Crea las versiones para la web con la marca de agua y sin metadatos.
 3. Completa su ficha (título, medidas y precio) en `src/datos/obras.json`.
 
-Para retirar una obra, borra su foto y ejecuta `pnpm obras --limpiar`.
+Para retirar una obra, borra su foto y ejecuta `pnpm obras --limpiar`. También borra su ficha.
 La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 
-`originales/` y `referencias/` no se suben a GitHub: guarda una copia aparte.
-Antes de publicar, `pnpm obras:comprobar` avisa si hay alguna imagen sin marca.
+## Comprobaciones
 
-Los títulos con `"provisional": true` son inventados y están por confirmar. La biografía también es provisional.
+| Orden                  | Qué hace                                                                                               |
+| ---------------------- | ------------------------------------------------------------------------------------------------------ |
+| `pnpm comprobar`       | Todo lo de abajo, en orden                                                                             |
+| `pnpm lint`            | Errores y formato. `pnpm formato` los corrige                                                          |
+| `pnpm test`            | Pruebas de los datos y los componentes                                                                 |
+| `pnpm obras:comprobar` | Que ninguna obra vaya sin marca y ningún original esté en git                                          |
+| `pnpm build`           | Tipos y compilación                                                                                    |
+| `pnpm test:e2e`        | La web compilada en Chrome: ordenador, tableta y móvil, con accesibilidad. Necesita `pnpm build` antes |
 
 ## Publicar
 
-Cada `push` a `main` publica la web en GitHub Pages (`.github/workflows/publicar.yml`). Si `pnpm obras:comprobar` falla, no se publica.
+1. Crea una rama, haz los cambios y súbela.
+2. Abre un pull request. GitHub pasa todas las comprobaciones.
+3. Al unirlo a `main`, la web se publica sola. Si algo falla, se queda la versión anterior.
 
-Mientras sean propuestas, todas las páginas llevan `noindex` para no salir en buscadores. Hay que quitarlo en la versión definitiva.
+## Pendiente antes del lanzamiento
+
+- La biografía y los títulos con `"provisional": true` son inventados. Los tienen que confirmar Pablo y Sara.
+- Todas las páginas llevan `noindex` para no salir en buscadores. Hay que quitarlo al lanzar la web.
+
+Las obras y sus imágenes son de Pablo de Barrio y no se pueden usar sin su permiso.

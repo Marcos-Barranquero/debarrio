@@ -21,13 +21,38 @@ export const BIOGRAFIA = [
 ]
 
 export const TECNICAS_TEXTO: { id: Tecnica; nombre: string; texto: string; portada: string }[] = [
-  { id: 'acuarela', nombre: 'Acuarelas', texto: 'Peces, medusas y paisajes. Muchas llevan piedras, conchas o vidrio de mar.', portada: 'pez-caracola' },
-  { id: 'acrilico', nombre: 'Acrílicos', texto: 'Color, plantillas y capas sobre lienzo y papel.', portada: 'hoja-de-monstera' },
+  {
+    id: 'acuarela',
+    nombre: 'Acuarelas',
+    texto: 'Peces, medusas y paisajes. Muchas llevan piedras, conchas o vidrio de mar.',
+    portada: 'pez-caracola',
+  },
+  {
+    id: 'acrilico',
+    nombre: 'Acrílicos',
+    texto: 'Color, plantillas y capas sobre lienzo y papel.',
+    portada: 'hoja-de-monstera',
+  },
   { id: 'oleo', nombre: 'Óleos', texto: 'Paisajes, bodegones y estudios de los clásicos.', portada: 'sierra-granate' },
-  { id: 'grabado', nombre: 'Grabados', texto: 'Obra original seriada: linóleo, litografía, serigrafía y otras técnicas de estampa.', portada: 'risa' },
+  {
+    id: 'grabado',
+    nombre: 'Grabados',
+    texto: 'Obra original seriada: linóleo, litografía, serigrafía y otras técnicas de estampa.',
+    portada: 'risa',
+  },
   { id: 'dibujo', nombre: 'Dibujos', texto: 'Lápiz, carboncillo, tinta china y color.', portada: 'pez-de-linea-azul' },
-  { id: 'bajorrelieve', nombre: 'Bajorrelieves', texto: 'Dibujos con volumen sobre azulejo y cerámica.', portada: 'pez-esmaltado' },
-  { id: 'escultura', nombre: 'Escultura y upcycling', texto: 'Madera, piedra, alambre y objetos que empiezan otra vida.', portada: 'estanque' },
+  {
+    id: 'bajorrelieve',
+    nombre: 'Bajorrelieves',
+    texto: 'Dibujos con volumen sobre azulejo y cerámica.',
+    portada: 'pez-esmaltado',
+  },
+  {
+    id: 'escultura',
+    nombre: 'Escultura y upcycling',
+    texto: 'Madera, piedra, alambre y objetos que empiezan otra vida.',
+    portada: 'estanque',
+  },
 ]
 
 export interface Encargo {
@@ -35,7 +60,7 @@ export interface Encargo {
   nombre: string
   texto: string
   precio: string
-  obras: string[]
+  foto: string
   boton: string
   mensaje: string
 }
@@ -46,7 +71,7 @@ export const ENCARGOS: Encargo[] = [
     nombre: 'Retratos de mascotas',
     texto: 'Mándanos una o varias fotos de tu mascota y te haremos su retrato.',
     precio: '50 €',
-    obras: ['perro-a-lapiz', 'pareja-de-perros'],
+    foto: 'perro-a-lapiz',
     boton: 'Encargar un retrato',
     mensaje: 'Hola, DEBARRIO. Quiero un retrato de mi mascota. Os mando fotos.',
   },
@@ -55,7 +80,7 @@ export const ENCARGOS: Encargo[] = [
     nombre: 'Pequeños grabados para bodas',
     texto: 'Cuéntanos tu idea y tendrás tu recuerdo especial.',
     precio: 'Desde 5 €',
-    obras: ['abrazo'],
+    foto: 'abrazo',
     boton: 'Contar mi idea',
     mensaje: 'Hola, DEBARRIO. Quiero grabados para una boda. Mi idea es:',
   },
@@ -64,7 +89,7 @@ export const ENCARGOS: Encargo[] = [
     nombre: 'Bajorrelieves',
     texto: 'Elige el dibujo que te guste para decorar los azulejos del baño, de la cocina o del espacio que elijas.',
     precio: 'Desde 30 €',
-    obras: ['coral', 'medusa-en-relieve', 'libelula'],
+    foto: 'coral',
     boton: 'Pedir un bajorrelieve',
     mensaje: 'Hola, DEBARRIO. Quiero un bajorrelieve para:',
   },
@@ -73,7 +98,7 @@ export const ENCARGOS: Encargo[] = [
     nombre: 'Fotograbados y transferencia en aluminio',
     texto: 'Envíanos la foto y realizaremos el trabajo.',
     precio: 'Precio según tamaño',
-    obras: ['retratos-en-rojo'],
+    foto: 'retratos-en-rojo',
     boton: 'Consultar el precio',
     mensaje: 'Hola, DEBARRIO. Quiero pasar una foto a fotograbado o aluminio. El tamaño sería:',
   },

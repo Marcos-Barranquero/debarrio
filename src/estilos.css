@@ -1,0 +1,88 @@
+@import "./base.css";
+:root {
+  --tinta: #26282c;
+  --gris: #f4f4f2;
+  --acento: #f0b323;
+  --acento-texto: #7d5200;
+  --ancho: 71rem;
+  --margen: clamp(1.1rem, 4vw, 2.5rem);
+  --titulos: "Josefin Sans Variable", "Century Gothic", sans-serif;
+  --visor-fondo: #26282c;
+  font-family: "Open Sans Variable", Arial, sans-serif;
+  line-height: 1.7;
+  color: #4a4d54;
+  background: #fff;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--titulos);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--tinta);
+  text-wrap: balance;
+}
+::selection {
+  background: var(--acento);
+  color: var(--tinta);
+}
+:focus-visible {
+  outline: 3px solid #2166c9;
+  outline-offset: 3px;
+}
+.bloque {
+  padding: clamp(3.2rem, 7vw, 5.5rem) max(var(--margen), (100% - var(--ancho)) / 2);
+}
+.gris {
+  background: var(--gris);
+}
+.titular {
+  max-width: 42rem;
+  margin: 0 auto 2.8rem;
+  text-align: center;
+}
+.titular h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+}
+.titular h2::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 3px;
+  margin: 0.7rem auto 1rem;
+  background: var(--acento);
+}
+.boton {
+  display: inline-block;
+  padding: 0.95rem 1.7rem 0.8rem;
+  border: 0;
+  border-radius: 3px;
+  background: var(--acento);
+  color: var(--tinta);
+  font-family: var(--titulos);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 200ms ease;
+}
+.secundario {
+  background: var(--tinta);
+  color: #fff;
+}
+@media (hover: hover) and (pointer: fine) {
+  .boton:hover {
+    background: #ffcb4d;
+  }
+  .secundario:hover {
+    background: #44474e;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}

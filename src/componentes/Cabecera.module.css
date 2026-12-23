@@ -1,0 +1,289 @@
+.saltar {
+  position: absolute;
+  z-index: 60;
+  left: 1rem;
+  top: -4rem;
+  padding: 0.7rem 1rem;
+  background: #fff;
+  color: var(--tinta);
+}
+.saltar:focus {
+  top: 0.5rem;
+}
+.superior {
+  background: var(--tinta);
+  color: #fff;
+  font-size: 0.85rem;
+}
+.superior > div {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  max-width: calc(var(--ancho) + var(--margen) * 2);
+  margin: auto;
+  padding: 0 var(--margen);
+}
+.superior a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.6rem;
+  text-decoration: none;
+}
+.redes {
+  display: flex;
+  gap: 0.3rem;
+  margin-left: auto;
+}
+.redes a {
+  justify-content: center;
+  min-width: 2.6rem;
+}
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: #fff;
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.09);
+  transition: box-shadow 250ms ease;
+}
+.cabecera[data-fija="true"] {
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.16);
+}
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: calc(var(--ancho) + var(--margen) * 2);
+  min-height: 4.8rem;
+  margin: auto;
+  padding: 0 var(--margen);
+}
+.firma {
+  color: var(--tinta);
+  padding: 0.6rem 0;
+}
+.firma span {
+  width: 10.5rem;
+}
+.menu > ul {
+  display: flex;
+  gap: 0.4rem;
+}
+.menu li {
+  position: relative;
+}
+.menu a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--titulos);
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: var(--tinta);
+  text-decoration: none;
+}
+.menu > ul > li > a {
+  min-height: 4.8rem;
+  padding: 0.3rem 1.05rem 0;
+  border-bottom: 3px solid transparent;
+  transition: border-color 200ms ease;
+}
+.menu > ul > li > a[aria-current] {
+  border-color: var(--acento);
+}
+.menu li ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 15.5rem;
+  padding: 0.5rem 0;
+  background: #fff;
+  border-top: 3px solid var(--acento);
+  box-shadow: 0 8px 22px rgb(0 0 0 / 0.17);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease,
+    visibility 0s 160ms;
+}
+.menu li:focus-within > ul {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s;
+}
+.menu li ul a {
+  padding: 0.65rem 1.2rem 0.5rem;
+  font-size: 1rem;
+}
+@media (hover: hover) {
+  .menu li:hover > ul {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition-delay: 0s;
+  }
+  .menu > ul > li:hover > a {
+    border-color: var(--acento);
+  }
+  .menu li ul a:hover {
+    background: var(--gris);
+  }
+}
+.abrir {
+  display: none;
+}
+
+.lateral {
+  inset: 0 0 0 auto;
+  width: min(20rem, 86vw);
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--tinta);
+  color: #fff;
+  transform: translateX(100%);
+  transition:
+    transform 280ms cubic-bezier(0.32, 0.72, 0, 1),
+    overlay 280ms allow-discrete,
+    display 280ms allow-discrete;
+}
+.lateral[open] {
+  transform: none;
+}
+.lateral::backdrop {
+  background: rgb(0 0 0 / 0.55);
+  opacity: 0;
+  transition:
+    opacity 280ms ease,
+    overlay 280ms allow-discrete,
+    display 280ms allow-discrete;
+}
+.lateral[open]::backdrop {
+  opacity: 1;
+}
+@starting-style {
+  .lateral[open] {
+    transform: translateX(100%);
+  }
+  .lateral[open]::backdrop {
+    opacity: 0;
+  }
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+.panelAlto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.8rem;
+  padding: 0 0.7rem 0 1.4rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.15);
+}
+.panelAlto .firma {
+  color: #fff;
+}
+.panelAlto .firma span {
+  width: 8.5rem;
+}
+.panelAlto button,
+.abrir {
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.panelAlto button {
+  display: grid;
+}
+.panel nav {
+  flex: 1;
+}
+.panel nav a {
+  display: block;
+  padding: 0.95rem 1.4rem 0.75rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.12);
+  font-family: var(--titulos);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+}
+.panel nav a[aria-current] {
+  box-shadow: inset 4px 0 var(--acento);
+  color: var(--acento);
+}
+.panel nav li ul {
+  background: rgb(0 0 0 / 0.22);
+}
+.panel nav li li a {
+  padding: 0.8rem 1.4rem 0.6rem 2.4rem;
+  font-size: 1.02rem;
+  font-weight: 400;
+}
+.panelBajo {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0.8rem 1rem 1.4rem;
+}
+.panelBajo a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+}
+
+.flotante {
+  position: fixed;
+  z-index: 25;
+  right: 1.1rem;
+  bottom: max(1.1rem, env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 50%;
+  background: #128c4b;
+  color: #fff;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 0.32);
+}
+@media (max-width: 60rem) {
+  .menu {
+    display: none;
+  }
+  .abrir {
+    display: grid;
+    margin-right: -0.6rem;
+    color: var(--tinta);
+  }
+  .barra {
+    min-height: 4.2rem;
+  }
+}
+@media (max-width: 40rem) {
+  .superior > div {
+    gap: 0;
+  }
+  .superior > div > a:nth-child(2) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lateral,
+  .lateral::backdrop,
+  .menu li ul {
+    transition: none;
+  }
+}

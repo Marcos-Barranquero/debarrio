@@ -2,8 +2,9 @@
  * Bloquea la publicación si se cuela una imagen sin marca de agua.
  *   pnpm obras:comprobar
  */
-import { createHash } from 'node:crypto'
+
 import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { readdir, readFile } from 'node:fs/promises'
 import path from 'node:path'
 import sharp from 'sharp'
@@ -15,8 +16,8 @@ const fallos: string[] = []
 const git = (...args: string[]) =>
   execFileSync('git', args, { cwd: RAIZ, encoding: 'utf8' }).split('\0').filter(Boolean)
 
-for (const archivo of git('ls-files', '-z', '--', 'originales', 'referencias')) {
-  fallos.push(`${archivo}: es un original y está en git`)
+for (const archivo of git('ls-files', '-z', '--', 'originales', 'referencias', 'sin-usar')) {
+  fallos.push(`${archivo}: no debe estar en git`)
 }
 
 const manifiesto = JSON.parse(await readFile(path.join(RAIZ, 'src/datos/obras.generado.json'), 'utf8')) as Record<

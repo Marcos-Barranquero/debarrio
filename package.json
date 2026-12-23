@@ -1,40 +1,53 @@
 {
   "name": "debarrio",
+  "version": "1.0.0",
+  "description": "Web de DEBARRIO, el proyecto artístico de Pablo de Barrio",
   "private": true,
-  "version": "0.1.0",
   "type": "module",
+  "homepage": "https://marcos-barranquero.github.io/debarrio/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Marcos-Barranquero/debarrio.git"
+  },
   "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview",
+    "preview": "vite preview --base /debarrio/",
+    "lint": "biome check",
+    "formato": "biome check --write",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "comprobar": "pnpm lint && pnpm test && pnpm obras:comprobar && pnpm build && pnpm test:e2e",
     "obras": "node scripts/obras.ts",
     "obras:comprobar": "node scripts/comprobar.ts"
   },
   "dependencies": {
-    "@fontsource-variable/albert-sans": "^5.3.1",
-    "@fontsource-variable/anybody": "^5.3.1",
-    "@fontsource-variable/familjen-grotesk": "^5.3.1",
     "@fontsource-variable/josefin-sans": "^5.3.1",
-    "@fontsource-variable/league-spartan": "^5.3.1",
     "@fontsource-variable/open-sans": "^5.3.1",
-    "@fontsource/bowlby-one": "^5.3.1",
     "@phosphor-icons/react": "^2.1.10",
-    "motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "three": "^0.187.0",
     "yet-another-react-lightbox": "^3.33.2"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "playwright-core": "^1.66.1",
+    "jsdom": "^31.3.0",
     "sharp": "^0.35.6",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }

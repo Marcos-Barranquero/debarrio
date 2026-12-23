@@ -1,9 +1,14 @@
 node_modules
 dist
+test-results
+playwright-report
+coverage
 *.log
 # Obras sin marca de agua: nunca deben llegar a GitHub
 originales/
 referencias/
+# Propuestas descartadas (el pez, la medusa y el edificio)
+sin-usar/
 # Herramientas de diseño locales
 .claude/
 .taste-skill/

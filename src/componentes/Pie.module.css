@@ -1,0 +1,53 @@
+.pie {
+  background: var(--tinta);
+  color: #d5d6d9;
+  font-size: 0.95rem;
+}
+.columnas {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.3fr;
+  gap: 2.4rem 3rem;
+  max-width: calc(var(--ancho) + var(--margen) * 2);
+  margin: auto;
+  padding: 3.6rem var(--margen) 2.6rem;
+}
+.columnas p {
+  max-width: 21rem;
+  margin-top: 1rem;
+}
+.firma {
+  width: 11rem;
+  color: #fff;
+}
+.pie h2 {
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--acento);
+  color: #fff;
+  font-size: 1.25rem;
+}
+.pie a {
+  display: inline-block;
+  padding: 0.45rem 0;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .pie a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+}
+.final {
+  padding: 1.1rem 5rem 1.1rem var(--margen);
+  background: #1a1b1f;
+  text-align: center;
+  font-size: 0.87rem;
+}
+@media (max-width: 48rem) {
+  .columnas {
+    grid-template-columns: 1fr;
+  }
+  .final {
+    text-align: left;
+  }
+}

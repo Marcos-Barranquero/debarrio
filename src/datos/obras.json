@@ -405,15 +405,6 @@
     "provisional": true
   },
   {
-    "slug": "semillas",
-    "titulo": "Semillas",
-    "tecnica": "grabado",
-    "medidas": null,
-    "precio": null,
-    "disponible": true,
-    "provisional": true
-  },
-  {
     "slug": "huellas",
     "titulo": "Huellas",
     "tecnica": "grabado",

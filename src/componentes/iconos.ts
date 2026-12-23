@@ -1,0 +1,12 @@
+// Cada icono desde su archivo: el índice del paquete arrastra miles y ralentiza la compilación y los tests.
+export { CaretDownIcon } from '@phosphor-icons/react/dist/csr/CaretDown'
+export { CaretLeftIcon } from '@phosphor-icons/react/dist/csr/CaretLeft'
+export { CaretRightIcon } from '@phosphor-icons/react/dist/csr/CaretRight'
+export { EnvelopeSimpleIcon } from '@phosphor-icons/react/dist/csr/EnvelopeSimple'
+export { InstagramLogoIcon } from '@phosphor-icons/react/dist/csr/InstagramLogo'
+export { ListIcon } from '@phosphor-icons/react/dist/csr/List'
+export { PauseIcon } from '@phosphor-icons/react/dist/csr/Pause'
+export { PhoneIcon } from '@phosphor-icons/react/dist/csr/Phone'
+export { PlayIcon } from '@phosphor-icons/react/dist/csr/Play'
+export { WhatsappLogoIcon } from '@phosphor-icons/react/dist/csr/WhatsappLogo'
+export { XIcon } from '@phosphor-icons/react/dist/csr/X'

@@ -1,5 +1,0 @@
-.contacto { --boton: #f2b632; --boton-texto: #17201f; padding: clamp(4rem, 9vw, 8rem) var(--margen) 3rem; background: var(--tinta); color: var(--papel); }
-.contacto h2 { max-width: 11em; font-size: clamp(3rem, 8.4vw, 8rem); font-weight: 750; letter-spacing: -0.04em; }
-.fila { display: grid; grid-template-columns: auto 1fr minmax(0, 17rem); align-items: start; gap: 2rem clamp(2rem, 6vw, 6rem); margin-top: clamp(2.5rem, 6vw, 5rem); }
-.fila li a { display: inline-block; padding: 0.55rem 0; font-size: 1.2rem; text-underline-offset: 0.3em; overflow-wrap: anywhere; }
-@media (max-width: 52rem) { .fila { grid-template-columns: 1fr; justify-items: start; } }
