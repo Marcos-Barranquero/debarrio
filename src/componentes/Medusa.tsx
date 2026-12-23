@@ -1,17 +1,7 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import s from './Medusa.module.css'
 import { dibujar, LIENZO } from './medusa.ts'
-
-function useMedia(consulta: string) {
-  return useSyncExternalStore(
-    (avisar) => {
-      const m = matchMedia(consulta)
-      m.addEventListener('change', avisar)
-      return () => m.removeEventListener('change', avisar)
-    },
-    () => matchMedia(consulta).matches,
-  )
-}
+import { useMedia } from './useMedia.ts'
 
 /** Con margen de sobra acompaña al bajar la página; si no, espera quieta al final. */
 export function useMedusaSuelta() {

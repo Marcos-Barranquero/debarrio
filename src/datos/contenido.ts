@@ -3,7 +3,7 @@ import type { Tecnica } from './obras.ts'
 /*
  * Textos de la web. Los nombres de técnicas y encargos, los precios y el lema
  * salen del catálogo en PDF y de Instagram.
- * La biografía es PROVISIONAL e inventada: la tienen que revisar Pablo y Sara.
+ * El resto lo han revisado Pablo y Sara.
  */
 export const MARCA = {
   nombre: 'DEBARRIO',
@@ -20,46 +20,121 @@ export const BIOGRAFIA = [
   'Paso muchas horas lejos de la pantalla, entre papel, tinta y barro. Busco piezas que pesen, que tengan huella y que no se repitan. Mi obra quiere reconectar con lo analógico y terminar en tu casa, cerca de ti.',
 ]
 
-export const TECNICAS_TEXTO: { id: Tecnica; nombre: string; texto: string; portada: string }[] = [
+export interface TecnicaTexto {
+  id: Tecnica
+  /** Su página: /obras/<slug>/ */
+  slug: string
+  nombre: string
+  /** Cómo se llama una sola obra: «acuarela de Pablo de Barrio». */
+  pieza: string
+  texto: string
+  portada: string
+  /** Lo que enseña Google. */
+  titulo: string
+  descripcion: string
+  /** Bloques que se añaden debajo de la galería. */
+  proceso?: 'peces' | 'mascotas'
+  encargo?: string
+}
+
+export const TECNICAS_TEXTO: TecnicaTexto[] = [
   {
     id: 'acuarela',
+    slug: 'acuarelas',
     nombre: 'Acuarelas',
+    pieza: 'acuarela',
     texto: 'Peces, medusas y paisajes. Muchas llevan piedras, conchas o vidrio de mar.',
     portada: 'pez-caracola',
+    titulo: 'Acuarelas originales de peces, medusas y paisajes',
+    descripcion:
+      'Acuarelas originales de Pablo de Barrio: peces, medusas y paisajes, muchas con piedras, conchas o vidrio de mar. Desde 30 €, con envíos a toda España.',
+    proceso: 'peces',
   },
   {
     id: 'acrilico',
+    slug: 'acrilicos',
     nombre: 'Acrílicos',
+    pieza: 'acrílico',
     texto: 'Color, plantillas y capas sobre lienzo y papel.',
     portada: 'hoja-de-monstera',
+    titulo: 'Cuadros acrílicos originales sobre lienzo y papel',
+    descripcion:
+      'Cuadros acrílicos originales de Pablo de Barrio: color, plantillas y capas sobre lienzo y papel. Desde 30 €, hechos en Madrid y con envíos a toda España.',
   },
-  { id: 'oleo', nombre: 'Óleos', texto: 'Paisajes, bodegones y estudios de los clásicos.', portada: 'sierra-granate' },
+  {
+    id: 'oleo',
+    slug: 'oleos',
+    nombre: 'Óleos',
+    pieza: 'óleo',
+    texto: 'Paisajes, bodegones y estudios de los clásicos.',
+    portada: 'sierra-granate',
+    titulo: 'Óleos originales: paisajes y bodegones',
+    descripcion:
+      'Óleos originales de Pablo de Barrio: paisajes, bodegones y estudios de los clásicos. Desde 30 €, pintados en Madrid y con envíos a toda España.',
+  },
   {
     id: 'grabado',
+    slug: 'grabados',
     nombre: 'Grabados',
+    pieza: 'grabado',
     texto: 'Obra original seriada: linóleo, litografía, serigrafía y otras técnicas de estampa.',
     portada: 'risa',
+    titulo: 'Grabados originales: linóleo, litografía y serigrafía',
+    descripcion:
+      'Grabados originales de Pablo de Barrio en linóleo, litografía y serigrafía. Obra seriada desde 30 € y pequeños grabados por encargo para bodas.',
+    encargo: 'bodas',
   },
-  { id: 'dibujo', nombre: 'Dibujos', texto: 'Lápiz, carboncillo, tinta china y color.', portada: 'pez-de-linea-azul' },
+  {
+    id: 'dibujo',
+    slug: 'dibujos',
+    nombre: 'Dibujos',
+    pieza: 'dibujo',
+    texto: 'Lápiz, carboncillo, tinta china y color.',
+    portada: 'pez-de-linea-azul',
+    titulo: 'Dibujos originales a lápiz, carboncillo y tinta',
+    descripcion:
+      'Dibujos originales de Pablo de Barrio a lápiz, carboncillo, tinta china y color. Desde 30 €, hechos en Madrid y con envíos a toda España.',
+  },
   {
     id: 'bajorrelieve',
+    slug: 'bajorrelieves',
     nombre: 'Bajorrelieves',
+    pieza: 'bajorrelieve',
     texto: 'Dibujos con volumen sobre azulejo y cerámica.',
     portada: 'pez-esmaltado',
+    titulo: 'Bajorrelieves en azulejo y cerámica por encargo',
+    descripcion:
+      'Bajorrelieves de Pablo de Barrio sobre azulejo y cerámica, para el baño, la cocina o donde quieras. Elige el dibujo y encarga el tuyo desde 30 €.',
+    encargo: 'bajorrelieves',
   },
   {
     id: 'escultura',
+    slug: 'escultura-y-upcycling',
     nombre: 'Escultura y upcycling',
+    pieza: 'escultura',
     texto: 'Madera, piedra, alambre y objetos que empiezan otra vida.',
     portada: 'estanque',
+    titulo: 'Escultura y upcycling con objetos encontrados',
+    descripcion:
+      'Esculturas y piezas de upcycling de Pablo de Barrio: madera, piedra, alambre y objetos que empiezan otra vida. Hechas en Madrid, con envíos a toda España.',
   },
   {
     id: 'mascotas',
+    slug: 'retratos-de-mascotas',
     nombre: 'Retratos de mascotas',
+    pieza: 'retrato de mascota',
     texto: 'Tu perro, tu gato o quien te espere en casa, a partir de tus fotos.',
     portada: 'pareja-de-perros',
+    titulo: 'Retratos de mascotas por encargo, a partir de fotos',
+    descripcion:
+      'Encarga el retrato de tu perro, tu gato o quien te espere en casa. Pablo de Barrio lo dibuja a mano a partir de tus fotos por 50 €, con envíos a toda España.',
+    proceso: 'mascotas',
+    encargo: 'mascotas',
   },
 ]
+
+export const tecnicaTexto = (id: Tecnica) => TECNICAS_TEXTO.find((t) => t.id === id)
+export const rutaTecnica = (t: TecnicaTexto) => `/obras/${t.slug}/`
 
 /** Pase de la portada. `centro` es lo que queda a la vista en el móvil, donde la foto se estrecha. */
 export const VISTAS: {
@@ -70,13 +145,13 @@ export const VISTAS: {
   boton: string
   href: string
 }[] = [
-  { foto: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: './obras' },
+  { foto: 'sierra-roja', titulo: MARCA.nombre, texto: MARCA.lema, boton: 'Ver mis obras', href: '/obras' },
   {
     foto: 'bocadillo',
     titulo: 'Creaciones por encargo',
     texto: 'Retratos de mascotas, grabados para bodas, bajorrelieves y fotograbados.',
     boton: 'Ver los encargos',
-    href: './#encargos',
+    href: '/#encargos',
   },
   {
     foto: 'pablo-con-los-peces',
@@ -84,7 +159,7 @@ export const VISTAS: {
     titulo: 'Pablo de Barrio',
     texto: 'Artista plástico. Pintura, grabado, escultura y upcycling en Madrid.',
     boton: 'Quién soy',
-    href: './quien-soy',
+    href: '/quien-soy',
   },
 ]
 

@@ -1,81 +1,70 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import { pathToFileURL } from 'node:url'
 import type { Plugin } from 'vite'
-import { OBRAS, type Obra } from '../src/datos/obras.ts'
-import { pedido } from '../src/datos/pedido.ts'
-import { enlaceFicha, SITIO } from '../src/datos/sitio.ts'
 
 const RAIZ = path.resolve(import.meta.dirname, '..')
+const DIST = path.join(RAIZ, 'dist')
+const PLANTILLA = 'index.html'
+const SERVIDOR = 'src/servidor.tsx'
+/** Compilación intermedia que sabe escribir las páginas. No se publica. */
+const TEMPORAL = path.join(RAIZ, 'node_modules', '.paginas')
 
-/** Obras con ficha propia: todas las de la galería. */
-export const CON_FICHA = OBRAS.filter((o) => o.tecnica !== 'encargo')
+type Servidor = typeof import('../src/servidor.tsx')
 
-const escapar = (t: string) => t.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
+/** /contacto → contacto.html, /obra/pargo/ → obra/pargo/index.html */
+const archivo = (ruta: string) => (ruta.endsWith('/') ? `${ruta}index.html` : `${ruta}.html`).slice(1)
 
-/** Etiquetas que leen WhatsApp, Instagram y compañía para la vista previa. Título y descripción, ya escapados. */
-function vistaPrevia(titulo: string, descripcion: string, url: string, imagen: string) {
-  const datos = {
-    'og:type': 'website',
-    'og:site_name': 'DEBARRIO',
-    'og:locale': 'es_ES',
-    'og:title': titulo,
-    'og:description': descripcion,
-    'og:url': url,
-    'og:image': `${SITIO}compartir/${imagen}.jpg`,
-    'og:image:width': '1200',
-    'og:image:height': '630',
-  }
-  const etiquetas = Object.entries(datos).map(([p, c]) => `<meta property="${p}" content="${c}" />`)
-  return `    ${[...etiquetas, '<meta name="twitter:card" content="summary_large_image" />'].join('\n    ')}\n  </head>`
-}
-
-export function ficha(plantilla: string, o: Obra) {
-  const { tecnica, precio } = pedido(o)
-  const titulo = escapar(`${o.titulo} · DEBARRIO`)
-  const descripcion = escapar(`${tecnica}. ${precio}. Pieza original de Pablo de Barrio, con envíos a toda España.`)
-  return plantilla
-    .replace('%TITULO%', () => titulo)
-    .replace('%DESCRIPCION%', () => descripcion)
-    .replace('%SLUG%', o.slug)
-    .replace('  </head>', () => vistaPrevia(titulo, descripcion, enlaceFicha(o.slug), o.slug))
-}
-
-/** Añade la vista previa a las páginas y crea una página por obra a partir de obra.html. */
+/** Escribe todas las páginas a partir de index.html, al compilar y en `pnpm dev`. */
 export function paginas(): Plugin {
-  let salida = ''
   return {
     name: 'paginas',
-    configResolved(config) {
-      salida = path.resolve(config.root, config.build.outDir)
-    },
-    transformIndexHtml(html, { path: ruta }) {
-      if (ruta.endsWith('/obra.html')) return
-      const titulo = html.match(/<title>(.*?)<\/title>/)?.[1] ?? 'DEBARRIO'
-      const descripcion = html.match(/name="description"\s+content="([^"]*)"/)?.[1] ?? ''
-      const url = SITIO + ruta.slice(1).replace(/(index)?\.html$/, '')
-      return html.replace('  </head>', () => vistaPrevia(titulo, descripcion, url, 'web'))
-    },
+    config: () => ({
+      environments: {
+        ssr: {
+          build: {
+            outDir: TEMPORAL,
+            emptyOutDir: true,
+            copyPublicDir: false,
+            rollupOptions: { input: SERVIDOR, output: { entryFileNames: 'servidor.js' } },
+          },
+        },
+      },
+      builder: {
+        async buildApp(vite) {
+          await Promise.all([vite.build(vite.environments.client), vite.build(vite.environments.ssr)])
+          const modulo = pathToFileURL(path.join(TEMPORAL, 'servidor.js')).href
+          const { RUTAS, escribir, mapa, robots }: Servidor = await import(modulo)
+          const plantilla = await readFile(path.join(DIST, PLANTILLA), 'utf8')
+          await Promise.all([
+            ...RUTAS.map(async (r) => {
+              const destino = path.join(DIST, archivo(r.ruta))
+              await mkdir(path.dirname(destino), { recursive: true })
+              await writeFile(destino, await escribir(plantilla, r))
+            }),
+            writeFile(path.join(DIST, 'sitemap.xml'), mapa()),
+            writeFile(path.join(DIST, 'robots.txt'), robots()),
+          ])
+          console.log(`${RUTAS.length} páginas escritas`)
+        },
+      },
+    }),
     configureServer(servidor) {
       servidor.middlewares.use(async (peticion, respuesta, seguir) => {
-        const slug = peticion.url?.match(/^\/obra\/([a-z0-9-]+)\/(?:$|\?)/)?.[1]
-        const o = CON_FICHA.find((x) => x.slug === slug)
-        if (!o) return seguir()
-        const html = ficha(await readFile(path.join(RAIZ, 'obra.html'), 'utf8'), o)
-        respuesta.setHeader('Content-Type', 'text/html; charset=utf-8')
-        respuesta.end(await servidor.transformIndexHtml('/obra.html', html))
+        const ruta = peticion.url?.split('?')[0] ?? ''
+        if (path.extname(ruta) || ruta.startsWith('/@') || !peticion.headers.accept?.includes('text/html'))
+          return seguir()
+        try {
+          const { RUTAS, escribir } = (await servidor.ssrLoadModule(SERVIDOR)) as Servidor
+          const r = RUTAS.find((x) => x.ruta === ruta)
+          if (!r) return seguir()
+          const plantilla = await readFile(path.join(RAIZ, PLANTILLA), 'utf8')
+          respuesta.setHeader('Content-Type', 'text/html; charset=utf-8')
+          respuesta.end(await escribir(await servidor.transformIndexHtml(ruta, plantilla), r))
+        } catch (e) {
+          seguir(e)
+        }
       })
-    },
-    async writeBundle() {
-      const plantilla = path.join(salida, 'obra.html')
-      const html = await readFile(plantilla, 'utf8')
-      await Promise.all(
-        CON_FICHA.map(async (o) => {
-          const carpeta = path.join(salida, 'obra', o.slug)
-          await mkdir(carpeta, { recursive: true })
-          await writeFile(path.join(carpeta, 'index.html'), ficha(html, o))
-        }),
-      )
-      await rm(plantilla)
     },
   }
 }

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState } from 'react'
+import { lazy, type MouseEvent, Suspense, useState } from 'react'
 import type { Obra } from '../datos/obras.ts'
 
 const Visor = lazy(() => import('./Visor.tsx'))
@@ -17,5 +17,12 @@ export function useVisor(obras: Obra[]) {
       />
     </Suspense>
   )
-  return { abrir: (o: Obra) => setAbierta(o.slug), visor }
+  const abrir = (o: Obra) => setAbierta(o.slug)
+  /** Para los enlaces a una ficha: el clic normal abre el visor. Los buscadores y «abrir en otra pestaña» van a la ficha. */
+  const alPulsar = (o: Obra) => (e: MouseEvent) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
+    e.preventDefault()
+    abrir(o)
+  }
+  return { abrir, alPulsar, visor }
 }

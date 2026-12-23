@@ -3,13 +3,16 @@ import { VISTAS } from '../datos/contenido.ts'
 import { CaretLeftIcon, CaretRightIcon, PauseIcon, PlayIcon } from './iconos.ts'
 import s from './Pase.module.css'
 import { Recorte } from './Recorte.tsx'
+import { useMedia } from './useMedia.ts'
 
 const PAUSA = 6500
 
 /** Pase de imágenes a todo el ancho. Se detiene al señalarlo, al enfocarlo o con su botón. */
 export function Pase() {
   const [actual, setActual] = useState(0)
-  const [enMarcha, setEnMarcha] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches)
+  const calma = useMedia('(prefers-reduced-motion: reduce)')
+  const [elegido, setElegido] = useState<boolean | null>(null)
+  const enMarcha = elegido ?? !calma
   const [encima, setEncima] = useState(false)
   const ir = (n: number) => setActual((n + VISTAS.length) % VISTAS.length)
 
@@ -64,7 +67,7 @@ export function Pase() {
           type="button"
           className={s.pausa}
           aria-label={enMarcha ? 'Detener el pase' : 'Reanudar el pase'}
-          onClick={() => setEnMarcha(!enMarcha)}
+          onClick={() => setElegido(!enMarcha)}
         >
           {enMarcha ? <PauseIcon size={16} weight="fill" /> : <PlayIcon size={16} weight="fill" />}
         </button>

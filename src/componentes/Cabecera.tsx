@@ -54,7 +54,7 @@ export function Cabecera({ pagina }: { pagina: Pagina }) {
   const actual = (id: Pagina) => (id === pagina ? 'page' : undefined)
   return (
     <>
-      <a className={s.saltar} href={`${location.pathname}${location.search}#contenido`}>
+      <a className={s.saltar} href="#contenido">
         Saltar al contenido
       </a>
       <aside className={s.superior} aria-label="Contacto rápido">
@@ -72,7 +72,7 @@ export function Cabecera({ pagina }: { pagina: Pagina }) {
       </aside>
       <header className={s.cabecera} data-fija={fija}>
         <div className={s.barra}>
-          <a className={s.firma} href="./" aria-label="DEBARRIO, inicio">
+          <a className={s.firma} href="/" aria-label="DEBARRIO, inicio">
             <Firma />
           </a>
           <nav className={s.menu} aria-label="Principal">

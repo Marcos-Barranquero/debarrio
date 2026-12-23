@@ -22,19 +22,26 @@ export interface Obra {
   medidas: string | null
   precio: number | null
   disponible: boolean
+  /** Dos o tres frases sobre la obra. */
+  texto?: string
+  anio?: number
+  /** Ficha con datos inventados o sin completar. */
+  provisional?: boolean
   ancho: number
   alto: number
   color: string
   anchos: number[]
 }
 
+type Ficha = Omit<Obra, 'ancho' | 'alto' | 'color' | 'anchos'>
+
 const imagenes = generadas as Record<string, Pick<Obra, 'ancho' | 'alto' | 'color' | 'anchos'>>
 
-export const OBRAS: Obra[] = fichas.flatMap((f) => {
+export const OBRAS: Obra[] = (fichas as Ficha[]).flatMap((f) => {
   const g = imagenes[f.slug]
   if (!g) return []
   const { ancho, alto, color, anchos } = g
-  return [{ ...f, tecnica: f.tecnica as Tecnica, ancho, alto, color, anchos }]
+  return [{ ...f, ancho, alto, color, anchos }]
 })
 
 export const obra = (slug: string) => {

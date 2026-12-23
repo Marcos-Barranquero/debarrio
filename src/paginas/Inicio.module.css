@@ -44,18 +44,12 @@
   font-weight: 700;
   font-size: 1.15rem;
 }
-.tarjeta button,
 .tarjeta a {
   min-height: 2.75rem;
   padding: 0.65rem 0 0;
-  border: 0;
-  background: none;
   color: var(--acento-texto);
   font-weight: 700;
-  text-align: left;
   text-underline-offset: 0.25em;
-  text-decoration: underline;
-  cursor: pointer;
 }
 @media (hover: hover) {
   .tarjeta:hover {

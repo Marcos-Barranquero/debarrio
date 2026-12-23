@@ -28,7 +28,7 @@ describe('pase de la portada', () => {
   })
 
   it('no arranca si se ha pedido menos movimiento', () => {
-    vi.stubGlobal('matchMedia', () => ({ matches: true }))
+    vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }))
     render(<Pase />)
     const antes = activa()
     pasan(20000)

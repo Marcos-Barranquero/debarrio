@@ -3,12 +3,11 @@
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem;
-  min-width: 0;
   margin: 0 0 2.4rem;
-  padding: 0;
-  border: 0;
 }
-.filtros button {
+.filtros a {
+  display: grid;
+  align-content: center;
   min-height: 2.75rem;
   padding: 0.2rem 0.95rem 0;
   border: 1px solid #8c9693;
@@ -17,10 +16,10 @@
   color: var(--tinta);
   font-family: var(--titulos);
   font-weight: 600;
-  cursor: pointer;
+  text-decoration: none;
   transition: background-color 160ms ease;
 }
-.filtros button[aria-pressed="true"] {
+.filtros a[aria-current] {
   border-color: var(--boton);
   background: var(--boton);
   color: var(--boton-texto);
@@ -30,17 +29,15 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
 }
-.obras button {
+.obras a {
   position: relative;
   display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
   overflow: hidden;
   border-radius: 3px;
-  background: none;
+  color: inherit;
   cursor: zoom-in;
   text-align: center;
+  text-decoration: none;
 }
 .obras img {
   width: 100%;
@@ -79,8 +76,8 @@
     color: #fff;
     font-size: 1.4rem;
   }
-  .obras button:hover span,
-  .obras button:focus-visible span {
+  .obras a:hover span,
+  .obras a:focus-visible span {
     opacity: 1;
   }
 }
@@ -89,7 +86,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
   }
-  .filtros button {
+  .filtros a {
     padding-inline: 0.8rem;
   }
 }

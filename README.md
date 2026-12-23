@@ -15,18 +15,19 @@ pnpm dev
 
 ## Qué hay en cada sitio
 
-| Carpeta                                                       | Contenido                                                                                        |
-| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `index.html`, `quien-soy.html`, `obras.html`, `contacto.html` | Las cuatro páginas                                                                               |
-| `src/paginas/`                                                | El contenido de cada página                                                                      |
-| `src/componentes/`                                            | Cabecera, pie, pase de imágenes, visor…                                                          |
-| `src/datos/`                                                  | Textos y precios (`contenido.ts`), contacto (`contacto.ts`) y fichas de las obras (`obras.json`) |
-| `public/obras/`                                               | La galería: las obras enteras, con marca de agua. Las crea `pnpm obras`; no se tocan a mano      |
-| `public/recortes/`                                            | Miniaturas, fondos y fotos del taller, sin marca. También las crea `pnpm obras`                  |
-| `public/compartir/`                                           | La vista previa de cada obra en WhatsApp y redes. También la crea `pnpm obras`                   |
-| `obra.html`                                                   | Plantilla de la ficha. `scripts/paginas.ts` la repite en `/obra/<obra>/`                         |
-| `scripts/`                                                    | Preparación de las imágenes y su comprobación                                                    |
-| `e2e/`                                                        | Pruebas en el navegador                                                                          |
+| Carpeta              | Contenido                                                                                        |
+| -------------------- | ------------------------------------------------------------------------------------------------ |
+| `index.html`         | Plantilla de todas las páginas                                                                   |
+| `src/datos/rutas.ts` | Lista de páginas, con el título, la descripción y los datos que lee Google                       |
+| `src/servidor.tsx`   | Escribe el HTML completo de cada página, el mapa del sitio y `robots.txt`                        |
+| `src/paginas/`       | El contenido de cada página                                                                      |
+| `src/componentes/`   | Cabecera, pie, pase de imágenes, visor…                                                          |
+| `src/datos/`         | Textos y precios (`contenido.ts`), contacto (`contacto.ts`) y fichas de las obras (`obras.json`) |
+| `public/obras/`      | La galería: las obras enteras, con marca de agua. Las crea `pnpm obras`; no se tocan a mano      |
+| `public/recortes/`   | Miniaturas, fondos y fotos del taller, sin marca. También las crea `pnpm obras`                  |
+| `public/compartir/`  | La vista previa de cada obra en WhatsApp y redes. También la crea `pnpm obras`                   |
+| `scripts/`           | Preparación de las imágenes y creación de las páginas                                            |
+| `e2e/`               | Pruebas en el navegador                                                                          |
 
 Hay tres carpetas que **solo están en el ordenador** y no se suben a GitHub: `originales/` (fotos sin marca), `referencias/` (el catálogo) y `sin-usar/` (las propuestas descartadas). Guarda una copia aparte.
 
@@ -34,7 +35,8 @@ Hay tres carpetas que **solo están en el ordenador** y no se suben a GitHub: `o
 
 1. Guarda la foto en `originales/<técnica>/nombre-de-la-obra.jpg`. Las técnicas son `acuarela`, `acrilico`, `oleo`, `grabado`, `dibujo`, `bajorrelieve`, `escultura`, `mascotas` y `encargo`.
 2. Ejecuta `pnpm obras`. Crea las versiones para la web con la marca de agua y sin metadatos.
-3. Completa su ficha (título, medidas y precio) en `src/datos/obras.json`.
+3. Completa su ficha en `src/datos/obras.json`: título, medidas y precio. También admite `"anio": 2025` y `"texto"`, con dos o tres frases sobre la obra.
+4. Cuando todo esté confirmado, borra `"provisional": true`. Mientras siga ahí, la obra no sale en Google.
 
 Para retirar una obra, borra su foto y ejecuta `pnpm obras --limpiar`. También borra su ficha.
 La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
@@ -46,7 +48,7 @@ La fuerza de la marca se cambia en `MARCA`, al principio de `scripts/obras.ts`.
 
 ## Cambiar de dominio
 
-Pon la dirección nueva en `src/datos/sitio.ts`. Los enlaces que se comparten y las redirecciones de la dirección antigua salen de ahí.
+Pon la dirección nueva en `src/datos/sitio.ts`. Los enlaces que se comparten, el mapa del sitio y las redirecciones de la dirección antigua salen de ahí.
 
 ## Comprobaciones
 
@@ -69,9 +71,8 @@ La web se aloja en Cloudflare Pages, que publica la rama `publicada`. Esa rama l
 
 La dirección antigua (`marcos-barranquero.github.io/debarrio`) sigue en GitHub Pages y solo lleva a la nueva. Las redirecciones las crea `scripts/redireccion.ts`.
 
-## Pendiente antes del lanzamiento
+## Google
 
-- La biografía y los títulos con `"provisional": true` son inventados. Los tienen que confirmar Pablo y Sara.
-- Todas las páginas llevan `noindex` para no salir en buscadores. Hay que quitarlo al lanzar la web.
+La web sale en buscadores, menos las obras con `"provisional": true`: les faltan medidas, precio o texto. Para ocultarla entera, pon `EN_BUSCADORES` en `false` en `src/datos/sitio.ts`.
 
 Las obras y sus imágenes son de Pablo de Barrio y no se pueden usar sin su permiso.

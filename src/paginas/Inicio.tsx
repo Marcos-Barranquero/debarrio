@@ -4,14 +4,15 @@ import { Pase } from '../componentes/Pase.tsx'
 import { Recorte } from '../componentes/Recorte.tsx'
 import { useVisor } from '../componentes/useVisor.tsx'
 import { whatsapp } from '../datos/contacto.ts'
-import { BIOGRAFIA, DESTACADAS, ENCARGOS, MARCA, PRECIO_OBRA, TECNICAS_TEXTO } from '../datos/contenido.ts'
+import { BIOGRAFIA, DESTACADAS, ENCARGOS, MARCA, PRECIO_OBRA, rutaTecnica, TECNICAS_TEXTO } from '../datos/contenido.ts'
 import { obra, TECNICAS } from '../datos/obras.ts'
+import { rutaFicha } from '../datos/sitio.ts'
 import s from './Inicio.module.css'
 
 const destacadas = DESTACADAS.map(obra)
 
 export function Inicio() {
-  const { abrir, visor } = useVisor(destacadas)
+  const { alPulsar, visor } = useVisor(destacadas)
   const suelta = useMedusaSuelta()
   return (
     <>
@@ -29,9 +30,9 @@ export function Inicio() {
               <div>
                 <h3>{o.titulo}</h3>
                 <p>{TECNICAS[o.tecnica]}</p>
-                <button type="button" aria-label={`Ver la obra ${o.titulo}`} onClick={() => abrir(o)}>
+                <a href={rutaFicha(o.slug)} onClick={alPulsar(o)} aria-label={`Ver la obra ${o.titulo}`}>
                   Ver la obra
-                </button>
+                </a>
               </div>
             </li>
           ))}
@@ -46,7 +47,7 @@ export function Inicio() {
         <ul className={s.tecnicas}>
           {TECNICAS_TEXTO.map((t) => (
             <li key={t.id}>
-              <a href={`./obras?tecnica=${t.id}`}>
+              <a href={rutaTecnica(t)}>
                 <Recorte foto={t.portada} forma="circulo" sizes="(max-width: 48rem) 45vw, 16rem" />
                 <h3>{t.nombre}</h3>
               </a>
@@ -55,7 +56,7 @@ export function Inicio() {
           ))}
         </ul>
         <p className={s.centro}>
-          <a className="boton" href="./obras">
+          <a className="boton" href="/obras">
             Ver todas mis obras
           </a>
         </p>
@@ -74,7 +75,7 @@ export function Inicio() {
           {BIOGRAFIA.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <a className="boton" href="./contacto">
+          <a className="boton" href="/contacto">
             Escribirme
           </a>
         </div>
@@ -103,7 +104,7 @@ export function Inicio() {
       <section className={s.franja}>
         {!suelta && <Medusa suelta={false} />}
         <h2>¿Buscas una pieza o tienes una idea?</h2>
-        <a className="boton" href="./contacto">
+        <a className="boton" href="/contacto">
           Contactar
         </a>
       </section>

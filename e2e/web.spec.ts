@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
+import { SITIO } from '../src/datos/sitio.ts'
 
 const PAGINAS = [
   { ruta: './', nombre: 'Inicio', titulo: 'DEBARRIO' },
@@ -15,9 +16,10 @@ async function menu(page: Page, proyecto: string) {
   return page.getByRole('dialog', { name: 'Menú' })
 }
 
+const TECNICA = { ruta: './obras/acuarelas/', nombre: 'Página de una técnica', titulo: 'Acuarelas' }
 const FICHA = { ruta: './obra/pez-de-nacar/', nombre: 'Ficha de una obra', titulo: 'Pez de nácar' }
 
-for (const { ruta, nombre, titulo } of [...PAGINAS, FICHA]) {
+for (const { ruta, nombre, titulo } of [...PAGINAS, TECNICA, FICHA]) {
   test(`${nombre}: carga sin errores, no desborda y es accesible`, async ({ page }) => {
     const errores: string[] = []
     page.on('pageerror', (e) => errores.push(e.message))
@@ -45,13 +47,13 @@ test('el menú lleva a cada página y marca la actual', async ({ page }, { proje
   }
 })
 
-test('el submenú abre las obras filtradas', async ({ page }, { project }) => {
+test('el submenú abre la página de cada técnica', async ({ page }, { project }) => {
   await page.goto('./')
   const nav = await menu(page, project.name)
   if (project.name === 'ordenador') await nav.getByRole('link', { name: 'Mis obras' }).hover()
   await nav.getByRole('link', { name: 'Grabados' }).click()
-  await expect(page).toHaveURL(/obras\?tecnica=grabado$/)
-  await expect(page.getByRole('button', { name: 'Grabados' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page).toHaveURL(/\/obras\/grabados\/$/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Grabados')
 })
 
 test('el menú lateral se cierra con Escape y tocando fuera', async ({ page }, { project }) => {
@@ -67,8 +69,8 @@ test('el menú lateral se cierra con Escape y tocando fuera', async ({ page }, {
 })
 
 test('una obra se amplía, se pasa a la siguiente y se puede pedir', async ({ page }) => {
-  await page.goto('./obras?tecnica=oleo')
-  await page.getByRole('main').getByRole('listitem').getByRole('button').first().click()
+  await page.goto('./obras/oleos/')
+  await page.locator('main a[href^="/obra/"]').first().click()
   const pedir = page.getByRole('link', { name: 'Pedir esta obra' })
   await expect(pedir).toHaveAttribute('href', /wa\.me\/\d+\?text=/)
   const primera = await pedir.getAttribute('href')
@@ -87,7 +89,7 @@ test('los encargos se abren directamente desde otra página', async ({ page }) =
 test('los retratos de mascotas tienen su círculo, su filtro y su encargo', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('main').getByRole('link', { name: 'Retratos de mascotas' }).click()
-  await expect(page).toHaveURL(/tecnica=mascotas$/)
+  await expect(page).toHaveURL(/\/obras\/retratos-de-mascotas\/$/)
   await expect(page.getByRole('heading', { name: 'De la tinta al color' })).toBeVisible()
   await expect(page.getByRole('link', { name: /Encargar un retrato/ })).toHaveAttribute('href', /wa\.me/)
 })
@@ -119,7 +121,7 @@ test('cada obra tiene su enlace, con vista previa y botón de pedir', async ({ p
   await page.getByRole('main').getByRole('listitem').getByRole('link').first().click()
   await expect(page).toHaveURL(/\/obra\/[a-z0-9-]+\/$/)
   await page.getByRole('main').getByRole('link', { name: 'Acuarelas' }).click()
-  await expect(page).toHaveURL(/\/obras\?tecnica=acuarela$/)
+  await expect(page).toHaveURL(/\/obras\/acuarelas\/$/)
 })
 
 test('«Saltar al contenido» no saca de la ficha', async ({ page }) => {
@@ -162,4 +164,49 @@ test('la firma del muro se lee entera en la foto de Pablo', async ({ page }, { p
     expect(visto.arriba, `${width}px`).toBeLessThan(0.12)
     expect(visto.abajo, `${width}px`).toBeGreaterThan(0.54)
   }
+})
+
+test('sin JavaScript también se lee todo, y desde el inicio se llega a cada obra', async ({ request }, { project }) => {
+  test.skip(project.name !== 'ordenador', 'El HTML es el mismo en todos')
+  const vistas = new Map<string, string>()
+  const pendientes = ['/']
+  for (let ruta = pendientes.pop(); ruta; ruta = pendientes.pop()) {
+    if (vistas.has(ruta)) continue
+    const respuesta = await request.get(ruta)
+    expect(respuesta.status(), ruta).toBe(200)
+    const html = await respuesta.text()
+    vistas.set(ruta, html)
+    expect(html, ruta).toContain(`<link rel="canonical" href="${new URL(ruta, SITIO)}" />`)
+    expect(html.match(/<h1[ >]/g), ruta).toHaveLength(1)
+    for (const [, destino] of html.matchAll(/<a [^>]*href="(\/[^"#]*)/g)) pendientes.push(destino)
+  }
+  const fichas = [...vistas.keys()].filter((r) => r.startsWith('/obra/'))
+  expect(fichas.length).toBeGreaterThan(100)
+  const mapa = await (await request.get('/sitemap.xml')).text()
+  for (const [, url] of mapa.matchAll(/<loc>(.*?)<\/loc>/g)) expect([...vistas.keys()]).toContain(new URL(url).pathname)
+  expect(await (await request.get('/robots.txt')).text()).toContain(`Sitemap: ${SITIO}sitemap.xml`)
+  // Las imágenes que nombra el HTML tienen que existir en la compilación del navegador.
+  const recursos = new Set([...vistas.values()].flatMap((h) => h.match(/\/assets\/[\w.-]+/g) ?? []))
+  for (const r of recursos) expect((await request.get(r)).ok(), r).toBe(true)
+})
+
+test('una dirección que no existe da error', async ({ request }) => {
+  expect((await request.get('/obra/no-existe/')).status()).toBe(404)
+})
+
+test('los enlaces antiguos a una técnica llevan a su página', async ({ page }) => {
+  await page.goto('./obras?tecnica=grabado')
+  await expect(page).toHaveURL(/\/obras\/grabados\/$/)
+})
+
+test('una obra de la galería se puede abrir en otra pestaña', async ({ page, context }, { project }) => {
+  test.skip(project.name !== 'ordenador', 'Necesita teclado')
+  await page.goto('./obras')
+  const nueva = context.waitForEvent('page')
+  await page
+    .locator('main a[href^="/obra/"]')
+    .first()
+    .click({ modifiers: ['ControlOrMeta'] })
+  await expect(await nueva).toHaveURL(/\/obra\/[a-z0-9-]+\/$/)
+  await expect(page).toHaveURL(/\/obras$/)
 })
